@@ -1,0 +1,49 @@
+family,endpoint,endpoint_label,cohort,stage,stage_label,n,mean,sd,median,q1,q3,minimum,maximum,sem
+stage,weight_gain_g,Total body-weight gain (g),drawn in Figure 1,CONTROL,Control,16,3.25,2.27684,3.4,2,4.4,-2,7.4,0.56921
+stage,weight_gain_g,Total body-weight gain (g),drawn in Figure 1,DM,DM2,16,7.45,5.86151,6.55,3.3,7.325,2.2,22.5,1.46538
+stage,weight_gain_g,Total body-weight gain (g),drawn in Figure 1,DM1,DM1,4,0.9,1.04563,0.9,0.05,1.75,-0.1,1.9,0.522813
+stage,weight_gain_g,Total body-weight gain (g),excluded,CONTROL,Control,0,,,,,,,,
+stage,weight_gain_g,Total body-weight gain (g),excluded,DM,DM2,2,5.25,1.76777,5.25,4.625,5.875,4,6.5,1.25
+stage,weight_gain_g,Total body-weight gain (g),excluded,STZ2m,STZ2m,3,5.73333,1.87705,6.1,4.9,6.75,3.7,7.4,1.08372
+stage,weight_gain_per_day_g,Weight gain per day of follow-up (g/day),drawn in Figure 1,CONTROL,Control,16,0.0471654,0.0317899,0.0501404,0.0357348,0.0646667,-0.03125,0.105263,0.00794748
+stage,weight_gain_per_day_g,Weight gain per day of follow-up (g/day),drawn in Figure 1,DM,DM2,16,0.0874624,0.0557495,0.0723417,0.0513158,0.0968309,0.0385965,0.229592,0.0139374
+stage,weight_gain_per_day_g,Weight gain per day of follow-up (g/day),drawn in Figure 1,DM1,DM1,4,0.0144961,0.0169156,0.0146901,0.00096038,0.0282259,-0.00204082,0.0306452,0.00845778
+stage,weight_gain_per_day_g,Weight gain per day of follow-up (g/day),excluded,CONTROL,Control,0,,,,,,,,
+stage,weight_gain_per_day_g,Weight gain per day of follow-up (g/day),excluded,DM,DM2,2,0.050601,0.0176859,0.050601,0.0443481,0.0568539,0.0380952,0.0631068,0.0125058
+stage,weight_gain_per_day_g,Weight gain per day of follow-up (g/day),excluded,STZ2m,STZ2m,3,0.137511,0.0312492,0.138636,0.122175,0.153409,0.105714,0.168182,0.0180417
+stage,growth_rate_g_per_day,Growth rate (g/day),drawn in Figure 1,CONTROL,Control,16,0.0414119,0.0326662,0.0461749,0.036492,0.0565455,-0.0442214,0.0926829,0.00816656
+stage,growth_rate_g_per_day,Growth rate (g/day),drawn in Figure 1,DM,DM2,16,0.079303,0.0496641,0.0658039,0.0497333,0.0868806,0.0323474,0.204815,0.012416
+stage,growth_rate_g_per_day,Growth rate (g/day),drawn in Figure 1,DM1,DM1,4,0.00950135,0.0258474,0.0131346,-0.00727761,0.0299136,-0.0210692,0.0328053,0.0129237
+stage,growth_rate_g_per_day,Growth rate (g/day),excluded,CONTROL,Control,0,,,,,,,,
+stage,growth_rate_g_per_day,Growth rate (g/day),excluded,DM,DM2,2,0.0393563,0.0154999,0.0393563,0.0338762,0.0448363,0.0283962,0.0503164,0.0109601
+stage,growth_rate_g_per_day,Growth rate (g/day),excluded,STZ2m,STZ2m,3,0.128071,0.0178878,0.119974,0.117819,0.134275,0.115664,0.148576,0.0103276
+stage,glycaemia_peak_mgdl,Peak fasting glucose (mg/dL),drawn in Figure 1,CONTROL,Control,16,184.438,31.7636,178.5,168.75,191.75,136,254,7.94091
+stage,glycaemia_peak_mgdl,Peak fasting glucose (mg/dL),drawn in Figure 1,DM,DM2,16,435.312,98.5648,452,365.25,494,276,600,24.6412
+stage,glycaemia_peak_mgdl,Peak fasting glucose (mg/dL),drawn in Figure 1,DM1,DM1,4,532.25,99.9812,572.5,518.25,586.5,384,600,49.9906
+stage,glycaemia_peak_mgdl,Peak fasting glucose (mg/dL),excluded,CONTROL,Control,0,,,,,,,,
+stage,glycaemia_peak_mgdl,Peak fasting glucose (mg/dL),excluded,DM,DM2,2,190,24.0416,190,181.5,198.5,173,207,17
+stage,glycaemia_peak_mgdl,Peak fasting glucose (mg/dL),excluded,STZ2m,STZ2m,3,194,37.027,184,173.5,209.5,163,235,21.3776
+stage,final_auc_0_60,IPGTT AUC 0-60 min (mg/dL x min),drawn in Figure 1,CONTROL,Control,16,11399.1,3786.3,10698.8,8765.62,12339.4,7800,23085,946.575
+stage,final_auc_0_60,IPGTT AUC 0-60 min (mg/dL x min),drawn in Figure 1,DM,DM2,16,27630.5,8098.07,30495,21641.2,34498.1,13237.5,35295,2024.52
+stage,final_auc_0_60,IPGTT AUC 0-60 min (mg/dL x min),drawn in Figure 1,DM1,DM1,4,34927.5,893.497,34942.5,34573.1,35296.9,33825,36000,446.749
+stage,final_auc_0_60,IPGTT AUC 0-60 min (mg/dL x min),excluded,CONTROL,Control,0,,,,,,,,
+stage,final_auc_0_60,IPGTT AUC 0-60 min (mg/dL x min),excluded,DM,DM2,2,14887.5,2428.91,14887.5,14028.8,15746.2,13170,16605,1717.5
+stage,final_auc_0_60,IPGTT AUC 0-60 min (mg/dL x min),excluded,STZ2m,STZ2m,3,11452.5,5409.25,8692.5,8336.25,13188.8,7980,17685,3123.03
+stage,final_auci_0_60,IPGTT incremental AUC 0-60 min (mg/dL x min),drawn in Figure 1,CONTROL,Control,16,2954.06,2862.21,2242.5,1350,3903.75,15,11925,715.553
+stage,final_auci_0_60,IPGTT incremental AUC 0-60 min (mg/dL x min),drawn in Figure 1,DM,DM2,16,7991.72,5730.31,7541.25,4623.75,10848.8,-1260,22965,1432.58
+stage,final_auci_0_60,IPGTT incremental AUC 0-60 min (mg/dL x min),drawn in Figure 1,DM1,DM1,4,5827.5,4717.2,6262.5,3211.88,8878.12,0,10785,2358.6
+stage,final_auci_0_60,IPGTT incremental AUC 0-60 min (mg/dL x min),excluded,CONTROL,Control,0,,,,,,,,
+stage,final_auci_0_60,IPGTT incremental AUC 0-60 min (mg/dL x min),excluded,DM,DM2,2,4627.5,625.79,4627.5,4406.25,4848.75,4185,5070,442.5
+stage,final_auci_0_60,IPGTT incremental AUC 0-60 min (mg/dL x min),excluded,STZ2m,STZ2m,3,652.5,3757.86,-1087.5,-1503.75,1938.75,-1920,4965,2169.6
+stage,followup_days,Follow-up (days),drawn in Figure 1,CONTROL,Control,16,71,20.3142,75,61,75,19,101,5.07855
+stage,followup_days,Follow-up (days),drawn in Figure 1,DM,DM2,16,80.4375,15.9665,84,71,91.25,57,103,3.99163
+stage,followup_days,Follow-up (days),drawn in Figure 1,DM1,DM1,4,56,6.97615,56.5,50.5,62,49,62,3.48807
+stage,followup_days,Follow-up (days),excluded,CONTROL,Control,0,,,,,,,,
+stage,followup_days,Follow-up (days),excluded,DM,DM2,2,104,1.41421,104,103.5,104.5,103,105,1
+stage,followup_days,Follow-up (days),excluded,STZ2m,STZ2m,3,41,5.19615,44,39.5,44,35,44,3
+stage,age_at_end_days,Age at termination (days),drawn in Figure 1,CONTROL,Control,16,130.375,11.0506,133,131,134,90,138,2.76266
+stage,age_at_end_days,Age at termination (days),drawn in Figure 1,DM,DM2,16,134.125,3.18067,133,131,136,131,139,0.795168
+stage,age_at_end_days,Age at termination (days),drawn in Figure 1,DM1,DM1,4,91.5,6.13732,93.5,89,96,83,96,3.06866
+stage,age_at_end_days,Age at termination (days),excluded,CONTROL,Control,0,,,,,,,,
+stage,age_at_end_days,Age at termination (days),excluded,DM,DM2,2,140,7.07107,140,137.5,142.5,135,145,5
+stage,age_at_end_days,Age at termination (days),excluded,STZ2m,STZ2m,3,78,0,78,78,78,78,78,0

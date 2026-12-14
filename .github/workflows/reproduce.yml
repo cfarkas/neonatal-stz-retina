@@ -1,0 +1,21 @@
+name: Verify measurements and figures
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  figures:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.10'
+          cache: pip
+          cache-dependency-path: analysis/scripts/setup/requirements-lock.txt
+      - run: sudo apt-get update && sudo apt-get install -y poppler-utils
+      - run: python -m unittest discover -s tests -v
+      - run: python reproduce.py --from-tables --check-only
+      - run: python reproduce.py --from-tables

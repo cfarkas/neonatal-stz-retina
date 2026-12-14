@@ -1,0 +1,45 @@
+animal_id,box,group,sex,stage,glycaemia_peak_mgdl,stage_label,meets_stage_criterion,has_metabolic_measurements,in_figure_1,cohort_rule,exclusion_reason
+1A1,1A,Control,Female,CONTROL,199,Control,True,True,True,"investigator-defined, 2026-11-03",
+1A2,1A,Control,Female,CONTROL,175,Control,True,True,True,"investigator-defined, 2026-11-03",
+11A1,11A,Control,Female,CONTROL,254,Control,False,True,True,"investigator-defined, 2026-11-03",
+11A2,11A,Control,Female,CONTROL,253,Control,False,True,True,"investigator-defined, 2026-11-03",
+1B1,1B,STZ,Male,DM,543,DM2,True,True,True,"investigator-defined, 2026-11-03",
+1B2,1B,STZ,Male,DM,436,DM2,True,True,True,"investigator-defined, 2026-11-03",
+1B3,1B,STZ,Male,DM,318,DM2,True,True,True,"investigator-defined, 2026-11-03",
+2A1,2A,STZ,Male,DM,506,DM2,True,True,True,"investigator-defined, 2026-11-03",
+2A2,2A,STZ,Male,DM,276,DM2,True,True,True,"investigator-defined, 2026-11-03",
+2B1,2B,Control,Female,CONTROL,189,Control,True,True,True,"investigator-defined, 2026-11-03",
+2B2,2B,Control,Female,CONTROL,148,Control,True,True,True,"investigator-defined, 2026-11-03",
+2B3,2B,Control,Female,CONTROL,136,Control,True,True,True,"investigator-defined, 2026-11-03",
+2B4,2B,STZ,Female,DM,207,DM2,False,True,False,"investigator-defined, 2026-11-03","excluded by the investigator, 2026-11-03; STZ without diabetes"
+3A,5B,Control,Female,CONTROL,162,Control,True,True,True,"investigator-defined, 2026-11-03",
+3B1,3B,STZ,Male,DM,462,DM2,True,True,True,"investigator-defined, 2026-11-03",
+3B2,3B,STZ,Male,DM,304,DM2,True,True,True,"investigator-defined, 2026-11-03",
+3B3,3B,STZ,Male,DM,600,DM2,True,True,True,"investigator-defined, 2026-11-03",
+3C1,3C,Control,Male,CONTROL,171,Control,True,True,True,"investigator-defined, 2026-11-03",
+3C2,3C,Control,Male,CONTROL,186,Control,True,True,True,"investigator-defined, 2026-11-03",
+3C3,3C,STZ,Male,DM,287,DM2,True,True,True,"investigator-defined, 2026-11-03",
+4A1,4A,STZ,Male,DM1,563,DM1,True,True,True,"investigator-defined, 2026-11-03",
+4A2,4A,STZ,Male,DM1,582,DM1,True,True,True,"investigator-defined, 2026-11-03",
+4A3,4A,STZ,Male,DM1,600,DM1,True,True,True,"investigator-defined, 2026-11-03",
+4B1,4B,STZ,Female,DM,173,DM2,False,True,False,"investigator-defined, 2026-11-03","excluded by the investigator, 2026-11-03; female, STZ without diabetes"
+4B2,4B,STZ,Female,DM,381,DM2,True,True,True,"investigator-defined, 2026-11-03",
+4B3,4B,STZ,Female,DM,426,DM2,True,True,True,"investigator-defined, 2026-11-03",
+5A1,5A,Control,Male,CONTROL,191,Control,True,True,True,"investigator-defined, 2026-11-03",
+5A2,5A,Control,Male,CONTROL,159,Control,True,True,True,"investigator-defined, 2026-11-03",
+5B1,5B,Control,Female,CONTROL,194,Control,True,True,True,"investigator-defined, 2026-11-03",
+5B2,5B,Control,Female,CONTROL,180,Control,True,True,True,"investigator-defined, 2026-11-03",
+5B3,5B,Control,Female,CONTROL,177,Control,True,True,True,"investigator-defined, 2026-11-03",
+5B4,5B,Control,Female,CONTROL,177,Control,True,True,True,"investigator-defined, 2026-11-03",
+H1,6A,STZ,Female,DM,556,DM2,True,True,True,"investigator-defined, 2026-11-03",
+H2,6A,STZ,Female,DM,467,DM2,True,True,True,"investigator-defined, 2026-11-03",
+H3,6A,STZ,Female,DM,490,DM2,True,True,True,"investigator-defined, 2026-11-03",
+M1,6B,STZ,Male,DM,442,DM2,True,True,True,"investigator-defined, 2026-11-03",
+M2,6B,STZ,Male,DM,471,DM2,True,True,True,"investigator-defined, 2026-11-03",
+M3,6B,STZ,Male,DM1,384,DM1,True,True,True,"investigator-defined, 2026-11-03",
+H4,7A,STZ,Female,STZ2m,184,STZ2m,False,True,False,"investigator-defined, 2026-11-03","excluded by the investigator, 2026-10-30; STZ2m arm, no diabetes"
+H5,7A,STZ,Female,STZ2m,163,STZ2m,False,True,False,"investigator-defined, 2026-11-03","excluded by the investigator, 2026-10-30; STZ2m arm, no diabetes"
+M5,7B,STZ,Male,STZ2m,235,STZ2m,False,True,False,"investigator-defined, 2026-11-03","excluded by the investigator, 2026-10-30; STZ2m arm, no diabetes"
+CTRERM,,Control,Male,CONTROL,,Control,False,False,False,"investigator-defined, 2026-11-03","assay-only control; no weight, fasting-glucose or IPGTT measurements"
+CTRERF1,,Control,Female,CONTROL,,Control,False,False,False,"investigator-defined, 2026-11-03","assay-only control; no weight, fasting-glucose or IPGTT measurements"
+CTRERF2,,Control,Female,CONTROL,,Control,False,False,False,"investigator-defined, 2026-11-03","assay-only control; no weight, fasting-glucose or IPGTT measurements"

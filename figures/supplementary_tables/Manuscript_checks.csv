@@ -1,0 +1,38 @@
+measure,group,value,units
+Threshold analysis,STZ,22,mice
+Peak >250 mg/dL,STZ,20,mice
+More than one reading >250 mg/dL,STZ,15,mice
+"Peak >250 mg/dL, estimate",STZ,90.90909091,%
+"Peak >250 mg/dL, 95% lower",STZ,70.83872584,%
+"Peak >250 mg/dL, 95% upper",STZ,98.8794414,%
+Threshold analysis,Control,16,mice
+Peak >250 mg/dL,Control,2,mice
+More than one reading >250 mg/dL,Control,0,mice
+"Peak >250 mg/dL, estimate",Control,12.5,%
+"Peak >250 mg/dL, 95% lower",Control,1.551360382,%
+"Peak >250 mg/dL, 95% upper",Control,38.34762368,%
+Two-sided Fisher exact test,STZ vs control,1.262276631e-06,p
+Median final_auc_0_60,Control,10698.75,mg min/dL
+Median glycaemia_peak_mgdl,Control,178.5,mg/dL
+Median age_at_end_days,Control,133,days
+Median weight_gain_g,Control,3.4,g
+Median final_auc_0_60,DM2,30495,mg min/dL
+Median glycaemia_peak_mgdl,DM2,452,mg/dL
+Median age_at_end_days,DM2,133,days
+Median weight_gain_g,DM2,6.55,g
+Median final_auc_0_60,DM1,34942.5,mg min/dL
+Median glycaemia_peak_mgdl,DM1,572.5,mg/dL
+Median age_at_end_days,DM1,93.5,days
+Median weight_gain_g,DM1,0.9,g
+LDL exceeds total cholesterol,S1,4,mice
+LDL + HDL exceeds total cholesterol,S1,7,mice
+Saline,Figure 2,12,sections
+Complete maps,Figure 2,10,sections
+Measurable GCL–ONL span,Figure 2,9,sections
+Complete maps viewed on DAPI only,Figure 2,0,sections
+Retinal sampling age,Control 3C2,129,days
+Retinal sampling age,Control 5B2,133,days
+Retinal sampling age,DM2 2A1,131,days
+Retinal sampling age,DM2 2A2,131,days
+Retinal sampling age,DM1 4A1,96,days
+Retinal sampling age,DM1 4A3,83,days

@@ -1,0 +1,64 @@
+kind,unit,window,cage_id,MODEL,group,sex_label,group_sex,cage_stage,cage_stage_detail,n_days,mean,median,sd,age_first_days,age_last_days
+food,g/mouse/day,HFD,11A,CTR_H_11,Control,Female,Control Female,CONTROL,CONTROL,6,2.55167,2.435,1.24591,102,127
+food,g/mouse/day,HFD,2A,DM_M_1,STZ,Male,STZ Male,DM,DM,5,2.64,2.71,0.830181,102,122
+food,g/mouse/day,HFD,3B,DM_M_2,STZ,Male,STZ Male,DM,DM,5,2.796,2.64,0.337239,106,126
+food,g/mouse/day,HFD,4B,DM_H_1,STZ,Female,STZ Female,DM,DM,4,1.845,1.77,0.393997,112,127
+food,g/mouse/day,HFD,6A,DM_H123,STZ,Female,STZ Female,DM,DM,3,3.12667,3.27,0.301717,118,128
+food,g/mouse/day,HFD,6B,DM_M123,STZ,Male,STZ Male,MIXED,DM;DM1,3,2.54333,2.3,0.465439,118,128
+food,g/mouse/day,baseline,1A,CTR_H_1,Control,Female,Control Female,CONTROL,CONTROL,14,2.96429,2.8,0.484827,32,97
+food,g/mouse/day,baseline,1B,DM_M_11,STZ,Male,STZ Male,DM,DM,14,3.91714,3.965,0.339738,32,97
+food,g/mouse/day,baseline,2A,DM_M_1,STZ,Male,STZ Male,DM,DM,14,4.01357,4.055,0.625024,32,97
+food,g/mouse/day,baseline,2B,CTR_H_2,Control,Female,Control Female,CONTROL,CONTROL;DM,14,2.58357,2.59,0.826714,32,97
+food,g/mouse/day,baseline,3A,CTR_H_3,Control,Female,Control Female,CONTROL,CONTROL,11,3.46,3.33,1.00159,31,81
+food,g/mouse/day,baseline,3B,DM_M_2,STZ,Male,STZ Male,DM,DM,14,4.35643,4.25,0.912162,31,96
+food,g/mouse/day,baseline,3C,CTR_M_3,Control,Male,Control Male,CONTROL,CONTROL;DM,14,3.42357,3.42,0.274608,31,96
+food,g/mouse/day,baseline,4A,DM_M_3,STZ,Male,STZ Male,DM1,DM1,14,6.53786,6.48,0.781726,32,97
+food,g/mouse/day,baseline,4B,DM_H_1,STZ,Female,STZ Female,DM,DM,14,3.935,3.705,1.32718,32,97
+food,g/mouse/day,baseline,5A,CTR_M_4,Control,Male,Control Male,CONTROL,CONTROL,14,3.16786,3.37,0.571438,32,97
+food,g/mouse/day,baseline,5B,CTR_H_4,Control,Female,Control Female,CONTROL,CONTROL,14,2.49143,2.46,0.35867,32,97
+food,g/mouse/day,baseline,6A,DM_H123,STZ,Female,STZ Female,DM,DM,8,3.91875,3.415,1.35875,48,83
+food,g/mouse/day,baseline,6B,DM_M123,STZ,Male,STZ Male,MIXED,DM;DM1,5,3.158,2.9,1.52401,48,68
+food,g/mouse/day,baseline,7A,DM_H45,STZ,Female,STZ Female,STZ2m,STZ2m,4,3.9675,4.12,0.88353,42,57
+food,g/mouse/day,baseline,7B,DM_M45,STZ,Male,STZ Male,STZ2m,STZ2m,9,5.29222,5.06,2.1595,42,82
+food,g/mouse/day,late standard chow,1A,CTR_H_1,Control,Female,Control Female,CONTROL,CONTROL,2,1.84,1.84,0.226274,107,112
+food,g/mouse/day,late standard chow,1B,DM_M_11,STZ,Male,STZ Male,DM,DM,1,2,2,,112,112
+food,g/mouse/day,late standard chow,2A,DM_M_1,STZ,Male,STZ Male,DM,DM,1,4.43,4.43,,102,102
+food,g/mouse/day,late standard chow,2B,CTR_H_2,Control,Female,Control Female,CONTROL,CONTROL;DM,4,2.3825,2.25,0.62222,102,117
+food,g/mouse/day,late standard chow,3B,DM_M_2,STZ,Male,STZ Male,DM,DM,1,1.78,1.78,,101,101
+food,g/mouse/day,late standard chow,3C,CTR_M_3,Control,Male,Control Male,CONTROL,CONTROL;DM,4,4.23,3.99,1.28128,101,121
+food,g/mouse/day,late standard chow,4A,DM_M_3,STZ,Male,STZ Male,DM1,DM1,1,5,5,,102,102
+food,g/mouse/day,late standard chow,4B,DM_H_1,STZ,Female,STZ Female,DM,DM,2,3.13,3.13,0.494975,102,107
+food,g/mouse/day,late standard chow,5A,CTR_M_4,Control,Male,Control Male,CONTROL,CONTROL,7,3.55,3.6,1.27159,102,132
+food,g/mouse/day,late standard chow,5B,CTR_H_4,Control,Female,Control Female,CONTROL,CONTROL,6,2.41833,2.75,0.804448,102,132
+water,mL/mouse/day,HFD,11A,CTR_H_11,Control,Female,Control Female,CONTROL,CONTROL,3,5.21,5,2.19256,102,112
+water,mL/mouse/day,HFD,2A,DM_M_1,STZ,Male,STZ Male,DM,DM,2,7.455,7.455,4.34871,107,112
+water,mL/mouse/day,HFD,3B,DM_M_2,STZ,Male,STZ Male,DM,DM,5,6.682,8.33,2.53072,106,126
+water,mL/mouse/day,HFD,4B,DM_H_1,STZ,Female,STZ Female,DM,DM,2,5.205,5.205,4.41942,122,127
+water,mL/mouse/day,HFD,5B,CTR_H_4,Control,Female,Control Female,CONTROL,CONTROL,2,6.25,6.25,4.1295,122,127
+water,mL/mouse/day,HFD,6A,DM_H123,STZ,Female,STZ Female,DM,DM,7,13.9286,15,3.0337,118,148
+water,mL/mouse/day,HFD,6B,DM_M123,STZ,Male,STZ Male,MIXED,DM;DM1,4,8.4525,8.125,3.06578,118,133
+water,mL/mouse/day,baseline,1A,CTR_H_1,Control,Female,Control Female,CONTROL,CONTROL,14,3.90714,4.17,1.04897,32,97
+water,mL/mouse/day,baseline,1B,DM_M_11,STZ,Male,STZ Male,DM,DM,14,5.98214,5.835,1.72879,32,97
+water,mL/mouse/day,baseline,2A,DM_M_1,STZ,Male,STZ Male,DM,DM,14,5.46071,5,3.1364,32,97
+water,mL/mouse/day,baseline,2B,CTR_H_2,Control,Female,Control Female,CONTROL,CONTROL;DM,14,3.57929,3.75,1.32201,32,97
+water,mL/mouse/day,baseline,3A,CTR_H_3,Control,Female,Control Female,CONTROL,CONTROL,11,4.78818,5,3.95033,31,81
+water,mL/mouse/day,baseline,3B,DM_M_2,STZ,Male,STZ Male,DM,DM,14,9.69143,10,2.54343,31,96
+water,mL/mouse/day,baseline,3C,CTR_M_3,Control,Male,Control Male,CONTROL,CONTROL;DM,14,4.07714,3.33,1.49447,31,96
+water,mL/mouse/day,baseline,4A,DM_M_3,STZ,Male,STZ Male,DM1,DM1,14,19.225,19.72,5.36512,32,97
+water,mL/mouse/day,baseline,4B,DM_H_1,STZ,Female,STZ Female,DM,DM,14,5.75429,5.56,2.01616,32,97
+water,mL/mouse/day,baseline,5A,CTR_M_4,Control,Male,Control Male,CONTROL,CONTROL,14,4.27071,3.75,2.07613,32,97
+water,mL/mouse/day,baseline,5B,CTR_H_4,Control,Female,Control Female,CONTROL,CONTROL,14,3.63929,2.815,1.73568,32,97
+water,mL/mouse/day,baseline,6A,DM_H123,STZ,Female,STZ Female,DM,DM,12,13.8658,14.09,5.33296,48,103
+water,mL/mouse/day,baseline,6B,DM_M123,STZ,Male,STZ Male,MIXED,DM;DM1,8,6.985,6.46,3.49559,48,83
+water,mL/mouse/day,baseline,7A,DM_H45,STZ,Female,STZ Female,STZ2m,STZ2m,6,5.67,6.34,1.90475,42,67
+water,mL/mouse/day,baseline,7B,DM_M45,STZ,Male,STZ Male,STZ2m,STZ2m,10,9.295,8.54,3.53454,42,87
+water,mL/mouse/day,late standard chow,1A,CTR_H_1,Control,Female,Control Female,CONTROL,CONTROL,3,3.78667,4.17,1.44369,102,112
+water,mL/mouse/day,late standard chow,1B,DM_M_11,STZ,Male,STZ Male,DM,DM,2,6.115,6.115,0.784889,102,112
+water,mL/mouse/day,late standard chow,2A,DM_M_1,STZ,Male,STZ Male,DM,DM,2,5.085,5.085,1.29401,102,107
+water,mL/mouse/day,late standard chow,2B,CTR_H_2,Control,Female,Control Female,CONTROL,CONTROL;DM,5,3.87,3.33,1.04936,102,122
+water,mL/mouse/day,late standard chow,3B,DM_M_2,STZ,Male,STZ Male,DM,DM,1,10,10,,101,101
+water,mL/mouse/day,late standard chow,3C,CTR_M_3,Control,Male,Control Male,CONTROL,CONTROL;DM,4,3.9775,3.89,1.56985,101,121
+water,mL/mouse/day,late standard chow,4A,DM_M_3,STZ,Male,STZ Male,DM1,DM1,1,13.33,13.33,,102,102
+water,mL/mouse/day,late standard chow,4B,DM_H_1,STZ,Female,STZ Female,DM,DM,4,4.4525,4.005,1.57536,102,122
+water,mL/mouse/day,late standard chow,5A,CTR_M_4,Control,Male,Control Male,CONTROL,CONTROL,7,4.14143,3.75,1.19103,102,132
+water,mL/mouse/day,late standard chow,5B,CTR_H_4,Control,Female,Control Female,CONTROL,CONTROL,6,2.58333,2.5,0.204124,102,132

@@ -1,0 +1,897 @@
+cage_id,MODEL,timepoint,value,kind,unit,is_hfd,day,round,induction,sex,age_days,has_age,cage_animals,n_stages_in_cage,cage_stage,cage_stage_detail,cage_stage_source,group,sex_label,group_sex,window,in_age_curve,stage_label,date
+1A,CTR_H_1,T1,3.83,food,g/mouse/day,False,1,1,CONTROL,FEMALE,32,True,1A1;1A2,1,CONTROL,CONTROL,DATA_BASE.csv: every animal in the cage,Control,Female,Control Female,baseline,True,Control,2025-05-22
+1B,DM_M_11,T1,3.33,food,g/mouse/day,False,1,1,STZ,MALE,32,True,1B1;1B2;1B3,1,DM,DM,DATA_BASE.csv: every animal in the cage,STZ,Male,STZ Male,baseline,True,DM2,2025-05-22
+2A,DM_M_1,T1,4.33,food,g/mouse/day,False,1,1,STZ,MALE,32,True,2A1;2A2,1,DM,DM,DATA_BASE.csv: every animal in the cage,STZ,Male,STZ Male,baseline,True,DM2,2025-05-26
+2B,CTR_H_2,T1,1,food,g/mouse/day,False,1,1,CONTROL,FEMALE,32,True,2B1;2B2;2B3;2B4,2,CONTROL,CONTROL;DM,"assigned by the investigator, 2026-11-03",Control,Female,Control Female,baseline,True,Control,2025-05-26
+3A,CTR_H_3,T1,4.67,food,g/mouse/day,False,1,1,CONTROL,FEMALE,31,True,3A,1,CONTROL,CONTROL,DATA_BASE.csv: every animal in the cage,Control,Female,Control Female,baseline,True,Control,2025-05-27
+3B,DM_M_2,T1,4.72,food,g/mouse/day,False,1,1,STZ,MALE,31,True,3B1;3B2;3B3,1,DM,DM,DATA_BASE.csv: every animal in the cage,STZ,Male,STZ Male,baseline,True,DM2,2025-05-27
+3C,CTR_M_3,T1,3.67,food,g/mouse/day,False,1,1,CONTROL,MALE,31,True,3C1;3C2;3C3,2,CONTROL,CONTROL;DM,"assigned by the investigator, 2026-11-03",Control,Male,Control Male,baseline,True,Control,2025-05-27
+4A,DM_M_3,T1,6.33,food,g/mouse/day,False,1,1,STZ,MALE,32,True,4A1;4A2;4A3,1,DM1,DM1,DATA_BASE.csv: every animal in the cage,STZ,Male,STZ Male,baseline,True,DM1,2025-06-04
+4B,DM_H_1,T1,4.11,food,g/mouse/day,False,1,1,STZ,FEMALE,32,True,4B1;4B2;4B3,1,DM,DM,DATA_BASE.csv: every animal in the cage,STZ,Female,STZ Female,baseline,True,DM2,2025-06-04
+5A,CTR_M_4,T1,4.08,food,g/mouse/day,False,1,1,CONTROL,MALE,32,True,5A1;5A2,1,CONTROL,CONTROL,DATA_BASE.csv: every animal in the cage,Control,Male,Control Male,baseline,True,Control,2025-06-06
+5B,CTR_H_4,T1,2.67,food,g/mouse/day,False,1,1,CONTROL,FEMALE,32,True,5B1;5B2;5B3;5B4,1,CONTROL,CONTROL,DATA_BASE.csv: every animal in the cage,Control,Female,Control Female,baseline,True,Control,2025-06-06
+11A,CTR_H_11,T1,,food,g/mouse/day,False,1,1,CONTROL,FEMALE,32,True,11A1;11A2,1,CONTROL,CONTROL,DATA_BASE.csv: every animal in the cage,Control,Female,Control Female,baseline,False,Control,2025-05-22
+6A,DM_H123,T1,7.01,food,g/mouse/day,False,1,1,STZ,FEMALE,48,True,H1;H2;H3,1,DM,DM,DATA_BASE.csv: every animal in the cage,STZ,Female,STZ Female,baseline,True,DM2,2026-03-03
+6B,DM_M123,T1,5.47,food,g/mouse/day,False,1,1,STZ,MALE,48,True,M1;M2;M3;M4,2,MIXED,DM;DM1,"assigned by the investigator, 2026-11-03",STZ,Male,STZ Male,baseline,True,Mixed cage,2026-03-03
+7A,DM_H45,T1,3.94,food,g/mouse/day,False,1,1,STZ,FEMALE,42,True,H4;H5,1,STZ2m,STZ2m,DATA_BASE.csv: every animal in the cage,STZ,Female,STZ Female,baseline,True,STZ2m,2026-05-11
+7B,DM_M45,T1,3.13,food,g/mouse/day,False,1,1,STZ,MALE,42,True,M5,1,STZ2m,STZ2m,DATA_BASE.csv: every animal in the cage,STZ,Male,STZ Male,baseline,True,STZ2m,2026-05-11
+1A,CTR_H_1,T2,3.5,food,g/mouse/day,False,2,2,CONTROL,FEMALE,37,True,1A1;1A2,1,CONTROL,CONTROL,DATA_BASE.csv: every animal in the cage,Control,Female,Control Female,baseline,True,Control,2025-05-27
+1B,DM_M_11,T2,4.33,food,g/mouse/day,False,2,2,STZ,MALE,37,True,1B1;1B2;1B3,1,DM,DM,DATA_BASE.csv: every animal in the cage,STZ,Male,STZ Male,baseline,True,DM2,2025-05-27
+2A,DM_M_1,T2,4.5,food,g/mouse/day,False,2,2,STZ,MALE,37,True,2A1;2A2,1,DM,DM,DATA_BASE.csv: every animal in the cage,STZ,Male,STZ Male,baseline,True,DM2,2025-05-31
+2B,CTR_H_2,T2,1.25,food,g/mouse/day,False,2,2,CONTROL,FEMALE,37,True,2B1;2B2;2B3;2B4,2,CONTROL,CONTROL;DM,"assigned by the investigator, 2026-11-03",Control,Female,Control Female,baseline,True,Control,2025-05-31
+3A,CTR_H_3,T2,1,food,g/mouse/day,False,2,2,CONTROL,FEMALE,36,True,3A,1,CONTROL,CONTROL,DATA_BASE.csv: every animal in the cage,Control,Female,Control Female,baseline,True,Control,2025-06-01
+3B,DM_M_2,T2,4,food,g/mouse/day,False,2,2,STZ,MALE,36,True,3B1;3B2;3B3,1,DM,DM,DATA_BASE.csv: every animal in the cage,STZ,Male,STZ Male,baseline,True,DM2,2025-06-01
+3C,CTR_M_3,T2,3.33,food,g/mouse/day,False,2,2,CONTROL,MALE,36,True,3C1;3C2;3C3,2,CONTROL,CONTROL;DM,"assigned by the investigator, 2026-11-03",Control,Male,Control Male,baseline,True,Control,2025-06-01
+4A,DM_M_3,T2,5.33,food,g/mouse/day,False,2,2,STZ,MALE,37,True,4A1;4A2;4A3,1,DM1,DM1,DATA_BASE.csv: every animal in the cage,STZ,Male,STZ Male,baseline,True,DM1,2025-06-09
+4B,DM_H_1,T2,4.33,food,g/mouse/day,False,2,2,STZ,FEMALE,37,True,4B1;4B2;4B3,1,DM,DM,DATA_BASE.csv: every animal in the cage,STZ,Female,STZ Female,baseline,True,DM2,2025-06-09
+5A,CTR_M_4,T2,2,food,g/mouse/day,False,2,2,CONTROL,MALE,37,True,5A1;5A2,1,CONTROL,CONTROL,DATA_BASE.csv: every animal in the cage,Control,Male,Control Male,baseline,True,Control,2025-06-11
+5B,CTR_H_4,T2,2,food,g/mouse/day,False,2,2,CONTROL,FEMALE,37,True,5B1;5B2;5B3;5B4,1,CONTROL,CONTROL,DATA_BASE.csv: every animal in the cage,Control,Female,Control Female,baseline,True,Control,2025-06-11
+11A,CTR_H_11,T2,,food,g/mouse/day,False,2,2,CONTROL,FEMALE,37,True,11A1;11A2,1,CONTROL,CONTROL,DATA_BASE.csv: every animal in the cage,Control,Female,Control Female,baseline,False,Control,2025-05-27
+6A,DM_H123,T2,3.16,food,g/mouse/day,False,2,2,STZ,FEMALE,53,True,H1;H2;H3,1,DM,DM,DATA_BASE.csv: every animal in the cage,STZ,Female,STZ Female,baseline,True,DM2,2026-03-08
+6B,DM_M123,T2,1.4,food,g/mouse/day,False,2,2,STZ,MALE,53,True,M1;M2;M3;M4,2,MIXED,DM;DM1,"assigned by the investigator, 2026-11-03",STZ,Male,STZ Male,baseline,True,Mixed cage,2026-03-08
+7A,DM_H45,T2,4.3,food,g/mouse/day,False,2,2,STZ,FEMALE,47,True,H4;H5,1,STZ2m,STZ2m,DATA_BASE.csv: every animal in the cage,STZ,Female,STZ Female,baseline,True,STZ2m,2026-05-16
+7B,DM_M45,T2,8.5,food,g/mouse/day,False,2,2,STZ,MALE,47,True,M5,1,STZ2m,STZ2m,DATA_BASE.csv: every animal in the cage,STZ,Male,STZ Male,baseline,True,STZ2m,2026-05-16
+1A,CTR_H_1,T3,3.5,food,g/mouse/day,False,3,3,CONTROL,FEMALE,42,True,1A1;1A2,1,CONTROL,CONTROL,DATA_BASE.csv: every animal in the cage,Control,Female,Control Female,baseline,True,Control,2025-06-01
+1B,DM_M_11,T3,3.93,food,g/mouse/day,False,3,3,STZ,MALE,42,True,1B1;1B2;1B3,1,DM,DM,DATA_BASE.csv: every animal in the cage,STZ,Male,STZ Male,baseline,True,DM2,2025-06-01
+2A,DM_M_1,T3,5.5,food,g/mouse/day,False,3,3,STZ,MALE,42,True,2A1;2A2,1,DM,DM,DATA_BASE.csv: every animal in the cage,STZ,Male,STZ Male,baseline,True,DM2,2025-06-05
+2B,CTR_H_2,T3,4.5,food,g/mouse/day,False,3,3,CONTROL,FEMALE,42,True,2B1;2B2;2B3;2B4,2,CONTROL,CONTROL;DM,"assigned by the investigator, 2026-11-03",Control,Female,Control Female,baseline,True,Control,2025-06-05
+3A,CTR_H_3,T3,4,food,g/mouse/day,False,3,3,CONTROL,FEMALE,41,True,3A,1,CONTROL,CONTROL,DATA_BASE.csv: every animal in the cage,Control,Female,Control Female,baseline,True,Control,2025-06-06
+3B,DM_M_2,T3,6.67,food,g/mouse/day,False,3,3,STZ,MALE,41,True,3B1;3B2;3B3,1,DM,DM,DATA_BASE.csv: every animal in the cage,STZ,Male,STZ Male,baseline,True,DM2,2025-06-06
+3C,CTR_M_3,T3,4.17,food,g/mouse/day,False,3,3,CONTROL,MALE,41,True,3C1;3C2;3C3,2,CONTROL,CONTROL;DM,"assigned by the investigator, 2026-11-03",Control,Male,Control Male,baseline,True,Control,2025-06-06
+4A,DM_M_3,T3,7,food,g/mouse/day,False,3,3,STZ,MALE,42,True,4A1;4A2;4A3,1,DM1,DM1,DATA_BASE.csv: every animal in the cage,STZ,Male,STZ Male,baseline,True,DM1,2025-06-14
+4B,DM_H_1,T3,4.47,food,g/mouse/day,False,3,3,STZ,FEMALE,42,True,4B1;4B2;4B3,1,DM,DM,DATA_BASE.csv: every animal in the cage,STZ,Female,STZ Female,baseline,True,DM2,2025-06-14
+5A,CTR_M_4,T3,2.5,food,g/mouse/day,False,3,3,CONTROL,MALE,42,True,5A1;5A2,1,CONTROL,CONTROL,DATA_BASE.csv: every animal in the cage,Control,Male,Control Male,baseline,True,Control,2025-06-16
+5B,CTR_H_4,T3,3.38,food,g/mouse/day,False,3,3,CONTROL,FEMALE,42,True,5B1;5B2;5B3;5B4,1,CONTROL,CONTROL,DATA_BASE.csv: every animal in the cage,Control,Female,Control Female,baseline,True,Control,2025-06-16
+11A,CTR_H_11,T3,,food,g/mouse/day,False,3,3,CONTROL,FEMALE,42,True,11A1;11A2,1,CONTROL,CONTROL,DATA_BASE.csv: every animal in the cage,Control,Female,Control Female,baseline,False,Control,2025-06-01
+6A,DM_H123,T3,3.47,food,g/mouse/day,False,3,3,STZ,FEMALE,58,True,H1;H2;H3,1,DM,DM,DATA_BASE.csv: every animal in the cage,STZ,Female,STZ Female,baseline,True,DM2,2026-03-13
+6B,DM_M123,T3,2.4,food,g/mouse/day,False,3,3,STZ,MALE,58,True,M1;M2;M3;M4,2,MIXED,DM;DM1,"assigned by the investigator, 2026-11-03",STZ,Male,STZ Male,baseline,True,Mixed cage,2026-03-13
+7A,DM_H45,T3,4.86,food,g/mouse/day,False,3,3,STZ,FEMALE,52,True,H4;H5,1,STZ2m,STZ2m,DATA_BASE.csv: every animal in the cage,STZ,Female,STZ Female,baseline,True,STZ2m,2026-05-21
+7B,DM_M45,T3,5.4,food,g/mouse/day,False,3,3,STZ,MALE,52,True,M5,1,STZ2m,STZ2m,DATA_BASE.csv: every animal in the cage,STZ,Male,STZ Male,baseline,True,STZ2m,2026-05-21
+1A,CTR_H_1,T4,2.46,food,g/mouse/day,False,4,4,CONTROL,FEMALE,47,True,1A1;1A2,1,CONTROL,CONTROL,DATA_BASE.csv: every animal in the cage,Control,Female,Control Female,baseline,True,Control,2025-06-06
+1B,DM_M_11,T4,4.1,food,g/mouse/day,False,4,4,STZ,MALE,47,True,1B1;1B2;1B3,1,DM,DM,DATA_BASE.csv: every animal in the cage,STZ,Male,STZ Male,baseline,True,DM2,2025-06-06
+2A,DM_M_1,T4,3.5,food,g/mouse/day,False,4,4,STZ,MALE,47,True,2A1;2A2,1,DM,DM,DATA_BASE.csv: every animal in the cage,STZ,Male,STZ Male,baseline,True,DM2,2025-06-10
+2B,CTR_H_2,T4,2.38,food,g/mouse/day,False,4,4,CONTROL,FEMALE,47,True,2B1;2B2;2B3;2B4,2,CONTROL,CONTROL;DM,"assigned by the investigator, 2026-11-03",Control,Female,Control Female,baseline,True,Control,2025-06-10
+3A,CTR_H_3,T4,3,food,g/mouse/day,False,4,4,CONTROL,FEMALE,46,True,3A,1,CONTROL,CONTROL,DATA_BASE.csv: every animal in the cage,Control,Female,Control Female,baseline,True,Control,2025-06-11
+3B,DM_M_2,T4,4.17,food,g/mouse/day,False,4,4,STZ,MALE,46,True,3B1;3B2;3B3,1,DM,DM,DATA_BASE.csv: every animal in the cage,STZ,Male,STZ Male,baseline,True,DM2,2025-06-11
+3C,CTR_M_3,T4,3.42,food,g/mouse/day,False,4,4,CONTROL,MALE,46,True,3C1;3C2;3C3,2,CONTROL,CONTROL;DM,"assigned by the investigator, 2026-11-03",Control,Male,Control Male,baseline,True,Control,2025-06-11
+4A,DM_M_3,T4,6.17,food,g/mouse/day,False,4,4,STZ,MALE,47,True,4A1;4A2;4A3,1,DM1,DM1,DATA_BASE.csv: every animal in the cage,STZ,Male,STZ Male,baseline,True,DM1,2025-06-19
+4B,DM_H_1,T4,3.8,food,g/mouse/day,False,4,4,STZ,FEMALE,47,True,4B1;4B2;4B3,1,DM,DM,DATA_BASE.csv: every animal in the cage,STZ,Female,STZ Female,baseline,True,DM2,2025-06-19
+5A,CTR_M_4,T4,3.5,food,g/mouse/day,False,4,4,CONTROL,MALE,47,True,5A1;5A2,1,CONTROL,CONTROL,DATA_BASE.csv: every animal in the cage,Control,Male,Control Male,baseline,True,Control,2025-06-21
+5B,CTR_H_4,T4,2.31,food,g/mouse/day,False,4,4,CONTROL,FEMALE,47,True,5B1;5B2;5B3;5B4,1,CONTROL,CONTROL,DATA_BASE.csv: every animal in the cage,Control,Female,Control Female,baseline,True,Control,2025-06-21
+11A,CTR_H_11,T4,,food,g/mouse/day,False,4,4,CONTROL,FEMALE,47,True,11A1;11A2,1,CONTROL,CONTROL,DATA_BASE.csv: every animal in the cage,Control,Female,Control Female,baseline,False,Control,2025-06-06
+6A,DM_H123,T4,4.67,food,g/mouse/day,False,4,4,STZ,FEMALE,63,True,H1;H2;H3,1,DM,DM,DATA_BASE.csv: every animal in the cage,STZ,Female,STZ Female,baseline,True,DM2,2026-03-18
+6B,DM_M123,T4,3.62,food,g/mouse/day,False,4,4,STZ,MALE,63,True,M1;M2;M3;M4,2,MIXED,DM;DM1,"assigned by the investigator, 2026-11-03",STZ,Male,STZ Male,baseline,True,Mixed cage,2026-03-18
+7A,DM_H45,T4,2.77,food,g/mouse/day,False,4,4,STZ,FEMALE,57,True,H4;H5,1,STZ2m,STZ2m,DATA_BASE.csv: every animal in the cage,STZ,Female,STZ Female,baseline,True,STZ2m,2026-05-26
+7B,DM_M45,T4,2.88,food,g/mouse/day,False,4,4,STZ,MALE,57,True,M5,1,STZ2m,STZ2m,DATA_BASE.csv: every animal in the cage,STZ,Male,STZ Male,baseline,True,STZ2m,2026-05-26
+1A,CTR_H_1,T5,3.08,food,g/mouse/day,False,5,5,CONTROL,FEMALE,52,True,1A1;1A2,1,CONTROL,CONTROL,DATA_BASE.csv: every animal in the cage,Control,Female,Control Female,baseline,True,Control,2025-06-11
+1B,DM_M_11,T5,4.2,food,g/mouse/day,False,5,5,STZ,MALE,52,True,1B1;1B2;1B3,1,DM,DM,DATA_BASE.csv: every animal in the cage,STZ,Male,STZ Male,baseline,True,DM2,2025-06-11
+2A,DM_M_1,T5,4.07,food,g/mouse/day,False,5,5,STZ,MALE,52,True,2A1;2A2,1,DM,DM,DATA_BASE.csv: every animal in the cage,STZ,Male,STZ Male,baseline,True,DM2,2025-06-15
+2B,CTR_H_2,T5,3.05,food,g/mouse/day,False,5,5,CONTROL,FEMALE,52,True,2B1;2B2;2B3;2B4,2,CONTROL,CONTROL;DM,"assigned by the investigator, 2026-11-03",Control,Female,Control Female,baseline,True,Control,2025-06-15
+3A,CTR_H_3,T5,3.67,food,g/mouse/day,False,5,5,CONTROL,FEMALE,51,True,3A,1,CONTROL,CONTROL,DATA_BASE.csv: every animal in the cage,Control,Female,Control Female,baseline,True,Control,2025-06-16
+3B,DM_M_2,T5,4.81,food,g/mouse/day,False,5,5,STZ,MALE,51,True,3B1;3B2;3B3,1,DM,DM,DATA_BASE.csv: every animal in the cage,STZ,Male,STZ Male,baseline,True,DM2,2025-06-16
+3C,CTR_M_3,T5,3.42,food,g/mouse/day,False,5,5,CONTROL,MALE,51,True,3C1;3C2;3C3,2,CONTROL,CONTROL;DM,"assigned by the investigator, 2026-11-03",Control,Male,Control Male,baseline,True,Control,2025-06-16
+4A,DM_M_3,T5,6.78,food,g/mouse/day,False,5,5,STZ,MALE,52,True,4A1;4A2;4A3,1,DM1,DM1,DATA_BASE.csv: every animal in the cage,STZ,Male,STZ Male,baseline,True,DM1,2025-06-24
+4B,DM_H_1,T5,3.89,food,g/mouse/day,False,5,5,STZ,FEMALE,52,True,4B1;4B2;4B3,1,DM,DM,DATA_BASE.csv: every animal in the cage,STZ,Female,STZ Female,baseline,True,DM2,2025-06-24
+5A,CTR_M_4,T5,3.5,food,g/mouse/day,False,5,5,CONTROL,MALE,52,True,5A1;5A2,1,CONTROL,CONTROL,DATA_BASE.csv: every animal in the cage,Control,Male,Control Male,baseline,True,Control,2025-06-26
+5B,CTR_H_4,T5,2.67,food,g/mouse/day,False,5,5,CONTROL,FEMALE,52,True,5B1;5B2;5B3;5B4,1,CONTROL,CONTROL,DATA_BASE.csv: every animal in the cage,Control,Female,Control Female,baseline,True,Control,2025-06-26
+11A,CTR_H_11,T5,,food,g/mouse/day,False,5,5,CONTROL,FEMALE,52,True,11A1;11A2,1,CONTROL,CONTROL,DATA_BASE.csv: every animal in the cage,Control,Female,Control Female,baseline,False,Control,2025-06-11
+6A,DM_H123,T5,3.36,food,g/mouse/day,False,5,5,STZ,FEMALE,68,True,H1;H2;H3,1,DM,DM,DATA_BASE.csv: every animal in the cage,STZ,Female,STZ Female,baseline,True,DM2,2026-03-23
+6B,DM_M123,T5,2.9,food,g/mouse/day,False,5,5,STZ,MALE,68,True,M1;M2;M3;M4,2,MIXED,DM;DM1,"assigned by the investigator, 2026-11-03",STZ,Male,STZ Male,baseline,True,Mixed cage,2026-03-23
+7A,DM_H45,T5,,food,g/mouse/day,False,5,5,STZ,FEMALE,62,True,H4;H5,1,STZ2m,STZ2m,DATA_BASE.csv: every animal in the cage,STZ,Female,STZ Female,baseline,False,STZ2m,2026-05-31
+7B,DM_M45,T5,5.06,food,g/mouse/day,False,5,5,STZ,MALE,62,True,M5,1,STZ2m,STZ2m,DATA_BASE.csv: every animal in the cage,STZ,Male,STZ Male,baseline,True,STZ2m,2026-05-31
+1A,CTR_H_1,T6,2.75,food,g/mouse/day,False,6,6,CONTROL,FEMALE,57,True,1A1;1A2,1,CONTROL,CONTROL,DATA_BASE.csv: every animal in the cage,Control,Female,Control Female,baseline,True,Control,2025-06-16
+1B,DM_M_11,T6,4.17,food,g/mouse/day,False,6,6,STZ,MALE,57,True,1B1;1B2;1B3,1,DM,DM,DATA_BASE.csv: every animal in the cage,STZ,Male,STZ Male,baseline,True,DM2,2025-06-16
+2A,DM_M_1,T6,3.35,food,g/mouse/day,False,6,6,STZ,MALE,57,True,2A1;2A2,1,DM,DM,DATA_BASE.csv: every animal in the cage,STZ,Male,STZ Male,baseline,True,DM2,2025-06-20
+2B,CTR_H_2,T6,2.43,food,g/mouse/day,False,6,6,CONTROL,FEMALE,57,True,2B1;2B2;2B3;2B4,2,CONTROL,CONTROL;DM,"assigned by the investigator, 2026-11-03",Control,Female,Control Female,baseline,True,Control,2025-06-20
+3A,CTR_H_3,T6,3,food,g/mouse/day,False,6,6,CONTROL,FEMALE,56,True,3A,1,CONTROL,CONTROL,DATA_BASE.csv: every animal in the cage,Control,Female,Control Female,baseline,True,Control,2025-06-21
+3B,DM_M_2,T6,4,food,g/mouse/day,False,6,6,STZ,MALE,56,True,3B1;3B2;3B3,1,DM,DM,DATA_BASE.csv: every animal in the cage,STZ,Male,STZ Male,baseline,True,DM2,2025-06-21
+3C,CTR_M_3,T6,3.23,food,g/mouse/day,False,6,6,CONTROL,MALE,56,True,3C1;3C2;3C3,2,CONTROL,CONTROL;DM,"assigned by the investigator, 2026-11-03",Control,Male,Control Male,baseline,True,Control,2025-06-21
+4A,DM_M_3,T6,6.33,food,g/mouse/day,False,6,6,STZ,MALE,57,True,4A1;4A2;4A3,1,DM1,DM1,DATA_BASE.csv: every animal in the cage,STZ,Male,STZ Male,baseline,True,DM1,2025-06-29
+4B,DM_H_1,T6,3,food,g/mouse/day,False,6,6,STZ,FEMALE,57,True,4B1;4B2;4B3,1,DM,DM,DATA_BASE.csv: every animal in the cage,STZ,Female,STZ Female,baseline,True,DM2,2025-06-29
+5A,CTR_M_4,T6,2.25,food,g/mouse/day,False,6,6,CONTROL,MALE,57,True,5A1;5A2,1,CONTROL,CONTROL,DATA_BASE.csv: every animal in the cage,Control,Male,Control Male,baseline,True,Control,2025-07-01
+5B,CTR_H_4,T6,2.25,food,g/mouse/day,False,6,6,CONTROL,FEMALE,57,True,5B1;5B2;5B3;5B4,1,CONTROL,CONTROL,DATA_BASE.csv: every animal in the cage,Control,Female,Control Female,baseline,True,Control,2025-07-01
+11A,CTR_H_11,T6,,food,g/mouse/day,False,6,6,CONTROL,FEMALE,57,True,11A1;11A2,1,CONTROL,CONTROL,DATA_BASE.csv: every animal in the cage,Control,Female,Control Female,baseline,False,Control,2025-06-16
+6A,DM_H123,T6,3.62,food,g/mouse/day,False,6,6,STZ,FEMALE,73,True,H1;H2;H3,1,DM,DM,DATA_BASE.csv: every animal in the cage,STZ,Female,STZ Female,baseline,True,DM2,2026-03-28
+6B,DM_M123,T6,,food,g/mouse/day,False,6,6,STZ,MALE,73,True,M1;M2;M3;M4,2,MIXED,DM;DM1,"assigned by the investigator, 2026-11-03",STZ,Male,STZ Male,baseline,False,Mixed cage,2026-03-28
+7A,DM_H45,T6,,food,g/mouse/day,False,6,6,STZ,FEMALE,67,True,H4;H5,1,STZ2m,STZ2m,DATA_BASE.csv: every animal in the cage,STZ,Female,STZ Female,baseline,False,STZ2m,2026-06-05
+7B,DM_M45,T6,3.6,food,g/mouse/day,False,6,6,STZ,MALE,67,True,M5,1,STZ2m,STZ2m,DATA_BASE.csv: every animal in the cage,STZ,Male,STZ Male,baseline,True,STZ2m,2026-06-05
+1A,CTR_H_1,T7,3.58,food,g/mouse/day,False,7,7,CONTROL,FEMALE,62,True,1A1;1A2,1,CONTROL,CONTROL,DATA_BASE.csv: every animal in the cage,Control,Female,Control Female,baseline,True,Control,2025-06-21
+1B,DM_M_11,T7,3.78,food,g/mouse/day,False,7,7,STZ,MALE,62,True,1B1;1B2;1B3,1,DM,DM,DATA_BASE.csv: every animal in the cage,STZ,Male,STZ Male,baseline,True,DM2,2025-06-21
+2A,DM_M_1,T7,4.08,food,g/mouse/day,False,7,7,STZ,MALE,62,True,2A1;2A2,1,DM,DM,DATA_BASE.csv: every animal in the cage,STZ,Male,STZ Male,baseline,True,DM2,2025-06-25
+2B,CTR_H_2,T7,3.17,food,g/mouse/day,False,7,7,CONTROL,FEMALE,62,True,2B1;2B2;2B3;2B4,2,CONTROL,CONTROL;DM,"assigned by the investigator, 2026-11-03",Control,Female,Control Female,baseline,True,Control,2025-06-25
+3A,CTR_H_3,T7,4.43,food,g/mouse/day,False,7,7,CONTROL,FEMALE,61,True,3A,1,CONTROL,CONTROL,DATA_BASE.csv: every animal in the cage,Control,Female,Control Female,baseline,True,Control,2025-06-26
+3B,DM_M_2,T7,4.51,food,g/mouse/day,False,7,7,STZ,MALE,61,True,3B1;3B2;3B3,1,DM,DM,DATA_BASE.csv: every animal in the cage,STZ,Male,STZ Male,baseline,True,DM2,2025-06-26
+3C,CTR_M_3,T7,3.44,food,g/mouse/day,False,7,7,CONTROL,MALE,61,True,3C1;3C2;3C3,2,CONTROL,CONTROL;DM,"assigned by the investigator, 2026-11-03",Control,Male,Control Male,baseline,True,Control,2025-06-26
+4A,DM_M_3,T7,6.56,food,g/mouse/day,False,7,7,STZ,MALE,62,True,4A1;4A2;4A3,1,DM1,DM1,DATA_BASE.csv: every animal in the cage,STZ,Male,STZ Male,baseline,True,DM1,2025-07-04
+4B,DM_H_1,T7,3.61,food,g/mouse/day,False,7,7,STZ,FEMALE,62,True,4B1;4B2;4B3,1,DM,DM,DATA_BASE.csv: every animal in the cage,STZ,Female,STZ Female,baseline,True,DM2,2025-07-04
+5A,CTR_M_4,T7,3.58,food,g/mouse/day,False,7,7,CONTROL,MALE,62,True,5A1;5A2,1,CONTROL,CONTROL,DATA_BASE.csv: every animal in the cage,Control,Male,Control Male,baseline,True,Control,2025-07-06
+5B,CTR_H_4,T7,2.5,food,g/mouse/day,False,7,7,CONTROL,FEMALE,62,True,5B1;5B2;5B3;5B4,1,CONTROL,CONTROL,DATA_BASE.csv: every animal in the cage,Control,Female,Control Female,baseline,True,Control,2025-07-06
+11A,CTR_H_11,T7,,food,g/mouse/day,False,7,7,CONTROL,FEMALE,62,True,11A1;11A2,1,CONTROL,CONTROL,DATA_BASE.csv: every animal in the cage,Control,Female,Control Female,baseline,False,Control,2025-06-21
+6A,DM_H123,T7,2.88,food,g/mouse/day,False,7,7,STZ,FEMALE,78,True,H1;H2;H3,1,DM,DM,DATA_BASE.csv: every animal in the cage,STZ,Female,STZ Female,baseline,True,DM2,2026-04-02
+6B,DM_M123,T7,,food,g/mouse/day,False,7,7,STZ,MALE,78,True,M1;M2;M3;M4,2,MIXED,DM;DM1,"assigned by the investigator, 2026-11-03",STZ,Male,STZ Male,baseline,False,Mixed cage,2026-04-02
+7A,DM_H45,T7,,food,g/mouse/day,False,7,7,STZ,FEMALE,72,True,H4;H5,1,STZ2m,STZ2m,DATA_BASE.csv: every animal in the cage,STZ,Female,STZ Female,baseline,False,STZ2m,2026-06-10
+7B,DM_M45,T7,3.87,food,g/mouse/day,False,7,7,STZ,MALE,72,True,M5,1,STZ2m,STZ2m,DATA_BASE.csv: every animal in the cage,STZ,Male,STZ Male,baseline,True,STZ2m,2026-06-10
+1A,CTR_H_1,T8,2.5,food,g/mouse/day,False,8,8,CONTROL,FEMALE,67,True,1A1;1A2,1,CONTROL,CONTROL,DATA_BASE.csv: every animal in the cage,Control,Female,Control Female,baseline,True,Control,2025-06-26
+1B,DM_M_11,T8,4,food,g/mouse/day,False,8,8,STZ,MALE,67,True,1B1;1B2;1B3,1,DM,DM,DATA_BASE.csv: every animal in the cage,STZ,Male,STZ Male,baseline,True,DM2,2025-06-26
+2A,DM_M_1,T8,4.67,food,g/mouse/day,False,8,8,STZ,MALE,67,True,2A1;2A2,1,DM,DM,DATA_BASE.csv: every animal in the cage,STZ,Male,STZ Male,baseline,True,DM2,2025-06-30
+2B,CTR_H_2,T8,2.83,food,g/mouse/day,False,8,8,CONTROL,FEMALE,67,True,2B1;2B2;2B3;2B4,2,CONTROL,CONTROL;DM,"assigned by the investigator, 2026-11-03",Control,Female,Control Female,baseline,True,Control,2025-06-30
+3A,CTR_H_3,T8,3.33,food,g/mouse/day,False,8,8,CONTROL,FEMALE,66,True,3A,1,CONTROL,CONTROL,DATA_BASE.csv: every animal in the cage,Control,Female,Control Female,baseline,True,Control,2025-07-01
+3B,DM_M_2,T8,4.11,food,g/mouse/day,False,8,8,STZ,MALE,66,True,3B1;3B2;3B3,1,DM,DM,DATA_BASE.csv: every animal in the cage,STZ,Male,STZ Male,baseline,True,DM2,2025-07-01
+3C,CTR_M_3,T8,3.44,food,g/mouse/day,False,8,8,CONTROL,MALE,66,True,3C1;3C2;3C3,2,CONTROL,CONTROL;DM,"assigned by the investigator, 2026-11-03",Control,Male,Control Male,baseline,True,Control,2025-07-01
+4A,DM_M_3,T8,6,food,g/mouse/day,False,8,8,STZ,MALE,67,True,4A1;4A2;4A3,1,DM1,DM1,DATA_BASE.csv: every animal in the cage,STZ,Male,STZ Male,baseline,True,DM1,2025-07-09
+4B,DM_H_1,T8,3.33,food,g/mouse/day,False,8,8,STZ,FEMALE,67,True,4B1;4B2;4B3,1,DM,DM,DATA_BASE.csv: every animal in the cage,STZ,Female,STZ Female,baseline,True,DM2,2025-07-09
+5A,CTR_M_4,T8,3.55,food,g/mouse/day,False,8,8,CONTROL,MALE,67,True,5A1;5A2,1,CONTROL,CONTROL,DATA_BASE.csv: every animal in the cage,Control,Male,Control Male,baseline,True,Control,2025-07-11
+5B,CTR_H_4,T8,2.42,food,g/mouse/day,False,8,8,CONTROL,FEMALE,67,True,5B1;5B2;5B3;5B4,1,CONTROL,CONTROL,DATA_BASE.csv: every animal in the cage,Control,Female,Control Female,baseline,True,Control,2025-07-11
+11A,CTR_H_11,T8,,food,g/mouse/day,False,8,8,CONTROL,FEMALE,67,True,11A1;11A2,1,CONTROL,CONTROL,DATA_BASE.csv: every animal in the cage,Control,Female,Control Female,baseline,False,Control,2025-06-26
+6A,DM_H123,T8,3.18,food,g/mouse/day,False,8,8,STZ,FEMALE,83,True,H1;H2;H3,1,DM,DM,DATA_BASE.csv: every animal in the cage,STZ,Female,STZ Female,baseline,True,DM2,2026-04-07
+6B,DM_M123,T8,,food,g/mouse/day,False,8,8,STZ,MALE,83,True,M1;M2;M3;M4,2,MIXED,DM;DM1,"assigned by the investigator, 2026-11-03",STZ,Male,STZ Male,baseline,False,Mixed cage,2026-04-07
+7A,DM_H45,T8,,food,g/mouse/day,False,8,8,STZ,FEMALE,77,True,H4;H5,1,STZ2m,STZ2m,DATA_BASE.csv: every animal in the cage,STZ,Female,STZ Female,baseline,False,STZ2m,2026-06-15
+7B,DM_M45,T8,6.9,food,g/mouse/day,False,8,8,STZ,MALE,77,True,M5,1,STZ2m,STZ2m,DATA_BASE.csv: every animal in the cage,STZ,Male,STZ Male,baseline,True,STZ2m,2026-06-15
+1A,CTR_H_1,T9,2.85,food,g/mouse/day,False,9,9,CONTROL,FEMALE,72,True,1A1;1A2,1,CONTROL,CONTROL,DATA_BASE.csv: every animal in the cage,Control,Female,Control Female,baseline,True,Control,2025-07-01
+1B,DM_M_11,T9,4,food,g/mouse/day,False,9,9,STZ,MALE,72,True,1B1;1B2;1B3,1,DM,DM,DATA_BASE.csv: every animal in the cage,STZ,Male,STZ Male,baseline,True,DM2,2025-07-01
+2A,DM_M_1,T9,3.5,food,g/mouse/day,False,9,9,STZ,MALE,72,True,2A1;2A2,1,DM,DM,DATA_BASE.csv: every animal in the cage,STZ,Male,STZ Male,baseline,True,DM2,2025-07-05
+2B,CTR_H_2,T9,2.75,food,g/mouse/day,False,9,9,CONTROL,FEMALE,72,True,2B1;2B2;2B3;2B4,2,CONTROL,CONTROL;DM,"assigned by the investigator, 2026-11-03",Control,Female,Control Female,baseline,True,Control,2025-07-05
+3A,CTR_H_3,T9,3.3,food,g/mouse/day,False,9,9,CONTROL,FEMALE,71,True,3A,1,CONTROL,CONTROL,DATA_BASE.csv: every animal in the cage,Control,Female,Control Female,baseline,True,Control,2025-07-06
+3B,DM_M_2,T9,5,food,g/mouse/day,False,9,9,STZ,MALE,71,True,3B1;3B2;3B3,1,DM,DM,DATA_BASE.csv: every animal in the cage,STZ,Male,STZ Male,baseline,True,DM2,2025-07-06
+3C,CTR_M_3,T9,3.33,food,g/mouse/day,False,9,9,CONTROL,MALE,71,True,3C1;3C2;3C3,2,CONTROL,CONTROL;DM,"assigned by the investigator, 2026-11-03",Control,Male,Control Male,baseline,True,Control,2025-07-06
+4A,DM_M_3,T9,6.83,food,g/mouse/day,False,9,9,STZ,MALE,72,True,4A1;4A2;4A3,1,DM1,DM1,DATA_BASE.csv: every animal in the cage,STZ,Male,STZ Male,baseline,True,DM1,2025-07-14
+4B,DM_H_1,T9,3.33,food,g/mouse/day,False,9,9,STZ,FEMALE,72,True,4B1;4B2;4B3,1,DM,DM,DATA_BASE.csv: every animal in the cage,STZ,Female,STZ Female,baseline,True,DM2,2025-07-14
+5A,CTR_M_4,T9,3.1,food,g/mouse/day,False,9,9,CONTROL,MALE,72,True,5A1;5A2,1,CONTROL,CONTROL,DATA_BASE.csv: every animal in the cage,Control,Male,Control Male,baseline,True,Control,2025-07-16
+5B,CTR_H_4,T9,2.5,food,g/mouse/day,False,9,9,CONTROL,FEMALE,72,True,5B1;5B2;5B3;5B4,1,CONTROL,CONTROL,DATA_BASE.csv: every animal in the cage,Control,Female,Control Female,baseline,True,Control,2025-07-16
+11A,CTR_H_11,T9,,food,g/mouse/day,False,9,9,CONTROL,FEMALE,72,True,11A1;11A2,1,CONTROL,CONTROL,DATA_BASE.csv: every animal in the cage,Control,Female,Control Female,baseline,False,Control,2025-07-01
+6A,DM_H123,T9,,food,g/mouse/day,False,9,9,STZ,FEMALE,88,True,H1;H2;H3,1,DM,DM,DATA_BASE.csv: every animal in the cage,STZ,Female,STZ Female,baseline,False,DM2,2026-04-12
+6B,DM_M123,T9,,food,g/mouse/day,False,9,9,STZ,MALE,88,True,M1;M2;M3;M4,2,MIXED,DM;DM1,"assigned by the investigator, 2026-11-03",STZ,Male,STZ Male,baseline,False,Mixed cage,2026-04-12
+7A,DM_H45,T9,,food,g/mouse/day,False,9,9,STZ,FEMALE,82,True,H4;H5,1,STZ2m,STZ2m,DATA_BASE.csv: every animal in the cage,STZ,Female,STZ Female,baseline,False,STZ2m,2026-06-20
+7B,DM_M45,T9,8.29,food,g/mouse/day,False,9,9,STZ,MALE,82,True,M5,1,STZ2m,STZ2m,DATA_BASE.csv: every animal in the cage,STZ,Male,STZ Male,baseline,True,STZ2m,2026-06-20
+1A,CTR_H_1,T10,2.5,food,g/mouse/day,False,10,10,CONTROL,FEMALE,77,True,1A1;1A2,1,CONTROL,CONTROL,DATA_BASE.csv: every animal in the cage,Control,Female,Control Female,baseline,True,Control,2025-07-06
+1B,DM_M_11,T10,3.33,food,g/mouse/day,False,10,10,STZ,MALE,77,True,1B1;1B2;1B3,1,DM,DM,DATA_BASE.csv: every animal in the cage,STZ,Male,STZ Male,baseline,True,DM2,2025-07-06
+2A,DM_M_1,T10,3.05,food,g/mouse/day,False,10,10,STZ,MALE,77,True,2A1;2A2,1,DM,DM,DATA_BASE.csv: every animal in the cage,STZ,Male,STZ Male,baseline,True,DM2,2025-07-10
+2B,CTR_H_2,T10,2.25,food,g/mouse/day,False,10,10,CONTROL,FEMALE,77,True,2B1;2B2;2B3;2B4,2,CONTROL,CONTROL;DM,"assigned by the investigator, 2026-11-03",Control,Female,Control Female,baseline,True,Control,2025-07-10
+3A,CTR_H_3,T10,4.33,food,g/mouse/day,False,10,10,CONTROL,FEMALE,76,True,3A,1,CONTROL,CONTROL,DATA_BASE.csv: every animal in the cage,Control,Female,Control Female,baseline,True,Control,2025-07-11
+3B,DM_M_2,T10,4.33,food,g/mouse/day,False,10,10,STZ,MALE,76,True,3B1;3B2;3B3,1,DM,DM,DATA_BASE.csv: every animal in the cage,STZ,Male,STZ Male,baseline,True,DM2,2025-07-11
+3C,CTR_M_3,T10,3,food,g/mouse/day,False,10,10,CONTROL,MALE,76,True,3C1;3C2;3C3,2,CONTROL,CONTROL;DM,"assigned by the investigator, 2026-11-03",Control,Male,Control Male,baseline,True,Control,2025-07-11
+4A,DM_M_3,T10,6.83,food,g/mouse/day,False,10,10,STZ,MALE,77,True,4A1;4A2;4A3,1,DM1,DM1,DATA_BASE.csv: every animal in the cage,STZ,Male,STZ Male,baseline,True,DM1,2025-07-19
+4B,DM_H_1,T10,4.33,food,g/mouse/day,False,10,10,STZ,FEMALE,77,True,4B1;4B2;4B3,1,DM,DM,DATA_BASE.csv: every animal in the cage,STZ,Female,STZ Female,baseline,True,DM2,2025-07-19
+5A,CTR_M_4,T10,3.4,food,g/mouse/day,False,10,10,CONTROL,MALE,77,True,5A1;5A2,1,CONTROL,CONTROL,DATA_BASE.csv: every animal in the cage,Control,Male,Control Male,baseline,True,Control,2025-07-21
+5B,CTR_H_4,T10,3,food,g/mouse/day,False,10,10,CONTROL,FEMALE,77,True,5B1;5B2;5B3;5B4,1,CONTROL,CONTROL,DATA_BASE.csv: every animal in the cage,Control,Female,Control Female,baseline,True,Control,2025-07-21
+11A,CTR_H_11,T10,,food,g/mouse/day,False,10,10,CONTROL,FEMALE,77,True,11A1;11A2,1,CONTROL,CONTROL,DATA_BASE.csv: every animal in the cage,Control,Female,Control Female,baseline,False,Control,2025-07-06
+6A,DM_H123,T10,,food,g/mouse/day,False,10,10,STZ,FEMALE,93,True,H1;H2;H3,1,DM,DM,DATA_BASE.csv: every animal in the cage,STZ,Female,STZ Female,baseline,False,DM2,2026-04-17
+6B,DM_M123,T10,,food,g/mouse/day,False,10,10,STZ,MALE,93,True,M1;M2;M3;M4,2,MIXED,DM;DM1,"assigned by the investigator, 2026-11-03",STZ,Male,STZ Male,baseline,False,Mixed cage,2026-04-17
+7A,DM_H45,T10,,food,g/mouse/day,False,10,10,STZ,FEMALE,87,True,H4;H5,1,STZ2m,STZ2m,DATA_BASE.csv: every animal in the cage,STZ,Female,STZ Female,baseline,False,STZ2m,2026-06-25
+7B,DM_M45,T10,,food,g/mouse/day,False,10,10,STZ,MALE,87,True,M5,1,STZ2m,STZ2m,DATA_BASE.csv: every animal in the cage,STZ,Male,STZ Male,baseline,False,STZ2m,2026-06-25
+1A,CTR_H_1,T11,2.42,food,g/mouse/day,False,11,11,CONTROL,FEMALE,82,True,1A1;1A2,1,CONTROL,CONTROL,DATA_BASE.csv: every animal in the cage,Control,Female,Control Female,baseline,True,Control,2025-07-11
+1B,DM_M_11,T11,3.67,food,g/mouse/day,False,11,11,STZ,MALE,82,True,1B1;1B2;1B3,1,DM,DM,DATA_BASE.csv: every animal in the cage,STZ,Male,STZ Male,baseline,True,DM2,2025-07-11
+2A,DM_M_1,T11,3.83,food,g/mouse/day,False,11,11,STZ,MALE,82,True,2A1;2A2,1,DM,DM,DATA_BASE.csv: every animal in the cage,STZ,Male,STZ Male,baseline,True,DM2,2025-07-15
+2B,CTR_H_2,T11,2.5,food,g/mouse/day,False,11,11,CONTROL,FEMALE,82,True,2B1;2B2;2B3;2B4,2,CONTROL,CONTROL;DM,"assigned by the investigator, 2026-11-03",Control,Female,Control Female,baseline,True,Control,2025-07-15
+3A,CTR_H_3,T11,3.33,food,g/mouse/day,False,11,11,CONTROL,FEMALE,81,True,3A,1,CONTROL,CONTROL,DATA_BASE.csv: every animal in the cage,Control,Female,Control Female,baseline,True,Control,2025-07-16
+3B,DM_M_2,T11,4.67,food,g/mouse/day,False,11,11,STZ,MALE,81,True,3B1;3B2;3B3,1,DM,DM,DATA_BASE.csv: every animal in the cage,STZ,Male,STZ Male,baseline,True,DM2,2025-07-16
+3C,CTR_M_3,T11,3.33,food,g/mouse/day,False,11,11,CONTROL,MALE,81,True,3C1;3C2;3C3,2,CONTROL,CONTROL;DM,"assigned by the investigator, 2026-11-03",Control,Male,Control Male,baseline,True,Control,2025-07-16
+4A,DM_M_3,T11,5.42,food,g/mouse/day,False,11,11,STZ,MALE,82,True,4A1;4A2;4A3,1,DM1,DM1,DATA_BASE.csv: every animal in the cage,STZ,Male,STZ Male,baseline,True,DM1,2025-07-24
+4B,DM_H_1,T11,3.11,food,g/mouse/day,False,11,11,STZ,FEMALE,82,True,4B1;4B2;4B3,1,DM,DM,DATA_BASE.csv: every animal in the cage,STZ,Female,STZ Female,baseline,True,DM2,2025-07-24
+5A,CTR_M_4,T11,2.92,food,g/mouse/day,False,11,11,CONTROL,MALE,82,True,5A1;5A2,1,CONTROL,CONTROL,DATA_BASE.csv: every animal in the cage,Control,Male,Control Male,baseline,True,Control,2025-07-26
+5B,CTR_H_4,T11,2.5,food,g/mouse/day,False,11,11,CONTROL,FEMALE,82,True,5B1;5B2;5B3;5B4,1,CONTROL,CONTROL,DATA_BASE.csv: every animal in the cage,Control,Female,Control Female,baseline,True,Control,2025-07-26
+11A,CTR_H_11,T11,,food,g/mouse/day,False,11,11,CONTROL,FEMALE,82,True,11A1;11A2,1,CONTROL,CONTROL,DATA_BASE.csv: every animal in the cage,Control,Female,Control Female,baseline,False,Control,2025-07-11
+6A,DM_H123,T11,,food,g/mouse/day,False,11,11,STZ,FEMALE,98,True,H1;H2;H3,1,DM,DM,DATA_BASE.csv: every animal in the cage,STZ,Female,STZ Female,baseline,False,DM2,2026-04-22
+6B,DM_M123,T11,,food,g/mouse/day,False,11,11,STZ,MALE,98,True,M1;M2;M3;M4,2,MIXED,DM;DM1,"assigned by the investigator, 2026-11-03",STZ,Male,STZ Male,baseline,False,Mixed cage,2026-04-22
+7A,DM_H45,T11,,food,g/mouse/day,False,11,11,STZ,FEMALE,92,True,H4;H5,1,STZ2m,STZ2m,DATA_BASE.csv: every animal in the cage,STZ,Female,STZ Female,baseline,False,STZ2m,2026-06-30
+7B,DM_M45,T11,,food,g/mouse/day,False,11,11,STZ,MALE,92,True,M5,1,STZ2m,STZ2m,DATA_BASE.csv: every animal in the cage,STZ,Male,STZ Male,baseline,False,STZ2m,2026-06-30
+1A,CTR_H_1,T12,3.25,food,g/mouse/day,False,12,12,CONTROL,FEMALE,87,True,1A1;1A2,1,CONTROL,CONTROL,DATA_BASE.csv: every animal in the cage,Control,Female,Control Female,baseline,True,Control,2025-07-16
+1B,DM_M_11,T12,4.48,food,g/mouse/day,False,12,12,STZ,MALE,87,True,1B1;1B2;1B3,1,DM,DM,DATA_BASE.csv: every animal in the cage,STZ,Male,STZ Male,baseline,True,DM2,2025-07-16
+2A,DM_M_1,T12,3.63,food,g/mouse/day,False,12,12,STZ,MALE,87,True,2A1;2A2,1,DM,DM,DATA_BASE.csv: every animal in the cage,STZ,Male,STZ Male,baseline,True,DM2,2025-07-20
+2B,CTR_H_2,T12,2.88,food,g/mouse/day,False,12,12,CONTROL,FEMALE,87,True,2B1;2B2;2B3;2B4,2,CONTROL,CONTROL;DM,"assigned by the investigator, 2026-11-03",Control,Female,Control Female,baseline,True,Control,2025-07-20
+3A,CTR_H_3,T12,,food,g/mouse/day,False,12,12,CONTROL,FEMALE,86,True,3A,1,CONTROL,CONTROL,DATA_BASE.csv: every animal in the cage,Control,Female,Control Female,baseline,False,Control,2025-07-21
+3B,DM_M_2,T12,2.5,food,g/mouse/day,False,12,12,STZ,MALE,86,True,3B1;3B2;3B3,1,DM,DM,DATA_BASE.csv: every animal in the cage,STZ,Male,STZ Male,baseline,True,DM2,2025-07-21
+3C,CTR_M_3,T12,3.55,food,g/mouse/day,False,12,12,CONTROL,MALE,86,True,3C1;3C2;3C3,2,CONTROL,CONTROL;DM,"assigned by the investigator, 2026-11-03",Control,Male,Control Male,baseline,True,Control,2025-07-21
+4A,DM_M_3,T12,8.55,food,g/mouse/day,False,12,12,STZ,MALE,87,True,4A1;4A2;4A3,1,DM1,DM1,DATA_BASE.csv: every animal in the cage,STZ,Male,STZ Male,baseline,True,DM1,2025-07-29
+4B,DM_H_1,T12,8.11,food,g/mouse/day,False,12,12,STZ,FEMALE,87,True,4B1;4B2;4B3,1,DM,DM,DATA_BASE.csv: every animal in the cage,STZ,Female,STZ Female,baseline,True,DM2,2025-07-29
+5A,CTR_M_4,T12,3.34,food,g/mouse/day,False,12,12,CONTROL,MALE,87,True,5A1;5A2,1,CONTROL,CONTROL,DATA_BASE.csv: every animal in the cage,Control,Male,Control Male,baseline,True,Control,2025-07-31
+5B,CTR_H_4,T12,2.25,food,g/mouse/day,False,12,12,CONTROL,FEMALE,87,True,5B1;5B2;5B3;5B4,1,CONTROL,CONTROL,DATA_BASE.csv: every animal in the cage,Control,Female,Control Female,baseline,True,Control,2025-07-31
+11A,CTR_H_11,T12,,food,g/mouse/day,False,12,12,CONTROL,FEMALE,87,True,11A1;11A2,1,CONTROL,CONTROL,DATA_BASE.csv: every animal in the cage,Control,Female,Control Female,baseline,False,Control,2025-07-16
+6A,DM_H123,T12,,food,g/mouse/day,False,12,12,STZ,FEMALE,103,True,H1;H2;H3,1,DM,DM,DATA_BASE.csv: every animal in the cage,STZ,Female,STZ Female,baseline,False,DM2,2026-04-27
+6B,DM_M123,T12,,food,g/mouse/day,False,12,12,STZ,MALE,103,True,M1;M2;M3;M4,2,MIXED,DM;DM1,"assigned by the investigator, 2026-11-03",STZ,Male,STZ Male,baseline,False,Mixed cage,2026-04-27
+7A,DM_H45,T12,,food,g/mouse/day,False,12,12,STZ,FEMALE,97,True,H4;H5,1,STZ2m,STZ2m,DATA_BASE.csv: every animal in the cage,STZ,Female,STZ Female,baseline,False,STZ2m,2026-07-05
+7B,DM_M45,T12,,food,g/mouse/day,False,12,12,STZ,MALE,97,True,M5,1,STZ2m,STZ2m,DATA_BASE.csv: every animal in the cage,STZ,Male,STZ Male,baseline,False,STZ2m,2026-07-05
+1A,CTR_H_1,T13,2.58,food,g/mouse/day,False,13,13,CONTROL,FEMALE,92,True,1A1;1A2,1,CONTROL,CONTROL,DATA_BASE.csv: every animal in the cage,Control,Female,Control Female,baseline,True,Control,2025-07-21
+1B,DM_M_11,T13,3.72,food,g/mouse/day,False,13,13,STZ,MALE,92,True,1B1;1B2;1B3,1,DM,DM,DATA_BASE.csv: every animal in the cage,STZ,Male,STZ Male,baseline,True,DM2,2025-07-21
+2A,DM_M_1,T13,4.04,food,g/mouse/day,False,13,13,STZ,MALE,92,True,2A1;2A2,1,DM,DM,DATA_BASE.csv: every animal in the cage,STZ,Male,STZ Male,baseline,True,DM2,2025-07-25
+2B,CTR_H_2,T13,2.54,food,g/mouse/day,False,13,13,CONTROL,FEMALE,92,True,2B1;2B2;2B3;2B4,2,CONTROL,CONTROL;DM,"assigned by the investigator, 2026-11-03",Control,Female,Control Female,baseline,True,Control,2025-07-25
+3A,CTR_H_3,T13,,food,g/mouse/day,False,13,13,CONTROL,FEMALE,91,True,3A,1,CONTROL,CONTROL,DATA_BASE.csv: every animal in the cage,Control,Female,Control Female,baseline,False,Control,2025-07-26
+3B,DM_M_2,T13,3.58,food,g/mouse/day,False,13,13,STZ,MALE,91,True,3B1;3B2;3B3,1,DM,DM,DATA_BASE.csv: every animal in the cage,STZ,Male,STZ Male,baseline,True,DM2,2025-07-26
+3C,CTR_M_3,T13,3.11,food,g/mouse/day,False,13,13,CONTROL,MALE,91,True,3C1;3C2;3C3,2,CONTROL,CONTROL;DM,"assigned by the investigator, 2026-11-03",Control,Male,Control Male,baseline,True,Control,2025-07-26
+4A,DM_M_3,T13,7,food,g/mouse/day,False,13,13,STZ,MALE,92,True,4A1;4A2;4A3,1,DM1,DM1,DATA_BASE.csv: every animal in the cage,STZ,Male,STZ Male,baseline,True,DM1,2025-08-03
+4B,DM_H_1,T13,2.78,food,g/mouse/day,False,13,13,STZ,FEMALE,92,True,4B1;4B2;4B3,1,DM,DM,DATA_BASE.csv: every animal in the cage,STZ,Female,STZ Female,baseline,True,DM2,2025-08-03
+5A,CTR_M_4,T13,3.19,food,g/mouse/day,False,13,13,CONTROL,MALE,92,True,5A1;5A2,1,CONTROL,CONTROL,DATA_BASE.csv: every animal in the cage,Control,Male,Control Male,baseline,True,Control,2025-08-05
+5B,CTR_H_4,T13,2.29,food,g/mouse/day,False,13,13,CONTROL,FEMALE,92,True,5B1;5B2;5B3;5B4,1,CONTROL,CONTROL,DATA_BASE.csv: every animal in the cage,Control,Female,Control Female,baseline,True,Control,2025-08-05
+11A,CTR_H_11,T13,,food,g/mouse/day,False,13,13,CONTROL,FEMALE,92,True,11A1;11A2,1,CONTROL,CONTROL,DATA_BASE.csv: every animal in the cage,Control,Female,Control Female,baseline,False,Control,2025-07-21
+6A,DM_H123,T13,,food,g/mouse/day,False,13,13,STZ,FEMALE,108,True,H1;H2;H3,1,DM,DM,DATA_BASE.csv: every animal in the cage,STZ,Female,STZ Female,baseline,False,DM2,2026-05-02
+6B,DM_M123,T13,,food,g/mouse/day,False,13,13,STZ,MALE,108,True,M1;M2;M3;M4,2,MIXED,DM;DM1,"assigned by the investigator, 2026-11-03",STZ,Male,STZ Male,baseline,False,Mixed cage,2026-05-02
+7A,DM_H45,T13,,food,g/mouse/day,False,13,13,STZ,FEMALE,102,True,H4;H5,1,STZ2m,STZ2m,DATA_BASE.csv: every animal in the cage,STZ,Female,STZ Female,baseline,False,STZ2m,2026-07-10
+7B,DM_M45,T13,,food,g/mouse/day,False,13,13,STZ,MALE,102,True,M5,1,STZ2m,STZ2m,DATA_BASE.csv: every animal in the cage,STZ,Male,STZ Male,baseline,False,STZ2m,2026-07-10
+1A,CTR_H_1,T14,2.7,food,g/mouse/day,False,14,14,CONTROL,FEMALE,97,True,1A1;1A2,1,CONTROL,CONTROL,DATA_BASE.csv: every animal in the cage,Control,Female,Control Female,baseline,True,Control,2025-07-26
+1B,DM_M_11,T14,3.8,food,g/mouse/day,False,14,14,STZ,MALE,97,True,1B1;1B2;1B3,1,DM,DM,DATA_BASE.csv: every animal in the cage,STZ,Male,STZ Male,baseline,True,DM2,2025-07-26
+2A,DM_M_1,T14,4.14,food,g/mouse/day,False,14,14,STZ,MALE,97,True,2A1;2A2,1,DM,DM,DATA_BASE.csv: every animal in the cage,STZ,Male,STZ Male,baseline,True,DM2,2025-07-30
+2B,CTR_H_2,T14,2.64,food,g/mouse/day,False,14,14,CONTROL,FEMALE,97,True,2B1;2B2;2B3;2B4,2,CONTROL,CONTROL;DM,"assigned by the investigator, 2026-11-03",Control,Female,Control Female,baseline,True,Control,2025-07-30
+3A,CTR_H_3,T14,,food,g/mouse/day,False,14,14,CONTROL,FEMALE,96,True,3A,1,CONTROL,CONTROL,DATA_BASE.csv: every animal in the cage,Control,Female,Control Female,baseline,False,Control,2025-07-31
+3B,DM_M_2,T14,3.92,food,g/mouse/day,False,14,14,STZ,MALE,96,True,3B1;3B2;3B3,1,DM,DM,DATA_BASE.csv: every animal in the cage,STZ,Male,STZ Male,baseline,True,DM2,2025-07-31
+3C,CTR_M_3,T14,3.49,food,g/mouse/day,False,14,14,CONTROL,MALE,96,True,3C1;3C2;3C3,2,CONTROL,CONTROL;DM,"assigned by the investigator, 2026-11-03",Control,Male,Control Male,baseline,True,Control,2025-07-31
+4A,DM_M_3,T14,6.4,food,g/mouse/day,False,14,14,STZ,MALE,97,True,4A1;4A2;4A3,1,DM1,DM1,DATA_BASE.csv: every animal in the cage,STZ,Male,STZ Male,baseline,True,DM1,2025-08-08
+4B,DM_H_1,T14,2.89,food,g/mouse/day,False,14,14,STZ,FEMALE,97,True,4B1;4B2;4B3,1,DM,DM,DATA_BASE.csv: every animal in the cage,STZ,Female,STZ Female,baseline,True,DM2,2025-08-08
+5A,CTR_M_4,T14,3.44,food,g/mouse/day,False,14,14,CONTROL,MALE,97,True,5A1;5A2,1,CONTROL,CONTROL,DATA_BASE.csv: every animal in the cage,Control,Male,Control Male,baseline,True,Control,2025-08-10
+5B,CTR_H_4,T14,2.14,food,g/mouse/day,False,14,14,CONTROL,FEMALE,97,True,5B1;5B2;5B3;5B4,1,CONTROL,CONTROL,DATA_BASE.csv: every animal in the cage,Control,Female,Control Female,baseline,True,Control,2025-08-10
+11A,CTR_H_11,T14,,food,g/mouse/day,False,14,14,CONTROL,FEMALE,97,True,11A1;11A2,1,CONTROL,CONTROL,DATA_BASE.csv: every animal in the cage,Control,Female,Control Female,baseline,False,Control,2025-07-26
+6A,DM_H123,T14,,food,g/mouse/day,False,14,14,STZ,FEMALE,113,True,H1;H2;H3,1,DM,DM,DATA_BASE.csv: every animal in the cage,STZ,Female,STZ Female,baseline,False,DM2,2026-05-07
+6B,DM_M123,T14,,food,g/mouse/day,False,14,14,STZ,MALE,113,True,M1;M2;M3;M4,2,MIXED,DM;DM1,"assigned by the investigator, 2026-11-03",STZ,Male,STZ Male,baseline,False,Mixed cage,2026-05-07
+7A,DM_H45,T14,,food,g/mouse/day,False,14,14,STZ,FEMALE,107,True,H4;H5,1,STZ2m,STZ2m,DATA_BASE.csv: every animal in the cage,STZ,Female,STZ Female,baseline,False,STZ2m,2026-07-15
+7B,DM_M45,T14,,food,g/mouse/day,False,14,14,STZ,MALE,107,True,M5,1,STZ2m,STZ2m,DATA_BASE.csv: every animal in the cage,STZ,Male,STZ Male,baseline,False,STZ2m,2026-07-15
+1A,CTR_H_1,T15,,food,g/mouse/day,False,15,15,CONTROL,FEMALE,102,True,1A1;1A2,1,CONTROL,CONTROL,DATA_BASE.csv: every animal in the cage,Control,Female,Control Female,late standard chow,False,Control,2025-07-31
+1B,DM_M_11,T15,,food,g/mouse/day,False,15,15,STZ,MALE,102,True,1B1;1B2;1B3,1,DM,DM,DATA_BASE.csv: every animal in the cage,STZ,Male,STZ Male,late standard chow,False,DM2,2025-07-31
+2A,DM_M_1,T15,4.43,food,g/mouse/day,False,15,15,STZ,MALE,102,True,2A1;2A2,1,DM,DM,DATA_BASE.csv: every animal in the cage,STZ,Male,STZ Male,late standard chow,True,DM2,2025-08-04
+2B,CTR_H_2,T15,3.19,food,g/mouse/day,False,15,15,CONTROL,FEMALE,102,True,2B1;2B2;2B3;2B4,2,CONTROL,CONTROL;DM,"assigned by the investigator, 2026-11-03",Control,Female,Control Female,late standard chow,True,Control,2025-08-04
+3A,CTR_H_3,T15,,food,g/mouse/day,False,15,15,CONTROL,FEMALE,101,True,3A,1,CONTROL,CONTROL,DATA_BASE.csv: every animal in the cage,Control,Female,Control Female,late standard chow,False,Control,2025-08-05
+3B,DM_M_2,T15,1.78,food,g/mouse/day,False,15,15,STZ,MALE,101,True,3B1;3B2;3B3,1,DM,DM,DATA_BASE.csv: every animal in the cage,STZ,Male,STZ Male,late standard chow,True,DM2,2025-08-05
+3C,CTR_M_3,T15,4.07,food,g/mouse/day,False,15,15,CONTROL,MALE,101,True,3C1;3C2;3C3,2,CONTROL,CONTROL;DM,"assigned by the investigator, 2026-11-03",Control,Male,Control Male,late standard chow,True,Control,2025-08-05
+4A,DM_M_3,T15,5,food,g/mouse/day,False,15,15,STZ,MALE,102,True,4A1;4A2;4A3,1,DM1,DM1,DATA_BASE.csv: every animal in the cage,STZ,Male,STZ Male,late standard chow,True,DM1,2025-08-13
+4B,DM_H_1,T15,3.48,food,g/mouse/day,False,15,15,STZ,FEMALE,102,True,4B1;4B2;4B3,1,DM,DM,DATA_BASE.csv: every animal in the cage,STZ,Female,STZ Female,late standard chow,True,DM2,2025-08-13
+5A,CTR_M_4,T15,3.6,food,g/mouse/day,False,15,15,CONTROL,MALE,102,True,5A1;5A2,1,CONTROL,CONTROL,DATA_BASE.csv: every animal in the cage,Control,Male,Control Male,late standard chow,True,Control,2025-08-15
+5B,CTR_H_4,T15,2.99,food,g/mouse/day,False,15,15,CONTROL,FEMALE,102,True,5B1;5B2;5B3;5B4,1,CONTROL,CONTROL,DATA_BASE.csv: every animal in the cage,Control,Female,Control Female,late standard chow,True,Control,2025-08-15
+11A,CTR_H_11,T15,,food,g/mouse/day,False,15,15,CONTROL,FEMALE,102,True,11A1;11A2,1,CONTROL,CONTROL,DATA_BASE.csv: every animal in the cage,Control,Female,Control Female,late standard chow,False,Control,2025-07-31
+6A,DM_H123,T15,,food,g/mouse/day,False,15,15,STZ,FEMALE,118,True,H1;H2;H3,1,DM,DM,DATA_BASE.csv: every animal in the cage,STZ,Female,STZ Female,late standard chow,False,DM2,2026-05-12
+6B,DM_M123,T15,,food,g/mouse/day,False,15,15,STZ,MALE,118,True,M1;M2;M3;M4,2,MIXED,DM;DM1,"assigned by the investigator, 2026-11-03",STZ,Male,STZ Male,late standard chow,False,Mixed cage,2026-05-12
+7A,DM_H45,T15,,food,g/mouse/day,False,15,15,STZ,FEMALE,112,True,H4;H5,1,STZ2m,STZ2m,DATA_BASE.csv: every animal in the cage,STZ,Female,STZ Female,late standard chow,False,STZ2m,2026-07-20
+7B,DM_M45,T15,,food,g/mouse/day,False,15,15,STZ,MALE,112,True,M5,1,STZ2m,STZ2m,DATA_BASE.csv: every animal in the cage,STZ,Male,STZ Male,late standard chow,False,STZ2m,2026-07-20
+1A,CTR_H_1,T15HFD,,food,g/mouse/day,True,15,15,CONTROL,FEMALE,102,True,1A1;1A2,1,CONTROL,CONTROL,DATA_BASE.csv: every animal in the cage,Control,Female,Control Female,HFD,False,Control,2025-07-31
+1B,DM_M_11,T15HFD,,food,g/mouse/day,True,15,15,STZ,MALE,102,True,1B1;1B2;1B3,1,DM,DM,DATA_BASE.csv: every animal in the cage,STZ,Male,STZ Male,HFD,False,DM2,2025-07-31
+2A,DM_M_1,T15HFD,3.53,food,g/mouse/day,True,15,15,STZ,MALE,102,True,2A1;2A2,1,DM,DM,DATA_BASE.csv: every animal in the cage,STZ,Male,STZ Male,HFD,False,DM2,2025-08-04
+2B,CTR_H_2,T15HFD,,food,g/mouse/day,True,15,15,CONTROL,FEMALE,102,True,2B1;2B2;2B3;2B4,2,CONTROL,CONTROL;DM,"assigned by the investigator, 2026-11-03",Control,Female,Control Female,HFD,False,Control,2025-08-04
+3A,CTR_H_3,T15HFD,,food,g/mouse/day,True,15,15,CONTROL,FEMALE,101,True,3A,1,CONTROL,CONTROL,DATA_BASE.csv: every animal in the cage,Control,Female,Control Female,HFD,False,Control,2025-08-05
+3B,DM_M_2,T15HFD,,food,g/mouse/day,True,15,15,STZ,MALE,101,True,3B1;3B2;3B3,1,DM,DM,DATA_BASE.csv: every animal in the cage,STZ,Male,STZ Male,HFD,False,DM2,2025-08-05
+3C,CTR_M_3,T15HFD,,food,g/mouse/day,True,15,15,CONTROL,MALE,101,True,3C1;3C2;3C3,2,CONTROL,CONTROL;DM,"assigned by the investigator, 2026-11-03",Control,Male,Control Male,HFD,False,Control,2025-08-05
+4A,DM_M_3,T15HFD,,food,g/mouse/day,True,15,15,STZ,MALE,102,True,4A1;4A2;4A3,1,DM1,DM1,DATA_BASE.csv: every animal in the cage,STZ,Male,STZ Male,HFD,False,DM1,2025-08-13
+4B,DM_H_1,T15HFD,,food,g/mouse/day,True,15,15,STZ,FEMALE,102,True,4B1;4B2;4B3,1,DM,DM,DATA_BASE.csv: every animal in the cage,STZ,Female,STZ Female,HFD,False,DM2,2025-08-13
+5A,CTR_M_4,T15HFD,,food,g/mouse/day,True,15,15,CONTROL,MALE,102,True,5A1;5A2,1,CONTROL,CONTROL,DATA_BASE.csv: every animal in the cage,Control,Male,Control Male,HFD,False,Control,2025-08-15
+5B,CTR_H_4,T15HFD,,food,g/mouse/day,True,15,15,CONTROL,FEMALE,102,True,5B1;5B2;5B3;5B4,1,CONTROL,CONTROL,DATA_BASE.csv: every animal in the cage,Control,Female,Control Female,HFD,False,Control,2025-08-15
+11A,CTR_H_11,T15HFD,4.73,food,g/mouse/day,True,15,15,CONTROL,FEMALE,102,True,11A1;11A2,1,CONTROL,CONTROL,DATA_BASE.csv: every animal in the cage,Control,Female,Control Female,HFD,False,Control,2025-07-31
+6A,DM_H123,T15HFD,2.78,food,g/mouse/day,True,15,15,STZ,FEMALE,118,True,H1;H2;H3,1,DM,DM,DATA_BASE.csv: every animal in the cage,STZ,Female,STZ Female,HFD,False,DM2,2026-05-12
+6B,DM_M123,T15HFD,2.25,food,g/mouse/day,True,15,15,STZ,MALE,118,True,M1;M2;M3;M4,2,MIXED,DM;DM1,"assigned by the investigator, 2026-11-03",STZ,Male,STZ Male,HFD,False,Mixed cage,2026-05-12
+7A,DM_H45,T15HFD,,food,g/mouse/day,True,15,15,STZ,FEMALE,112,True,H4;H5,1,STZ2m,STZ2m,DATA_BASE.csv: every animal in the cage,STZ,Female,STZ Female,HFD,False,STZ2m,2026-07-20
+7B,DM_M45,T15HFD,,food,g/mouse/day,True,15,15,STZ,MALE,112,True,M5,1,STZ2m,STZ2m,DATA_BASE.csv: every animal in the cage,STZ,Male,STZ Male,HFD,False,STZ2m,2026-07-20
+1A,CTR_H_1,T16,1.68,food,g/mouse/day,False,16,16,CONTROL,FEMALE,107,True,1A1;1A2,1,CONTROL,CONTROL,DATA_BASE.csv: every animal in the cage,Control,Female,Control Female,late standard chow,True,Control,2025-08-05
+1B,DM_M_11,T16,,food,g/mouse/day,False,16,16,STZ,MALE,107,True,1B1;1B2;1B3,1,DM,DM,DATA_BASE.csv: every animal in the cage,STZ,Male,STZ Male,late standard chow,False,DM2,2025-08-05
+2A,DM_M_1,T16,,food,g/mouse/day,False,16,16,STZ,MALE,107,True,2A1;2A2,1,DM,DM,DATA_BASE.csv: every animal in the cage,STZ,Male,STZ Male,late standard chow,False,DM2,2025-08-09
+2B,CTR_H_2,T16,2.55,food,g/mouse/day,False,16,16,CONTROL,FEMALE,107,True,2B1;2B2;2B3;2B4,2,CONTROL,CONTROL;DM,"assigned by the investigator, 2026-11-03",Control,Female,Control Female,late standard chow,True,Control,2025-08-09
+3A,CTR_H_3,T16,,food,g/mouse/day,False,16,16,CONTROL,FEMALE,106,True,3A,1,CONTROL,CONTROL,DATA_BASE.csv: every animal in the cage,Control,Female,Control Female,late standard chow,False,Control,2025-08-10
+3B,DM_M_2,T16,,food,g/mouse/day,False,16,16,STZ,MALE,106,True,3B1;3B2;3B3,1,DM,DM,DATA_BASE.csv: every animal in the cage,STZ,Male,STZ Male,late standard chow,False,DM2,2025-08-10
+3C,CTR_M_3,T16,6,food,g/mouse/day,False,16,16,CONTROL,MALE,106,True,3C1;3C2;3C3,2,CONTROL,CONTROL;DM,"assigned by the investigator, 2026-11-03",Control,Male,Control Male,late standard chow,True,Control,2025-08-10
+4A,DM_M_3,T16,,food,g/mouse/day,False,16,16,STZ,MALE,107,True,4A1;4A2;4A3,1,DM1,DM1,DATA_BASE.csv: every animal in the cage,STZ,Male,STZ Male,late standard chow,False,DM1,2025-08-18
+4B,DM_H_1,T16,2.78,food,g/mouse/day,False,16,16,STZ,FEMALE,107,True,4B1;4B2;4B3,1,DM,DM,DATA_BASE.csv: every animal in the cage,STZ,Female,STZ Female,late standard chow,True,DM2,2025-08-18
+5A,CTR_M_4,T16,4.45,food,g/mouse/day,False,16,16,CONTROL,MALE,107,True,5A1;5A2,1,CONTROL,CONTROL,DATA_BASE.csv: every animal in the cage,Control,Male,Control Male,late standard chow,True,Control,2025-08-20
+5B,CTR_H_4,T16,2.75,food,g/mouse/day,False,16,16,CONTROL,FEMALE,107,True,5B1;5B2;5B3;5B4,1,CONTROL,CONTROL,DATA_BASE.csv: every animal in the cage,Control,Female,Control Female,late standard chow,True,Control,2025-08-20
+11A,CTR_H_11,T16,,food,g/mouse/day,False,16,16,CONTROL,FEMALE,107,True,11A1;11A2,1,CONTROL,CONTROL,DATA_BASE.csv: every animal in the cage,Control,Female,Control Female,late standard chow,False,Control,2025-08-05
+6A,DM_H123,T16,,food,g/mouse/day,False,16,16,STZ,FEMALE,123,True,H1;H2;H3,1,DM,DM,DATA_BASE.csv: every animal in the cage,STZ,Female,STZ Female,late standard chow,False,DM2,2026-05-17
+6B,DM_M123,T16,,food,g/mouse/day,False,16,16,STZ,MALE,123,True,M1;M2;M3;M4,2,MIXED,DM;DM1,"assigned by the investigator, 2026-11-03",STZ,Male,STZ Male,late standard chow,False,Mixed cage,2026-05-17
+7A,DM_H45,T16,,food,g/mouse/day,False,16,16,STZ,FEMALE,117,True,H4;H5,1,STZ2m,STZ2m,DATA_BASE.csv: every animal in the cage,STZ,Female,STZ Female,late standard chow,False,STZ2m,2026-07-25
+7B,DM_M45,T16,,food,g/mouse/day,False,16,16,STZ,MALE,117,True,M5,1,STZ2m,STZ2m,DATA_BASE.csv: every animal in the cage,STZ,Male,STZ Male,late standard chow,False,STZ2m,2026-07-25
+1A,CTR_H_1,T16HFD,,food,g/mouse/day,True,16,16,CONTROL,FEMALE,107,True,1A1;1A2,1,CONTROL,CONTROL,DATA_BASE.csv: every animal in the cage,Control,Female,Control Female,HFD,False,Control,2025-08-05
+1B,DM_M_11,T16HFD,,food,g/mouse/day,True,16,16,STZ,MALE,107,True,1B1;1B2;1B3,1,DM,DM,DATA_BASE.csv: every animal in the cage,STZ,Male,STZ Male,HFD,False,DM2,2025-08-05
+2A,DM_M_1,T16HFD,3.35,food,g/mouse/day,True,16,16,STZ,MALE,107,True,2A1;2A2,1,DM,DM,DATA_BASE.csv: every animal in the cage,STZ,Male,STZ Male,HFD,False,DM2,2025-08-09
+2B,CTR_H_2,T16HFD,,food,g/mouse/day,True,16,16,CONTROL,FEMALE,107,True,2B1;2B2;2B3;2B4,2,CONTROL,CONTROL;DM,"assigned by the investigator, 2026-11-03",Control,Female,Control Female,HFD,False,Control,2025-08-09
+3A,CTR_H_3,T16HFD,,food,g/mouse/day,True,16,16,CONTROL,FEMALE,106,True,3A,1,CONTROL,CONTROL,DATA_BASE.csv: every animal in the cage,Control,Female,Control Female,HFD,False,Control,2025-08-10
+3B,DM_M_2,T16HFD,3.33,food,g/mouse/day,True,16,16,STZ,MALE,106,True,3B1;3B2;3B3,1,DM,DM,DATA_BASE.csv: every animal in the cage,STZ,Male,STZ Male,HFD,False,DM2,2025-08-10
+3C,CTR_M_3,T16HFD,,food,g/mouse/day,True,16,16,CONTROL,MALE,106,True,3C1;3C2;3C3,2,CONTROL,CONTROL;DM,"assigned by the investigator, 2026-11-03",Control,Male,Control Male,HFD,False,Control,2025-08-10
+4A,DM_M_3,T16HFD,,food,g/mouse/day,True,16,16,STZ,MALE,107,True,4A1;4A2;4A3,1,DM1,DM1,DATA_BASE.csv: every animal in the cage,STZ,Male,STZ Male,HFD,False,DM1,2025-08-18
+4B,DM_H_1,T16HFD,,food,g/mouse/day,True,16,16,STZ,FEMALE,107,True,4B1;4B2;4B3,1,DM,DM,DATA_BASE.csv: every animal in the cage,STZ,Female,STZ Female,HFD,False,DM2,2025-08-18
+5A,CTR_M_4,T16HFD,,food,g/mouse/day,True,16,16,CONTROL,MALE,107,True,5A1;5A2,1,CONTROL,CONTROL,DATA_BASE.csv: every animal in the cage,Control,Male,Control Male,HFD,False,Control,2025-08-20
+5B,CTR_H_4,T16HFD,,food,g/mouse/day,True,16,16,CONTROL,FEMALE,107,True,5B1;5B2;5B3;5B4,1,CONTROL,CONTROL,DATA_BASE.csv: every animal in the cage,Control,Female,Control Female,HFD,False,Control,2025-08-20
+11A,CTR_H_11,T16HFD,1.25,food,g/mouse/day,True,16,16,CONTROL,FEMALE,107,True,11A1;11A2,1,CONTROL,CONTROL,DATA_BASE.csv: every animal in the cage,Control,Female,Control Female,HFD,False,Control,2025-08-05
+6A,DM_H123,T16HFD,3.33,food,g/mouse/day,True,16,16,STZ,FEMALE,123,True,H1;H2;H3,1,DM,DM,DATA_BASE.csv: every animal in the cage,STZ,Female,STZ Female,HFD,False,DM2,2026-05-17
+6B,DM_M123,T16HFD,2.3,food,g/mouse/day,True,16,16,STZ,MALE,123,True,M1;M2;M3;M4,2,MIXED,DM;DM1,"assigned by the investigator, 2026-11-03",STZ,Male,STZ Male,HFD,False,Mixed cage,2026-05-17
+7A,DM_H45,T16HFD,,food,g/mouse/day,True,16,16,STZ,FEMALE,117,True,H4;H5,1,STZ2m,STZ2m,DATA_BASE.csv: every animal in the cage,STZ,Female,STZ Female,HFD,False,STZ2m,2026-07-25
+7B,DM_M45,T16HFD,,food,g/mouse/day,True,16,16,STZ,MALE,117,True,M5,1,STZ2m,STZ2m,DATA_BASE.csv: every animal in the cage,STZ,Male,STZ Male,HFD,False,STZ2m,2026-07-25
+1A,CTR_H_1,T17,2,food,g/mouse/day,False,17,17,CONTROL,FEMALE,112,True,1A1;1A2,1,CONTROL,CONTROL,DATA_BASE.csv: every animal in the cage,Control,Female,Control Female,late standard chow,True,Control,2025-08-10
+1B,DM_M_11,T17,2,food,g/mouse/day,False,17,17,STZ,MALE,112,True,1B1;1B2;1B3,1,DM,DM,DATA_BASE.csv: every animal in the cage,STZ,Male,STZ Male,late standard chow,True,DM2,2025-08-10
+2A,DM_M_1,T17,,food,g/mouse/day,False,17,17,STZ,MALE,112,True,2A1;2A2,1,DM,DM,DATA_BASE.csv: every animal in the cage,STZ,Male,STZ Male,late standard chow,False,DM2,2025-08-14
+2B,CTR_H_2,T17,1.95,food,g/mouse/day,False,17,17,CONTROL,FEMALE,112,True,2B1;2B2;2B3;2B4,2,CONTROL,CONTROL;DM,"assigned by the investigator, 2026-11-03",Control,Female,Control Female,late standard chow,True,Control,2025-08-14
+3A,CTR_H_3,T17,,food,g/mouse/day,False,17,17,CONTROL,FEMALE,111,True,3A,1,CONTROL,CONTROL,DATA_BASE.csv: every animal in the cage,Control,Female,Control Female,late standard chow,False,Control,2025-08-15
+3B,DM_M_2,T17,,food,g/mouse/day,False,17,17,STZ,MALE,111,True,3B1;3B2;3B3,1,DM,DM,DATA_BASE.csv: every animal in the cage,STZ,Male,STZ Male,late standard chow,False,DM2,2025-08-15
+3C,CTR_M_3,T17,,food,g/mouse/day,False,17,17,CONTROL,MALE,111,True,3C1;3C2;3C3,2,CONTROL,CONTROL;DM,"assigned by the investigator, 2026-11-03",Control,Male,Control Male,late standard chow,False,Control,2025-08-15
+4A,DM_M_3,T17,,food,g/mouse/day,False,17,17,STZ,MALE,112,True,4A1;4A2;4A3,1,DM1,DM1,DATA_BASE.csv: every animal in the cage,STZ,Male,STZ Male,late standard chow,False,DM1,2025-08-23
+4B,DM_H_1,T17,,food,g/mouse/day,False,17,17,STZ,FEMALE,112,True,4B1;4B2;4B3,1,DM,DM,DATA_BASE.csv: every animal in the cage,STZ,Female,STZ Female,late standard chow,False,DM2,2025-08-23
+5A,CTR_M_4,T17,1.34,food,g/mouse/day,False,17,17,CONTROL,MALE,112,True,5A1;5A2,1,CONTROL,CONTROL,DATA_BASE.csv: every animal in the cage,Control,Male,Control Male,late standard chow,True,Control,2025-08-25
+5B,CTR_H_4,T17,2.75,food,g/mouse/day,False,17,17,CONTROL,FEMALE,112,True,5B1;5B2;5B3;5B4,1,CONTROL,CONTROL,DATA_BASE.csv: every animal in the cage,Control,Female,Control Female,late standard chow,True,Control,2025-08-25
+11A,CTR_H_11,T17,,food,g/mouse/day,False,17,17,CONTROL,FEMALE,112,True,11A1;11A2,1,CONTROL,CONTROL,DATA_BASE.csv: every animal in the cage,Control,Female,Control Female,late standard chow,False,Control,2025-08-10
+6A,DM_H123,T17,,food,g/mouse/day,False,17,17,STZ,FEMALE,128,True,H1;H2;H3,1,DM,DM,DATA_BASE.csv: every animal in the cage,STZ,Female,STZ Female,late standard chow,False,DM2,2026-05-22
+6B,DM_M123,T17,,food,g/mouse/day,False,17,17,STZ,MALE,128,True,M1;M2;M3;M4,2,MIXED,DM;DM1,"assigned by the investigator, 2026-11-03",STZ,Male,STZ Male,late standard chow,False,Mixed cage,2026-05-22
+7A,DM_H45,T17,,food,g/mouse/day,False,17,17,STZ,FEMALE,122,True,H4;H5,1,STZ2m,STZ2m,DATA_BASE.csv: every animal in the cage,STZ,Female,STZ Female,late standard chow,False,STZ2m,2026-07-30
+7B,DM_M45,T17,,food,g/mouse/day,False,17,17,STZ,MALE,122,True,M5,1,STZ2m,STZ2m,DATA_BASE.csv: every animal in the cage,STZ,Male,STZ Male,late standard chow,False,STZ2m,2026-07-30
+1A,CTR_H_1,T17HFD,,food,g/mouse/day,True,17,17,CONTROL,FEMALE,112,True,1A1;1A2,1,CONTROL,CONTROL,DATA_BASE.csv: every animal in the cage,Control,Female,Control Female,HFD,False,Control,2025-08-10
+1B,DM_M_11,T17HFD,,food,g/mouse/day,True,17,17,STZ,MALE,112,True,1B1;1B2;1B3,1,DM,DM,DATA_BASE.csv: every animal in the cage,STZ,Male,STZ Male,HFD,False,DM2,2025-08-10
+2A,DM_M_1,T17HFD,1.63,food,g/mouse/day,True,17,17,STZ,MALE,112,True,2A1;2A2,1,DM,DM,DATA_BASE.csv: every animal in the cage,STZ,Male,STZ Male,HFD,False,DM2,2025-08-14
+2B,CTR_H_2,T17HFD,,food,g/mouse/day,True,17,17,CONTROL,FEMALE,112,True,2B1;2B2;2B3;2B4,2,CONTROL,CONTROL;DM,"assigned by the investigator, 2026-11-03",Control,Female,Control Female,HFD,False,Control,2025-08-14
+3A,CTR_H_3,T17HFD,,food,g/mouse/day,True,17,17,CONTROL,FEMALE,111,True,3A,1,CONTROL,CONTROL,DATA_BASE.csv: every animal in the cage,Control,Female,Control Female,HFD,False,Control,2025-08-15
+3B,DM_M_2,T17HFD,2.92,food,g/mouse/day,True,17,17,STZ,MALE,111,True,3B1;3B2;3B3,1,DM,DM,DATA_BASE.csv: every animal in the cage,STZ,Male,STZ Male,HFD,False,DM2,2025-08-15
+3C,CTR_M_3,T17HFD,,food,g/mouse/day,True,17,17,CONTROL,MALE,111,True,3C1;3C2;3C3,2,CONTROL,CONTROL;DM,"assigned by the investigator, 2026-11-03",Control,Male,Control Male,HFD,False,Control,2025-08-15
+4A,DM_M_3,T17HFD,,food,g/mouse/day,True,17,17,STZ,MALE,112,True,4A1;4A2;4A3,1,DM1,DM1,DATA_BASE.csv: every animal in the cage,STZ,Male,STZ Male,HFD,False,DM1,2025-08-23
+4B,DM_H_1,T17HFD,1.46,food,g/mouse/day,True,17,17,STZ,FEMALE,112,True,4B1;4B2;4B3,1,DM,DM,DATA_BASE.csv: every animal in the cage,STZ,Female,STZ Female,HFD,False,DM2,2025-08-23
+5A,CTR_M_4,T17HFD,,food,g/mouse/day,True,17,17,CONTROL,MALE,112,True,5A1;5A2,1,CONTROL,CONTROL,DATA_BASE.csv: every animal in the cage,Control,Male,Control Male,HFD,False,Control,2025-08-25
+5B,CTR_H_4,T17HFD,,food,g/mouse/day,True,17,17,CONTROL,FEMALE,112,True,5B1;5B2;5B3;5B4,1,CONTROL,CONTROL,DATA_BASE.csv: every animal in the cage,Control,Female,Control Female,HFD,False,Control,2025-08-25
+11A,CTR_H_11,T17HFD,1.5,food,g/mouse/day,True,17,17,CONTROL,FEMALE,112,True,11A1;11A2,1,CONTROL,CONTROL,DATA_BASE.csv: every animal in the cage,Control,Female,Control Female,HFD,False,Control,2025-08-10
+6A,DM_H123,T17HFD,3.27,food,g/mouse/day,True,17,17,STZ,FEMALE,128,True,H1;H2;H3,1,DM,DM,DATA_BASE.csv: every animal in the cage,STZ,Female,STZ Female,HFD,False,DM2,2026-05-22
+6B,DM_M123,T17HFD,3.08,food,g/mouse/day,True,17,17,STZ,MALE,128,True,M1;M2;M3;M4,2,MIXED,DM;DM1,"assigned by the investigator, 2026-11-03",STZ,Male,STZ Male,HFD,False,Mixed cage,2026-05-22
+7A,DM_H45,T17HFD,,food,g/mouse/day,True,17,17,STZ,FEMALE,122,True,H4;H5,1,STZ2m,STZ2m,DATA_BASE.csv: every animal in the cage,STZ,Female,STZ Female,HFD,False,STZ2m,2026-07-30
+7B,DM_M45,T17HFD,,food,g/mouse/day,True,17,17,STZ,MALE,122,True,M5,1,STZ2m,STZ2m,DATA_BASE.csv: every animal in the cage,STZ,Male,STZ Male,HFD,False,STZ2m,2026-07-30
+1A,CTR_H_1,T18,,food,g/mouse/day,False,18,18,CONTROL,FEMALE,117,True,1A1;1A2,1,CONTROL,CONTROL,DATA_BASE.csv: every animal in the cage,Control,Female,Control Female,late standard chow,False,Control,2025-08-15
+1B,DM_M_11,T18,,food,g/mouse/day,False,18,18,STZ,MALE,117,True,1B1;1B2;1B3,1,DM,DM,DATA_BASE.csv: every animal in the cage,STZ,Male,STZ Male,late standard chow,False,DM2,2025-08-15
+2A,DM_M_1,T18,,food,g/mouse/day,False,18,18,STZ,MALE,117,True,2A1;2A2,1,DM,DM,DATA_BASE.csv: every animal in the cage,STZ,Male,STZ Male,late standard chow,False,DM2,2025-08-19
+2B,CTR_H_2,T18,1.84,food,g/mouse/day,False,18,18,CONTROL,FEMALE,117,True,2B1;2B2;2B3;2B4,2,CONTROL,CONTROL;DM,"assigned by the investigator, 2026-11-03",Control,Female,Control Female,late standard chow,True,Control,2025-08-19
+3A,CTR_H_3,T18,,food,g/mouse/day,False,18,18,CONTROL,FEMALE,116,True,3A,1,CONTROL,CONTROL,DATA_BASE.csv: every animal in the cage,Control,Female,Control Female,late standard chow,False,Control,2025-08-20
+3B,DM_M_2,T18,,food,g/mouse/day,False,18,18,STZ,MALE,116,True,3B1;3B2;3B3,1,DM,DM,DATA_BASE.csv: every animal in the cage,STZ,Male,STZ Male,late standard chow,False,DM2,2025-08-20
+3C,CTR_M_3,T18,2.94,food,g/mouse/day,False,18,18,CONTROL,MALE,116,True,3C1;3C2;3C3,2,CONTROL,CONTROL;DM,"assigned by the investigator, 2026-11-03",Control,Male,Control Male,late standard chow,True,Control,2025-08-20
+4A,DM_M_3,T18,,food,g/mouse/day,False,18,18,STZ,MALE,117,True,4A1;4A2;4A3,1,DM1,DM1,DATA_BASE.csv: every animal in the cage,STZ,Male,STZ Male,late standard chow,False,DM1,2025-08-28
+4B,DM_H_1,T18,,food,g/mouse/day,False,18,18,STZ,FEMALE,117,True,4B1;4B2;4B3,1,DM,DM,DATA_BASE.csv: every animal in the cage,STZ,Female,STZ Female,late standard chow,False,DM2,2025-08-28
+5A,CTR_M_4,T18,2.81,food,g/mouse/day,False,18,18,CONTROL,MALE,117,True,5A1;5A2,1,CONTROL,CONTROL,DATA_BASE.csv: every animal in the cage,Control,Male,Control Male,late standard chow,True,Control,2025-08-30
+5B,CTR_H_4,T18,1.34,food,g/mouse/day,False,18,18,CONTROL,FEMALE,117,True,5B1;5B2;5B3;5B4,1,CONTROL,CONTROL,DATA_BASE.csv: every animal in the cage,Control,Female,Control Female,late standard chow,True,Control,2025-08-30
+11A,CTR_H_11,T18,,food,g/mouse/day,False,18,18,CONTROL,FEMALE,117,True,11A1;11A2,1,CONTROL,CONTROL,DATA_BASE.csv: every animal in the cage,Control,Female,Control Female,late standard chow,False,Control,2025-08-15
+6A,DM_H123,T18,,food,g/mouse/day,False,18,18,STZ,FEMALE,133,True,H1;H2;H3,1,DM,DM,DATA_BASE.csv: every animal in the cage,STZ,Female,STZ Female,late standard chow,False,DM2,2026-05-27
+6B,DM_M123,T18,,food,g/mouse/day,False,18,18,STZ,MALE,133,True,M1;M2;M3;M4,2,MIXED,DM;DM1,"assigned by the investigator, 2026-11-03",STZ,Male,STZ Male,late standard chow,False,Mixed cage,2026-05-27
+7A,DM_H45,T18,,food,g/mouse/day,False,18,18,STZ,FEMALE,127,True,H4;H5,1,STZ2m,STZ2m,DATA_BASE.csv: every animal in the cage,STZ,Female,STZ Female,late standard chow,False,STZ2m,2026-08-04
+7B,DM_M45,T18,,food,g/mouse/day,False,18,18,STZ,MALE,127,True,M5,1,STZ2m,STZ2m,DATA_BASE.csv: every animal in the cage,STZ,Male,STZ Male,late standard chow,False,STZ2m,2026-08-04
+1A,CTR_H_1,T18HFD,,food,g/mouse/day,True,18,18,CONTROL,FEMALE,117,True,1A1;1A2,1,CONTROL,CONTROL,DATA_BASE.csv: every animal in the cage,Control,Female,Control Female,HFD,False,Control,2025-08-15
+1B,DM_M_11,T18HFD,,food,g/mouse/day,True,18,18,STZ,MALE,117,True,1B1;1B2;1B3,1,DM,DM,DATA_BASE.csv: every animal in the cage,STZ,Male,STZ Male,HFD,False,DM2,2025-08-15
+2A,DM_M_1,T18HFD,2.71,food,g/mouse/day,True,18,18,STZ,MALE,117,True,2A1;2A2,1,DM,DM,DATA_BASE.csv: every animal in the cage,STZ,Male,STZ Male,HFD,False,DM2,2025-08-19
+2B,CTR_H_2,T18HFD,,food,g/mouse/day,True,18,18,CONTROL,FEMALE,117,True,2B1;2B2;2B3;2B4,2,CONTROL,CONTROL;DM,"assigned by the investigator, 2026-11-03",Control,Female,Control Female,HFD,False,Control,2025-08-19
+3A,CTR_H_3,T18HFD,,food,g/mouse/day,True,18,18,CONTROL,FEMALE,116,True,3A,1,CONTROL,CONTROL,DATA_BASE.csv: every animal in the cage,Control,Female,Control Female,HFD,False,Control,2025-08-20
+3B,DM_M_2,T18HFD,2.64,food,g/mouse/day,True,18,18,STZ,MALE,116,True,3B1;3B2;3B3,1,DM,DM,DATA_BASE.csv: every animal in the cage,STZ,Male,STZ Male,HFD,False,DM2,2025-08-20
+3C,CTR_M_3,T18HFD,,food,g/mouse/day,True,18,18,CONTROL,MALE,116,True,3C1;3C2;3C3,2,CONTROL,CONTROL;DM,"assigned by the investigator, 2026-11-03",Control,Male,Control Male,HFD,False,Control,2025-08-20
+4A,DM_M_3,T18HFD,,food,g/mouse/day,True,18,18,STZ,MALE,117,True,4A1;4A2;4A3,1,DM1,DM1,DATA_BASE.csv: every animal in the cage,STZ,Male,STZ Male,HFD,False,DM1,2025-08-28
+4B,DM_H_1,T18HFD,2.38,food,g/mouse/day,True,18,18,STZ,FEMALE,117,True,4B1;4B2;4B3,1,DM,DM,DATA_BASE.csv: every animal in the cage,STZ,Female,STZ Female,HFD,False,DM2,2025-08-28
+5A,CTR_M_4,T18HFD,,food,g/mouse/day,True,18,18,CONTROL,MALE,117,True,5A1;5A2,1,CONTROL,CONTROL,DATA_BASE.csv: every animal in the cage,Control,Male,Control Male,HFD,False,Control,2025-08-30
+5B,CTR_H_4,T18HFD,,food,g/mouse/day,True,18,18,CONTROL,FEMALE,117,True,5B1;5B2;5B3;5B4,1,CONTROL,CONTROL,DATA_BASE.csv: every animal in the cage,Control,Female,Control Female,HFD,False,Control,2025-08-30
+11A,CTR_H_11,T18HFD,2.96,food,g/mouse/day,True,18,18,CONTROL,FEMALE,117,True,11A1;11A2,1,CONTROL,CONTROL,DATA_BASE.csv: every animal in the cage,Control,Female,Control Female,HFD,False,Control,2025-08-15
+6A,DM_H123,T18HFD,,food,g/mouse/day,True,18,18,STZ,FEMALE,133,True,H1;H2;H3,1,DM,DM,DATA_BASE.csv: every animal in the cage,STZ,Female,STZ Female,HFD,False,DM2,2026-05-27
+6B,DM_M123,T18HFD,,food,g/mouse/day,True,18,18,STZ,MALE,133,True,M1;M2;M3;M4,2,MIXED,DM;DM1,"assigned by the investigator, 2026-11-03",STZ,Male,STZ Male,HFD,False,Mixed cage,2026-05-27
+7A,DM_H45,T18HFD,,food,g/mouse/day,True,18,18,STZ,FEMALE,127,True,H4;H5,1,STZ2m,STZ2m,DATA_BASE.csv: every animal in the cage,STZ,Female,STZ Female,HFD,False,STZ2m,2026-08-04
+7B,DM_M45,T18HFD,,food,g/mouse/day,True,18,18,STZ,MALE,127,True,M5,1,STZ2m,STZ2m,DATA_BASE.csv: every animal in the cage,STZ,Male,STZ Male,HFD,False,STZ2m,2026-08-04
+1A,CTR_H_1,T19,,food,g/mouse/day,False,19,19,CONTROL,FEMALE,122,True,1A1;1A2,1,CONTROL,CONTROL,DATA_BASE.csv: every animal in the cage,Control,Female,Control Female,late standard chow,False,Control,2025-08-20
+1B,DM_M_11,T19,,food,g/mouse/day,False,19,19,STZ,MALE,122,True,1B1;1B2;1B3,1,DM,DM,DATA_BASE.csv: every animal in the cage,STZ,Male,STZ Male,late standard chow,False,DM2,2025-08-20
+2A,DM_M_1,T19,,food,g/mouse/day,False,19,19,STZ,MALE,122,True,2A1;2A2,1,DM,DM,DATA_BASE.csv: every animal in the cage,STZ,Male,STZ Male,late standard chow,False,DM2,2025-08-24
+2B,CTR_H_2,T19,,food,g/mouse/day,False,19,19,CONTROL,FEMALE,122,True,2B1;2B2;2B3;2B4,2,CONTROL,CONTROL;DM,"assigned by the investigator, 2026-11-03",Control,Female,Control Female,late standard chow,False,Control,2025-08-24
+3A,CTR_H_3,T19,,food,g/mouse/day,False,19,19,CONTROL,FEMALE,121,True,3A,1,CONTROL,CONTROL,DATA_BASE.csv: every animal in the cage,Control,Female,Control Female,late standard chow,False,Control,2025-08-25
+3B,DM_M_2,T19,,food,g/mouse/day,False,19,19,STZ,MALE,121,True,3B1;3B2;3B3,1,DM,DM,DATA_BASE.csv: every animal in the cage,STZ,Male,STZ Male,late standard chow,False,DM2,2025-08-25
+3C,CTR_M_3,T19,3.91,food,g/mouse/day,False,19,19,CONTROL,MALE,121,True,3C1;3C2;3C3,2,CONTROL,CONTROL;DM,"assigned by the investigator, 2026-11-03",Control,Male,Control Male,late standard chow,True,Control,2025-08-25
+4A,DM_M_3,T19,,food,g/mouse/day,False,19,19,STZ,MALE,122,True,4A1;4A2;4A3,1,DM1,DM1,DATA_BASE.csv: every animal in the cage,STZ,Male,STZ Male,late standard chow,False,DM1,2025-09-02
+4B,DM_H_1,T19,,food,g/mouse/day,False,19,19,STZ,FEMALE,122,True,4B1;4B2;4B3,1,DM,DM,DATA_BASE.csv: every animal in the cage,STZ,Female,STZ Female,late standard chow,False,DM2,2025-09-02
+5A,CTR_M_4,T19,5.18,food,g/mouse/day,False,19,19,CONTROL,MALE,122,True,5A1;5A2,1,CONTROL,CONTROL,DATA_BASE.csv: every animal in the cage,Control,Male,Control Male,late standard chow,True,Control,2025-09-04
+5B,CTR_H_4,T19,,food,g/mouse/day,False,19,19,CONTROL,FEMALE,122,True,5B1;5B2;5B3;5B4,1,CONTROL,CONTROL,DATA_BASE.csv: every animal in the cage,Control,Female,Control Female,late standard chow,False,Control,2025-09-04
+11A,CTR_H_11,T19,,food,g/mouse/day,False,19,19,CONTROL,FEMALE,122,True,11A1;11A2,1,CONTROL,CONTROL,DATA_BASE.csv: every animal in the cage,Control,Female,Control Female,late standard chow,False,Control,2025-08-20
+6A,DM_H123,T19,,food,g/mouse/day,False,19,19,STZ,FEMALE,138,True,H1;H2;H3,1,DM,DM,DATA_BASE.csv: every animal in the cage,STZ,Female,STZ Female,late standard chow,False,DM2,2026-06-01
+6B,DM_M123,T19,,food,g/mouse/day,False,19,19,STZ,MALE,138,True,M1;M2;M3;M4,2,MIXED,DM;DM1,"assigned by the investigator, 2026-11-03",STZ,Male,STZ Male,late standard chow,False,Mixed cage,2026-06-01
+7A,DM_H45,T19,,food,g/mouse/day,False,19,19,STZ,FEMALE,132,True,H4;H5,1,STZ2m,STZ2m,DATA_BASE.csv: every animal in the cage,STZ,Female,STZ Female,late standard chow,False,STZ2m,2026-08-09
+7B,DM_M45,T19,,food,g/mouse/day,False,19,19,STZ,MALE,132,True,M5,1,STZ2m,STZ2m,DATA_BASE.csv: every animal in the cage,STZ,Male,STZ Male,late standard chow,False,STZ2m,2026-08-09
+1A,CTR_H_1,T19HFD,,food,g/mouse/day,True,19,19,CONTROL,FEMALE,122,True,1A1;1A2,1,CONTROL,CONTROL,DATA_BASE.csv: every animal in the cage,Control,Female,Control Female,HFD,False,Control,2025-08-20
+1B,DM_M_11,T19HFD,,food,g/mouse/day,True,19,19,STZ,MALE,122,True,1B1;1B2;1B3,1,DM,DM,DATA_BASE.csv: every animal in the cage,STZ,Male,STZ Male,HFD,False,DM2,2025-08-20
+2A,DM_M_1,T19HFD,1.98,food,g/mouse/day,True,19,19,STZ,MALE,122,True,2A1;2A2,1,DM,DM,DATA_BASE.csv: every animal in the cage,STZ,Male,STZ Male,HFD,False,DM2,2025-08-24
+2B,CTR_H_2,T19HFD,,food,g/mouse/day,True,19,19,CONTROL,FEMALE,122,True,2B1;2B2;2B3;2B4,2,CONTROL,CONTROL;DM,"assigned by the investigator, 2026-11-03",Control,Female,Control Female,HFD,False,Control,2025-08-24
+3A,CTR_H_3,T19HFD,,food,g/mouse/day,True,19,19,CONTROL,FEMALE,121,True,3A,1,CONTROL,CONTROL,DATA_BASE.csv: every animal in the cage,Control,Female,Control Female,HFD,False,Control,2025-08-25
+3B,DM_M_2,T19HFD,2.5,food,g/mouse/day,True,19,19,STZ,MALE,121,True,3B1;3B2;3B3,1,DM,DM,DATA_BASE.csv: every animal in the cage,STZ,Male,STZ Male,HFD,False,DM2,2025-08-25
+3C,CTR_M_3,T19HFD,,food,g/mouse/day,True,19,19,CONTROL,MALE,121,True,3C1;3C2;3C3,2,CONTROL,CONTROL;DM,"assigned by the investigator, 2026-11-03",Control,Male,Control Male,HFD,False,Control,2025-08-25
+4A,DM_M_3,T19HFD,,food,g/mouse/day,True,19,19,STZ,MALE,122,True,4A1;4A2;4A3,1,DM1,DM1,DATA_BASE.csv: every animal in the cage,STZ,Male,STZ Male,HFD,False,DM1,2025-09-02
+4B,DM_H_1,T19HFD,1.67,food,g/mouse/day,True,19,19,STZ,FEMALE,122,True,4B1;4B2;4B3,1,DM,DM,DATA_BASE.csv: every animal in the cage,STZ,Female,STZ Female,HFD,False,DM2,2025-09-02
+5A,CTR_M_4,T19HFD,,food,g/mouse/day,True,19,19,CONTROL,MALE,122,True,5A1;5A2,1,CONTROL,CONTROL,DATA_BASE.csv: every animal in the cage,Control,Male,Control Male,HFD,False,Control,2025-09-04
+5B,CTR_H_4,T19HFD,,food,g/mouse/day,True,19,19,CONTROL,FEMALE,122,True,5B1;5B2;5B3;5B4,1,CONTROL,CONTROL,DATA_BASE.csv: every animal in the cage,Control,Female,Control Female,HFD,False,Control,2025-09-04
+11A,CTR_H_11,T19HFD,2.54,food,g/mouse/day,True,19,19,CONTROL,FEMALE,122,True,11A1;11A2,1,CONTROL,CONTROL,DATA_BASE.csv: every animal in the cage,Control,Female,Control Female,HFD,False,Control,2025-08-20
+6A,DM_H123,T19HFD,,food,g/mouse/day,True,19,19,STZ,FEMALE,138,True,H1;H2;H3,1,DM,DM,DATA_BASE.csv: every animal in the cage,STZ,Female,STZ Female,HFD,False,DM2,2026-06-01
+6B,DM_M123,T19HFD,,food,g/mouse/day,True,19,19,STZ,MALE,138,True,M1;M2;M3;M4,2,MIXED,DM;DM1,"assigned by the investigator, 2026-11-03",STZ,Male,STZ Male,HFD,False,Mixed cage,2026-06-01
+7A,DM_H45,T19HFD,,food,g/mouse/day,True,19,19,STZ,FEMALE,132,True,H4;H5,1,STZ2m,STZ2m,DATA_BASE.csv: every animal in the cage,STZ,Female,STZ Female,HFD,False,STZ2m,2026-08-09
+7B,DM_M45,T19HFD,,food,g/mouse/day,True,19,19,STZ,MALE,132,True,M5,1,STZ2m,STZ2m,DATA_BASE.csv: every animal in the cage,STZ,Male,STZ Male,HFD,False,STZ2m,2026-08-09
+1A,CTR_H_1,T20,,food,g/mouse/day,False,20,20,CONTROL,FEMALE,127,True,1A1;1A2,1,CONTROL,CONTROL,DATA_BASE.csv: every animal in the cage,Control,Female,Control Female,late standard chow,False,Control,2025-08-25
+1B,DM_M_11,T20,,food,g/mouse/day,False,20,20,STZ,MALE,127,True,1B1;1B2;1B3,1,DM,DM,DATA_BASE.csv: every animal in the cage,STZ,Male,STZ Male,late standard chow,False,DM2,2025-08-25
+2A,DM_M_1,T20,,food,g/mouse/day,False,20,20,STZ,MALE,127,True,2A1;2A2,1,DM,DM,DATA_BASE.csv: every animal in the cage,STZ,Male,STZ Male,late standard chow,False,DM2,2025-08-29
+2B,CTR_H_2,T20,,food,g/mouse/day,False,20,20,CONTROL,FEMALE,127,True,2B1;2B2;2B3;2B4,2,CONTROL,CONTROL;DM,"assigned by the investigator, 2026-11-03",Control,Female,Control Female,late standard chow,False,Control,2025-08-29
+3A,CTR_H_3,T20,,food,g/mouse/day,False,20,20,CONTROL,FEMALE,126,True,3A,1,CONTROL,CONTROL,DATA_BASE.csv: every animal in the cage,Control,Female,Control Female,late standard chow,False,Control,2025-08-30
+3B,DM_M_2,T20,,food,g/mouse/day,False,20,20,STZ,MALE,126,True,3B1;3B2;3B3,1,DM,DM,DATA_BASE.csv: every animal in the cage,STZ,Male,STZ Male,late standard chow,False,DM2,2025-08-30
+3C,CTR_M_3,T20,,food,g/mouse/day,False,20,20,CONTROL,MALE,126,True,3C1;3C2;3C3,2,CONTROL,CONTROL;DM,"assigned by the investigator, 2026-11-03",Control,Male,Control Male,late standard chow,False,Control,2025-08-30
+4A,DM_M_3,T20,,food,g/mouse/day,False,20,20,STZ,MALE,127,True,4A1;4A2;4A3,1,DM1,DM1,DATA_BASE.csv: every animal in the cage,STZ,Male,STZ Male,late standard chow,False,DM1,2025-09-07
+4B,DM_H_1,T20,,food,g/mouse/day,False,20,20,STZ,FEMALE,127,True,4B1;4B2;4B3,1,DM,DM,DATA_BASE.csv: every animal in the cage,STZ,Female,STZ Female,late standard chow,False,DM2,2025-09-07
+5A,CTR_M_4,T20,4.34,food,g/mouse/day,False,20,20,CONTROL,MALE,127,True,5A1;5A2,1,CONTROL,CONTROL,DATA_BASE.csv: every animal in the cage,Control,Male,Control Male,late standard chow,True,Control,2025-09-09
+5B,CTR_H_4,T20,1.47,food,g/mouse/day,False,20,20,CONTROL,FEMALE,127,True,5B1;5B2;5B3;5B4,1,CONTROL,CONTROL,DATA_BASE.csv: every animal in the cage,Control,Female,Control Female,late standard chow,True,Control,2025-09-09
+11A,CTR_H_11,T20,,food,g/mouse/day,False,20,20,CONTROL,FEMALE,127,True,11A1;11A2,1,CONTROL,CONTROL,DATA_BASE.csv: every animal in the cage,Control,Female,Control Female,late standard chow,False,Control,2025-08-25
+6A,DM_H123,T20,,food,g/mouse/day,False,20,20,STZ,FEMALE,143,True,H1;H2;H3,1,DM,DM,DATA_BASE.csv: every animal in the cage,STZ,Female,STZ Female,late standard chow,False,DM2,2026-06-06
+6B,DM_M123,T20,,food,g/mouse/day,False,20,20,STZ,MALE,143,True,M1;M2;M3;M4,2,MIXED,DM;DM1,"assigned by the investigator, 2026-11-03",STZ,Male,STZ Male,late standard chow,False,Mixed cage,2026-06-06
+7A,DM_H45,T20,,food,g/mouse/day,False,20,20,STZ,FEMALE,137,True,H4;H5,1,STZ2m,STZ2m,DATA_BASE.csv: every animal in the cage,STZ,Female,STZ Female,late standard chow,False,STZ2m,2026-08-14
+7B,DM_M45,T20,,food,g/mouse/day,False,20,20,STZ,MALE,137,True,M5,1,STZ2m,STZ2m,DATA_BASE.csv: every animal in the cage,STZ,Male,STZ Male,late standard chow,False,STZ2m,2026-08-14
+1A,CTR_H_1,T20HFD,,food,g/mouse/day,True,20,20,CONTROL,FEMALE,127,True,1A1;1A2,1,CONTROL,CONTROL,DATA_BASE.csv: every animal in the cage,Control,Female,Control Female,HFD,False,Control,2025-08-25
+1B,DM_M_11,T20HFD,,food,g/mouse/day,True,20,20,STZ,MALE,127,True,1B1;1B2;1B3,1,DM,DM,DATA_BASE.csv: every animal in the cage,STZ,Male,STZ Male,HFD,False,DM2,2025-08-25
+2A,DM_M_1,T20HFD,,food,g/mouse/day,True,20,20,STZ,MALE,127,True,2A1;2A2,1,DM,DM,DATA_BASE.csv: every animal in the cage,STZ,Male,STZ Male,HFD,False,DM2,2025-08-29
+2B,CTR_H_2,T20HFD,,food,g/mouse/day,True,20,20,CONTROL,FEMALE,127,True,2B1;2B2;2B3;2B4,2,CONTROL,CONTROL;DM,"assigned by the investigator, 2026-11-03",Control,Female,Control Female,HFD,False,Control,2025-08-29
+3A,CTR_H_3,T20HFD,,food,g/mouse/day,True,20,20,CONTROL,FEMALE,126,True,3A,1,CONTROL,CONTROL,DATA_BASE.csv: every animal in the cage,Control,Female,Control Female,HFD,False,Control,2025-08-30
+3B,DM_M_2,T20HFD,2.59,food,g/mouse/day,True,20,20,STZ,MALE,126,True,3B1;3B2;3B3,1,DM,DM,DATA_BASE.csv: every animal in the cage,STZ,Male,STZ Male,HFD,False,DM2,2025-08-30
+3C,CTR_M_3,T20HFD,,food,g/mouse/day,True,20,20,CONTROL,MALE,126,True,3C1;3C2;3C3,2,CONTROL,CONTROL;DM,"assigned by the investigator, 2026-11-03",Control,Male,Control Male,HFD,False,Control,2025-08-30
+4A,DM_M_3,T20HFD,,food,g/mouse/day,True,20,20,STZ,MALE,127,True,4A1;4A2;4A3,1,DM1,DM1,DATA_BASE.csv: every animal in the cage,STZ,Male,STZ Male,HFD,False,DM1,2025-09-07
+4B,DM_H_1,T20HFD,1.87,food,g/mouse/day,True,20,20,STZ,FEMALE,127,True,4B1;4B2;4B3,1,DM,DM,DATA_BASE.csv: every animal in the cage,STZ,Female,STZ Female,HFD,False,DM2,2025-09-07
+5A,CTR_M_4,T20HFD,,food,g/mouse/day,True,20,20,CONTROL,MALE,127,True,5A1;5A2,1,CONTROL,CONTROL,DATA_BASE.csv: every animal in the cage,Control,Male,Control Male,HFD,False,Control,2025-09-09
+5B,CTR_H_4,T20HFD,,food,g/mouse/day,True,20,20,CONTROL,FEMALE,127,True,5B1;5B2;5B3;5B4,1,CONTROL,CONTROL,DATA_BASE.csv: every animal in the cage,Control,Female,Control Female,HFD,False,Control,2025-09-09
+11A,CTR_H_11,T20HFD,2.33,food,g/mouse/day,True,20,20,CONTROL,FEMALE,127,True,11A1;11A2,1,CONTROL,CONTROL,DATA_BASE.csv: every animal in the cage,Control,Female,Control Female,HFD,False,Control,2025-08-25
+6A,DM_H123,T20HFD,,food,g/mouse/day,True,20,20,STZ,FEMALE,143,True,H1;H2;H3,1,DM,DM,DATA_BASE.csv: every animal in the cage,STZ,Female,STZ Female,HFD,False,DM2,2026-06-06
+6B,DM_M123,T20HFD,,food,g/mouse/day,True,20,20,STZ,MALE,143,True,M1;M2;M3;M4,2,MIXED,DM;DM1,"assigned by the investigator, 2026-11-03",STZ,Male,STZ Male,HFD,False,Mixed cage,2026-06-06
+7A,DM_H45,T20HFD,,food,g/mouse/day,True,20,20,STZ,FEMALE,137,True,H4;H5,1,STZ2m,STZ2m,DATA_BASE.csv: every animal in the cage,STZ,Female,STZ Female,HFD,False,STZ2m,2026-08-14
+7B,DM_M45,T20HFD,,food,g/mouse/day,True,20,20,STZ,MALE,137,True,M5,1,STZ2m,STZ2m,DATA_BASE.csv: every animal in the cage,STZ,Male,STZ Male,HFD,False,STZ2m,2026-08-14
+1A,CTR_H_1,T21,,food,g/mouse/day,False,21,21,CONTROL,FEMALE,132,True,1A1;1A2,1,CONTROL,CONTROL,DATA_BASE.csv: every animal in the cage,Control,Female,Control Female,late standard chow,False,Control,2025-08-30
+1B,DM_M_11,T21,,food,g/mouse/day,False,21,21,STZ,MALE,132,True,1B1;1B2;1B3,1,DM,DM,DATA_BASE.csv: every animal in the cage,STZ,Male,STZ Male,late standard chow,False,DM2,2025-08-30
+2A,DM_M_1,T21,,food,g/mouse/day,False,21,21,STZ,MALE,132,True,2A1;2A2,1,DM,DM,DATA_BASE.csv: every animal in the cage,STZ,Male,STZ Male,late standard chow,False,DM2,2025-09-03
+2B,CTR_H_2,T21,,food,g/mouse/day,False,21,21,CONTROL,FEMALE,132,True,2B1;2B2;2B3;2B4,2,CONTROL,CONTROL;DM,"assigned by the investigator, 2026-11-03",Control,Female,Control Female,late standard chow,False,Control,2025-09-03
+3A,CTR_H_3,T21,,food,g/mouse/day,False,21,21,CONTROL,FEMALE,131,True,3A,1,CONTROL,CONTROL,DATA_BASE.csv: every animal in the cage,Control,Female,Control Female,late standard chow,False,Control,2025-09-04
+3B,DM_M_2,T21,,food,g/mouse/day,False,21,21,STZ,MALE,131,True,3B1;3B2;3B3,1,DM,DM,DATA_BASE.csv: every animal in the cage,STZ,Male,STZ Male,late standard chow,False,DM2,2025-09-04
+3C,CTR_M_3,T21,,food,g/mouse/day,False,21,21,CONTROL,MALE,131,True,3C1;3C2;3C3,2,CONTROL,CONTROL;DM,"assigned by the investigator, 2026-11-03",Control,Male,Control Male,late standard chow,False,Control,2025-09-04
+4A,DM_M_3,T21,,food,g/mouse/day,False,21,21,STZ,MALE,132,True,4A1;4A2;4A3,1,DM1,DM1,DATA_BASE.csv: every animal in the cage,STZ,Male,STZ Male,late standard chow,False,DM1,2025-09-12
+4B,DM_H_1,T21,,food,g/mouse/day,False,21,21,STZ,FEMALE,132,True,4B1;4B2;4B3,1,DM,DM,DATA_BASE.csv: every animal in the cage,STZ,Female,STZ Female,late standard chow,False,DM2,2025-09-12
+5A,CTR_M_4,T21,3.13,food,g/mouse/day,False,21,21,CONTROL,MALE,132,True,5A1;5A2,1,CONTROL,CONTROL,DATA_BASE.csv: every animal in the cage,Control,Male,Control Male,late standard chow,True,Control,2025-09-14
+5B,CTR_H_4,T21,3.21,food,g/mouse/day,False,21,21,CONTROL,FEMALE,132,True,5B1;5B2;5B3;5B4,1,CONTROL,CONTROL,DATA_BASE.csv: every animal in the cage,Control,Female,Control Female,late standard chow,True,Control,2025-09-14
+11A,CTR_H_11,T21,,food,g/mouse/day,False,21,21,CONTROL,FEMALE,132,True,11A1;11A2,1,CONTROL,CONTROL,DATA_BASE.csv: every animal in the cage,Control,Female,Control Female,late standard chow,False,Control,2025-08-30
+6A,DM_H123,T21,,food,g/mouse/day,False,21,21,STZ,FEMALE,148,True,H1;H2;H3,1,DM,DM,DATA_BASE.csv: every animal in the cage,STZ,Female,STZ Female,late standard chow,False,DM2,2026-06-11
+6B,DM_M123,T21,,food,g/mouse/day,False,21,21,STZ,MALE,148,True,M1;M2;M3;M4,2,MIXED,DM;DM1,"assigned by the investigator, 2026-11-03",STZ,Male,STZ Male,late standard chow,False,Mixed cage,2026-06-11
+7A,DM_H45,T21,,food,g/mouse/day,False,21,21,STZ,FEMALE,142,True,H4;H5,1,STZ2m,STZ2m,DATA_BASE.csv: every animal in the cage,STZ,Female,STZ Female,late standard chow,False,STZ2m,2026-08-19
+7B,DM_M45,T21,,food,g/mouse/day,False,21,21,STZ,MALE,142,True,M5,1,STZ2m,STZ2m,DATA_BASE.csv: every animal in the cage,STZ,Male,STZ Male,late standard chow,False,STZ2m,2026-08-19
+1A,CTR_H_1,T21HFD,,food,g/mouse/day,True,21,21,CONTROL,FEMALE,132,True,1A1;1A2,1,CONTROL,CONTROL,DATA_BASE.csv: every animal in the cage,Control,Female,Control Female,HFD,False,Control,2025-08-30
+1B,DM_M_11,T21HFD,,food,g/mouse/day,True,21,21,STZ,MALE,132,True,1B1;1B2;1B3,1,DM,DM,DATA_BASE.csv: every animal in the cage,STZ,Male,STZ Male,HFD,False,DM2,2025-08-30
+2A,DM_M_1,T21HFD,,food,g/mouse/day,True,21,21,STZ,MALE,132,True,2A1;2A2,1,DM,DM,DATA_BASE.csv: every animal in the cage,STZ,Male,STZ Male,HFD,False,DM2,2025-09-03
+2B,CTR_H_2,T21HFD,,food,g/mouse/day,True,21,21,CONTROL,FEMALE,132,True,2B1;2B2;2B3;2B4,2,CONTROL,CONTROL;DM,"assigned by the investigator, 2026-11-03",Control,Female,Control Female,HFD,False,Control,2025-09-03
+3A,CTR_H_3,T21HFD,,food,g/mouse/day,True,21,21,CONTROL,FEMALE,131,True,3A,1,CONTROL,CONTROL,DATA_BASE.csv: every animal in the cage,Control,Female,Control Female,HFD,False,Control,2025-09-04
+3B,DM_M_2,T21HFD,,food,g/mouse/day,True,21,21,STZ,MALE,131,True,3B1;3B2;3B3,1,DM,DM,DATA_BASE.csv: every animal in the cage,STZ,Male,STZ Male,HFD,False,DM2,2025-09-04
+3C,CTR_M_3,T21HFD,,food,g/mouse/day,True,21,21,CONTROL,MALE,131,True,3C1;3C2;3C3,2,CONTROL,CONTROL;DM,"assigned by the investigator, 2026-11-03",Control,Male,Control Male,HFD,False,Control,2025-09-04
+4A,DM_M_3,T21HFD,,food,g/mouse/day,True,21,21,STZ,MALE,132,True,4A1;4A2;4A3,1,DM1,DM1,DATA_BASE.csv: every animal in the cage,STZ,Male,STZ Male,HFD,False,DM1,2025-09-12
+4B,DM_H_1,T21HFD,,food,g/mouse/day,True,21,21,STZ,FEMALE,132,True,4B1;4B2;4B3,1,DM,DM,DATA_BASE.csv: every animal in the cage,STZ,Female,STZ Female,HFD,False,DM2,2025-09-12
+5A,CTR_M_4,T21HFD,,food,g/mouse/day,True,21,21,CONTROL,MALE,132,True,5A1;5A2,1,CONTROL,CONTROL,DATA_BASE.csv: every animal in the cage,Control,Male,Control Male,HFD,False,Control,2025-09-14
+5B,CTR_H_4,T21HFD,,food,g/mouse/day,True,21,21,CONTROL,FEMALE,132,True,5B1;5B2;5B3;5B4,1,CONTROL,CONTROL,DATA_BASE.csv: every animal in the cage,Control,Female,Control Female,HFD,False,Control,2025-09-14
+11A,CTR_H_11,T21HFD,,food,g/mouse/day,True,21,21,CONTROL,FEMALE,132,True,11A1;11A2,1,CONTROL,CONTROL,DATA_BASE.csv: every animal in the cage,Control,Female,Control Female,HFD,False,Control,2025-08-30
+6A,DM_H123,T21HFD,,food,g/mouse/day,True,21,21,STZ,FEMALE,148,True,H1;H2;H3,1,DM,DM,DATA_BASE.csv: every animal in the cage,STZ,Female,STZ Female,HFD,False,DM2,2026-06-11
+6B,DM_M123,T21HFD,,food,g/mouse/day,True,21,21,STZ,MALE,148,True,M1;M2;M3;M4,2,MIXED,DM;DM1,"assigned by the investigator, 2026-11-03",STZ,Male,STZ Male,HFD,False,Mixed cage,2026-06-11
+7A,DM_H45,T21HFD,,food,g/mouse/day,True,21,21,STZ,FEMALE,142,True,H4;H5,1,STZ2m,STZ2m,DATA_BASE.csv: every animal in the cage,STZ,Female,STZ Female,HFD,False,STZ2m,2026-08-19
+7B,DM_M45,T21HFD,,food,g/mouse/day,True,21,21,STZ,MALE,142,True,M5,1,STZ2m,STZ2m,DATA_BASE.csv: every animal in the cage,STZ,Male,STZ Male,HFD,False,STZ2m,2026-08-19
+1A,CTR_H_1,T1,4.17,water,mL/mouse/day,False,1,1,CONTROL,FEMALE,32,True,1A1;1A2,1,CONTROL,CONTROL,DATA_BASE.csv: every animal in the cage,Control,Female,Control Female,baseline,True,Control,2025-05-22
+1B,DM_M_11,T1,5.56,water,mL/mouse/day,False,1,1,STZ,MALE,32,True,1B1;1B2;1B3,1,DM,DM,DATA_BASE.csv: every animal in the cage,STZ,Male,STZ Male,baseline,True,DM2,2025-05-22
+2A,DM_M_1,T1,0.83,water,mL/mouse/day,False,1,1,STZ,MALE,32,True,2A1;2A2,1,DM,DM,DATA_BASE.csv: every animal in the cage,STZ,Male,STZ Male,baseline,True,DM2,2025-05-26
+2B,CTR_H_2,T1,4.17,water,mL/mouse/day,False,1,1,CONTROL,FEMALE,32,True,2B1;2B2;2B3;2B4,2,CONTROL,CONTROL;DM,"assigned by the investigator, 2026-11-03",Control,Female,Control Female,baseline,True,Control,2025-05-26
+3A,CTR_H_3,T1,1.67,water,mL/mouse/day,False,1,1,CONTROL,FEMALE,31,True,3A,1,CONTROL,CONTROL,DATA_BASE.csv: every animal in the cage,Control,Female,Control Female,baseline,True,Control,2025-05-27
+3B,DM_M_2,T1,11.11,water,mL/mouse/day,False,1,1,STZ,MALE,31,True,3B1;3B2;3B3,1,DM,DM,DATA_BASE.csv: every animal in the cage,STZ,Male,STZ Male,baseline,True,DM2,2025-05-27
+3C,CTR_M_3,T1,1.67,water,mL/mouse/day,False,1,1,CONTROL,MALE,31,True,3C1;3C2;3C3,2,CONTROL,CONTROL;DM,"assigned by the investigator, 2026-11-03",Control,Male,Control Male,baseline,True,Control,2025-05-27
+4A,DM_M_3,T1,22.22,water,mL/mouse/day,False,1,1,STZ,MALE,32,True,4A1;4A2;4A3,1,DM1,DM1,DATA_BASE.csv: every animal in the cage,STZ,Male,STZ Male,baseline,True,DM1,2025-06-04
+4B,DM_H_1,T1,5.56,water,mL/mouse/day,False,1,1,STZ,FEMALE,32,True,4B1;4B2;4B3,1,DM,DM,DATA_BASE.csv: every animal in the cage,STZ,Female,STZ Female,baseline,True,DM2,2025-06-04
+5A,CTR_M_4,T1,0.83,water,mL/mouse/day,False,1,1,CONTROL,MALE,32,True,5A1;5A2,1,CONTROL,CONTROL,DATA_BASE.csv: every animal in the cage,Control,Male,Control Male,baseline,True,Control,2025-06-06
+5B,CTR_H_4,T1,2.08,water,mL/mouse/day,False,1,1,CONTROL,FEMALE,32,True,5B1;5B2;5B3;5B4,1,CONTROL,CONTROL,DATA_BASE.csv: every animal in the cage,Control,Female,Control Female,baseline,True,Control,2025-06-06
+11A,CTR_H_11,T1,,water,mL/mouse/day,False,1,1,CONTROL,FEMALE,32,True,11A1;11A2,1,CONTROL,CONTROL,DATA_BASE.csv: every animal in the cage,Control,Female,Control Female,baseline,False,Control,2025-05-22
+6A,DM_H123,T1,5.56,water,mL/mouse/day,False,1,1,STZ,FEMALE,48,True,H1;H2;H3,1,DM,DM,DATA_BASE.csv: every animal in the cage,STZ,Female,STZ Female,baseline,True,DM2,2026-03-03
+6B,DM_M123,T1,11.11,water,mL/mouse/day,False,1,1,STZ,MALE,48,True,M1;M2;M3;M4,2,MIXED,DM;DM1,"assigned by the investigator, 2026-11-03",STZ,Male,STZ Male,baseline,True,Mixed cage,2026-03-03
+7A,DM_H45,T1,5.68,water,mL/mouse/day,False,1,1,STZ,FEMALE,42,True,H4;H5,1,STZ2m,STZ2m,DATA_BASE.csv: every animal in the cage,STZ,Female,STZ Female,baseline,True,STZ2m,2026-05-11
+7B,DM_M45,T1,6.25,water,mL/mouse/day,False,1,1,STZ,MALE,42,True,M5,1,STZ2m,STZ2m,DATA_BASE.csv: every animal in the cage,STZ,Male,STZ Male,baseline,True,STZ2m,2026-05-11
+1A,CTR_H_1,T2,2.5,water,mL/mouse/day,False,2,2,CONTROL,FEMALE,37,True,1A1;1A2,1,CONTROL,CONTROL,DATA_BASE.csv: every animal in the cage,Control,Female,Control Female,baseline,True,Control,2025-05-27
+1B,DM_M_11,T2,3.33,water,mL/mouse/day,False,2,2,STZ,MALE,37,True,1B1;1B2;1B3,1,DM,DM,DATA_BASE.csv: every animal in the cage,STZ,Male,STZ Male,baseline,True,DM2,2025-05-27
+2A,DM_M_1,T2,7.5,water,mL/mouse/day,False,2,2,STZ,MALE,37,True,2A1;2A2,1,DM,DM,DATA_BASE.csv: every animal in the cage,STZ,Male,STZ Male,baseline,True,DM2,2025-05-31
+2B,CTR_H_2,T2,1.25,water,mL/mouse/day,False,2,2,CONTROL,FEMALE,37,True,2B1;2B2;2B3;2B4,2,CONTROL,CONTROL;DM,"assigned by the investigator, 2026-11-03",Control,Female,Control Female,baseline,True,Control,2025-05-31
+3A,CTR_H_3,T2,0,water,mL/mouse/day,False,2,2,CONTROL,FEMALE,36,True,3A,1,CONTROL,CONTROL,DATA_BASE.csv: every animal in the cage,Control,Female,Control Female,baseline,True,Control,2025-06-01
+3B,DM_M_2,T2,10,water,mL/mouse/day,False,2,2,STZ,MALE,36,True,3B1;3B2;3B3,1,DM,DM,DATA_BASE.csv: every animal in the cage,STZ,Male,STZ Male,baseline,True,DM2,2025-06-01
+3C,CTR_M_3,T2,3.33,water,mL/mouse/day,False,2,2,CONTROL,MALE,36,True,3C1;3C2;3C3,2,CONTROL,CONTROL;DM,"assigned by the investigator, 2026-11-03",Control,Male,Control Male,baseline,True,Control,2025-06-01
+4A,DM_M_3,T2,23.33,water,mL/mouse/day,False,2,2,STZ,MALE,37,True,4A1;4A2;4A3,1,DM1,DM1,DATA_BASE.csv: every animal in the cage,STZ,Male,STZ Male,baseline,True,DM1,2025-06-09
+4B,DM_H_1,T2,6.67,water,mL/mouse/day,False,2,2,STZ,FEMALE,37,True,4B1;4B2;4B3,1,DM,DM,DATA_BASE.csv: every animal in the cage,STZ,Female,STZ Female,baseline,True,DM2,2025-06-09
+5A,CTR_M_4,T2,7.5,water,mL/mouse/day,False,2,2,CONTROL,MALE,37,True,5A1;5A2,1,CONTROL,CONTROL,DATA_BASE.csv: every animal in the cage,Control,Male,Control Male,baseline,True,Control,2025-06-11
+5B,CTR_H_4,T2,6.25,water,mL/mouse/day,False,2,2,CONTROL,FEMALE,37,True,5B1;5B2;5B3;5B4,1,CONTROL,CONTROL,DATA_BASE.csv: every animal in the cage,Control,Female,Control Female,baseline,True,Control,2025-06-11
+11A,CTR_H_11,T2,,water,mL/mouse/day,False,2,2,CONTROL,FEMALE,37,True,11A1;11A2,1,CONTROL,CONTROL,DATA_BASE.csv: every animal in the cage,Control,Female,Control Female,baseline,False,Control,2025-05-27
+6A,DM_H123,T2,13.89,water,mL/mouse/day,False,2,2,STZ,FEMALE,53,True,H1;H2;H3,1,DM,DM,DATA_BASE.csv: every animal in the cage,STZ,Female,STZ Female,baseline,True,DM2,2026-03-08
+6B,DM_M123,T2,3.33,water,mL/mouse/day,False,2,2,STZ,MALE,53,True,M1;M2;M3;M4,2,MIXED,DM;DM1,"assigned by the investigator, 2026-11-03",STZ,Male,STZ Male,baseline,True,Mixed cage,2026-03-08
+7A,DM_H45,T2,7.5,water,mL/mouse/day,False,2,2,STZ,FEMALE,47,True,H4;H5,1,STZ2m,STZ2m,DATA_BASE.csv: every animal in the cage,STZ,Female,STZ Female,baseline,True,STZ2m,2026-05-16
+7B,DM_M45,T2,8.33,water,mL/mouse/day,False,2,2,STZ,MALE,47,True,M5,1,STZ2m,STZ2m,DATA_BASE.csv: every animal in the cage,STZ,Male,STZ Male,baseline,True,STZ2m,2026-05-16
+1A,CTR_H_1,T3,3.75,water,mL/mouse/day,False,3,3,CONTROL,FEMALE,42,True,1A1;1A2,1,CONTROL,CONTROL,DATA_BASE.csv: every animal in the cage,Control,Female,Control Female,baseline,True,Control,2025-06-01
+1B,DM_M_11,T3,8.33,water,mL/mouse/day,False,3,3,STZ,MALE,42,True,1B1;1B2;1B3,1,DM,DM,DATA_BASE.csv: every animal in the cage,STZ,Male,STZ Male,baseline,True,DM2,2025-06-01
+2A,DM_M_1,T3,12.5,water,mL/mouse/day,False,3,3,STZ,MALE,42,True,2A1;2A2,1,DM,DM,DATA_BASE.csv: every animal in the cage,STZ,Male,STZ Male,baseline,True,DM2,2025-06-05
+2B,CTR_H_2,T3,5,water,mL/mouse/day,False,3,3,CONTROL,FEMALE,42,True,2B1;2B2;2B3;2B4,2,CONTROL,CONTROL;DM,"assigned by the investigator, 2026-11-03",Control,Female,Control Female,baseline,True,Control,2025-06-05
+3A,CTR_H_3,T3,5,water,mL/mouse/day,False,3,3,CONTROL,FEMALE,41,True,3A,1,CONTROL,CONTROL,DATA_BASE.csv: every animal in the cage,Control,Female,Control Female,baseline,True,Control,2025-06-06
+3B,DM_M_2,T3,15,water,mL/mouse/day,False,3,3,STZ,MALE,41,True,3B1;3B2;3B3,1,DM,DM,DATA_BASE.csv: every animal in the cage,STZ,Male,STZ Male,baseline,True,DM2,2025-06-06
+3C,CTR_M_3,T3,6.67,water,mL/mouse/day,False,3,3,CONTROL,MALE,41,True,3C1;3C2;3C3,2,CONTROL,CONTROL;DM,"assigned by the investigator, 2026-11-03",Control,Male,Control Male,baseline,True,Control,2025-06-06
+4A,DM_M_3,T3,25,water,mL/mouse/day,False,3,3,STZ,MALE,42,True,4A1;4A2;4A3,1,DM1,DM1,DATA_BASE.csv: every animal in the cage,STZ,Male,STZ Male,baseline,True,DM1,2025-06-14
+4B,DM_H_1,T3,8.33,water,mL/mouse/day,False,3,3,STZ,FEMALE,42,True,4B1;4B2;4B3,1,DM,DM,DATA_BASE.csv: every animal in the cage,STZ,Female,STZ Female,baseline,True,DM2,2025-06-14
+5A,CTR_M_4,T3,2.5,water,mL/mouse/day,False,3,3,CONTROL,MALE,42,True,5A1;5A2,1,CONTROL,CONTROL,DATA_BASE.csv: every animal in the cage,Control,Male,Control Male,baseline,True,Control,2025-06-16
+5B,CTR_H_4,T3,6.25,water,mL/mouse/day,False,3,3,CONTROL,FEMALE,42,True,5B1;5B2;5B3;5B4,1,CONTROL,CONTROL,DATA_BASE.csv: every animal in the cage,Control,Female,Control Female,baseline,True,Control,2025-06-16
+11A,CTR_H_11,T3,,water,mL/mouse/day,False,3,3,CONTROL,FEMALE,42,True,11A1;11A2,1,CONTROL,CONTROL,DATA_BASE.csv: every animal in the cage,Control,Female,Control Female,baseline,False,Control,2025-06-01
+6A,DM_H123,T3,22.22,water,mL/mouse/day,False,3,3,STZ,FEMALE,58,True,H1;H2;H3,1,DM,DM,DATA_BASE.csv: every animal in the cage,STZ,Female,STZ Female,baseline,True,DM2,2026-03-13
+6B,DM_M123,T3,2.81,water,mL/mouse/day,False,3,3,STZ,MALE,58,True,M1;M2;M3;M4,2,MIXED,DM;DM1,"assigned by the investigator, 2026-11-03",STZ,Male,STZ Male,baseline,True,Mixed cage,2026-03-13
+7A,DM_H45,T3,7,water,mL/mouse/day,False,3,3,STZ,FEMALE,52,True,H4;H5,1,STZ2m,STZ2m,DATA_BASE.csv: every animal in the cage,STZ,Female,STZ Female,baseline,True,STZ2m,2026-05-21
+7B,DM_M45,T3,5,water,mL/mouse/day,False,3,3,STZ,MALE,52,True,M5,1,STZ2m,STZ2m,DATA_BASE.csv: every animal in the cage,STZ,Male,STZ Male,baseline,True,STZ2m,2026-05-21
+1A,CTR_H_1,T4,4.38,water,mL/mouse/day,False,4,4,CONTROL,FEMALE,47,True,1A1;1A2,1,CONTROL,CONTROL,DATA_BASE.csv: every animal in the cage,Control,Female,Control Female,baseline,True,Control,2025-06-06
+1B,DM_M_11,T4,8.33,water,mL/mouse/day,False,4,4,STZ,MALE,47,True,1B1;1B2;1B3,1,DM,DM,DATA_BASE.csv: every animal in the cage,STZ,Male,STZ Male,baseline,True,DM2,2025-06-06
+2A,DM_M_1,T4,5,water,mL/mouse/day,False,4,4,STZ,MALE,47,True,2A1;2A2,1,DM,DM,DATA_BASE.csv: every animal in the cage,STZ,Male,STZ Male,baseline,True,DM2,2025-06-10
+2B,CTR_H_2,T4,3.75,water,mL/mouse/day,False,4,4,CONTROL,FEMALE,47,True,2B1;2B2;2B3;2B4,2,CONTROL,CONTROL;DM,"assigned by the investigator, 2026-11-03",Control,Female,Control Female,baseline,True,Control,2025-06-10
+3A,CTR_H_3,T4,5,water,mL/mouse/day,False,4,4,CONTROL,FEMALE,46,True,3A,1,CONTROL,CONTROL,DATA_BASE.csv: every animal in the cage,Control,Female,Control Female,baseline,True,Control,2025-06-11
+3B,DM_M_2,T4,10,water,mL/mouse/day,False,4,4,STZ,MALE,46,True,3B1;3B2;3B3,1,DM,DM,DATA_BASE.csv: every animal in the cage,STZ,Male,STZ Male,baseline,True,DM2,2025-06-11
+3C,CTR_M_3,T4,5,water,mL/mouse/day,False,4,4,CONTROL,MALE,46,True,3C1;3C2;3C3,2,CONTROL,CONTROL;DM,"assigned by the investigator, 2026-11-03",Control,Male,Control Male,baseline,True,Control,2025-06-11
+4A,DM_M_3,T4,28.33,water,mL/mouse/day,False,4,4,STZ,MALE,47,True,4A1;4A2;4A3,1,DM1,DM1,DATA_BASE.csv: every animal in the cage,STZ,Male,STZ Male,baseline,True,DM1,2025-06-19
+4B,DM_H_1,T4,8.33,water,mL/mouse/day,False,4,4,STZ,FEMALE,47,True,4B1;4B2;4B3,1,DM,DM,DATA_BASE.csv: every animal in the cage,STZ,Female,STZ Female,baseline,True,DM2,2025-06-19
+5A,CTR_M_4,T4,6.25,water,mL/mouse/day,False,4,4,CONTROL,MALE,47,True,5A1;5A2,1,CONTROL,CONTROL,DATA_BASE.csv: every animal in the cage,Control,Male,Control Male,baseline,True,Control,2025-06-21
+5B,CTR_H_4,T4,3.13,water,mL/mouse/day,False,4,4,CONTROL,FEMALE,47,True,5B1;5B2;5B3;5B4,1,CONTROL,CONTROL,DATA_BASE.csv: every animal in the cage,Control,Female,Control Female,baseline,True,Control,2025-06-21
+11A,CTR_H_11,T4,,water,mL/mouse/day,False,4,4,CONTROL,FEMALE,47,True,11A1;11A2,1,CONTROL,CONTROL,DATA_BASE.csv: every animal in the cage,Control,Female,Control Female,baseline,False,Control,2025-06-06
+6A,DM_H123,T4,9.09,water,mL/mouse/day,False,4,4,STZ,FEMALE,63,True,H1;H2;H3,1,DM,DM,DATA_BASE.csv: every animal in the cage,STZ,Female,STZ Female,baseline,True,DM2,2026-03-18
+6B,DM_M123,T4,5.42,water,mL/mouse/day,False,4,4,STZ,MALE,63,True,M1;M2;M3;M4,2,MIXED,DM;DM1,"assigned by the investigator, 2026-11-03",STZ,Male,STZ Male,baseline,True,Mixed cage,2026-03-18
+7A,DM_H45,T4,7.14,water,mL/mouse/day,False,4,4,STZ,FEMALE,57,True,H4;H5,1,STZ2m,STZ2m,DATA_BASE.csv: every animal in the cage,STZ,Female,STZ Female,baseline,True,STZ2m,2026-05-26
+7B,DM_M45,T4,8.75,water,mL/mouse/day,False,4,4,STZ,MALE,57,True,M5,1,STZ2m,STZ2m,DATA_BASE.csv: every animal in the cage,STZ,Male,STZ Male,baseline,True,STZ2m,2026-05-26
+1A,CTR_H_1,T5,4.17,water,mL/mouse/day,False,5,5,CONTROL,FEMALE,52,True,1A1;1A2,1,CONTROL,CONTROL,DATA_BASE.csv: every animal in the cage,Control,Female,Control Female,baseline,True,Control,2025-06-11
+1B,DM_M_11,T5,6.11,water,mL/mouse/day,False,5,5,STZ,MALE,52,True,1B1;1B2;1B3,1,DM,DM,DATA_BASE.csv: every animal in the cage,STZ,Male,STZ Male,baseline,True,DM2,2025-06-11
+2A,DM_M_1,T5,5,water,mL/mouse/day,False,5,5,STZ,MALE,52,True,2A1;2A2,1,DM,DM,DATA_BASE.csv: every animal in the cage,STZ,Male,STZ Male,baseline,True,DM2,2025-06-15
+2B,CTR_H_2,T5,3.75,water,mL/mouse/day,False,5,5,CONTROL,FEMALE,52,True,2B1;2B2;2B3;2B4,2,CONTROL,CONTROL;DM,"assigned by the investigator, 2026-11-03",Control,Female,Control Female,baseline,True,Control,2025-06-15
+3A,CTR_H_3,T5,3.33,water,mL/mouse/day,False,5,5,CONTROL,FEMALE,51,True,3A,1,CONTROL,CONTROL,DATA_BASE.csv: every animal in the cage,Control,Female,Control Female,baseline,True,Control,2025-06-16
+3B,DM_M_2,T5,13.33,water,mL/mouse/day,False,5,5,STZ,MALE,51,True,3B1;3B2;3B3,1,DM,DM,DATA_BASE.csv: every animal in the cage,STZ,Male,STZ Male,baseline,True,DM2,2025-06-16
+3C,CTR_M_3,T5,4.44,water,mL/mouse/day,False,5,5,CONTROL,MALE,51,True,3C1;3C2;3C3,2,CONTROL,CONTROL;DM,"assigned by the investigator, 2026-11-03",Control,Male,Control Male,baseline,True,Control,2025-06-16
+4A,DM_M_3,T5,24.44,water,mL/mouse/day,False,5,5,STZ,MALE,52,True,4A1;4A2;4A3,1,DM1,DM1,DATA_BASE.csv: every animal in the cage,STZ,Male,STZ Male,baseline,True,DM1,2025-06-24
+4B,DM_H_1,T5,5.56,water,mL/mouse/day,False,5,5,STZ,FEMALE,52,True,4B1;4B2;4B3,1,DM,DM,DATA_BASE.csv: every animal in the cage,STZ,Female,STZ Female,baseline,True,DM2,2025-06-24
+5A,CTR_M_4,T5,4.17,water,mL/mouse/day,False,5,5,CONTROL,MALE,52,True,5A1;5A2,1,CONTROL,CONTROL,DATA_BASE.csv: every animal in the cage,Control,Male,Control Male,baseline,True,Control,2025-06-26
+5B,CTR_H_4,T5,2.5,water,mL/mouse/day,False,5,5,CONTROL,FEMALE,52,True,5B1;5B2;5B3;5B4,1,CONTROL,CONTROL,DATA_BASE.csv: every animal in the cage,Control,Female,Control Female,baseline,True,Control,2025-06-26
+11A,CTR_H_11,T5,,water,mL/mouse/day,False,5,5,CONTROL,FEMALE,52,True,11A1;11A2,1,CONTROL,CONTROL,DATA_BASE.csv: every animal in the cage,Control,Female,Control Female,baseline,False,Control,2025-06-11
+6A,DM_H123,T5,14.29,water,mL/mouse/day,False,5,5,STZ,FEMALE,68,True,H1;H2;H3,1,DM,DM,DATA_BASE.csv: every animal in the cage,STZ,Female,STZ Female,baseline,True,DM2,2026-03-23
+6B,DM_M123,T5,4.29,water,mL/mouse/day,False,5,5,STZ,MALE,68,True,M1;M2;M3;M4,2,MIXED,DM;DM1,"assigned by the investigator, 2026-11-03",STZ,Male,STZ Male,baseline,True,Mixed cage,2026-03-23
+7A,DM_H45,T5,3.13,water,mL/mouse/day,False,5,5,STZ,FEMALE,62,True,H4;H5,1,STZ2m,STZ2m,DATA_BASE.csv: every animal in the cage,STZ,Female,STZ Female,baseline,True,STZ2m,2026-05-31
+7B,DM_M45,T5,6,water,mL/mouse/day,False,5,5,STZ,MALE,62,True,M5,1,STZ2m,STZ2m,DATA_BASE.csv: every animal in the cage,STZ,Male,STZ Male,baseline,True,STZ2m,2026-05-31
+1A,CTR_H_1,T6,5,water,mL/mouse/day,False,6,6,CONTROL,FEMALE,57,True,1A1;1A2,1,CONTROL,CONTROL,DATA_BASE.csv: every animal in the cage,Control,Female,Control Female,baseline,True,Control,2025-06-16
+1B,DM_M_11,T6,6.67,water,mL/mouse/day,False,6,6,STZ,MALE,57,True,1B1;1B2;1B3,1,DM,DM,DATA_BASE.csv: every animal in the cage,STZ,Male,STZ Male,baseline,True,DM2,2025-06-16
+2A,DM_M_1,T6,10,water,mL/mouse/day,False,6,6,STZ,MALE,57,True,2A1;2A2,1,DM,DM,DATA_BASE.csv: every animal in the cage,STZ,Male,STZ Male,baseline,True,DM2,2025-06-20
+2B,CTR_H_2,T6,3.75,water,mL/mouse/day,False,6,6,CONTROL,FEMALE,57,True,2B1;2B2;2B3;2B4,2,CONTROL,CONTROL;DM,"assigned by the investigator, 2026-11-03",Control,Female,Control Female,baseline,True,Control,2025-06-20
+3A,CTR_H_3,T6,6,water,mL/mouse/day,False,6,6,CONTROL,FEMALE,56,True,3A,1,CONTROL,CONTROL,DATA_BASE.csv: every animal in the cage,Control,Female,Control Female,baseline,True,Control,2025-06-21
+3B,DM_M_2,T6,8.33,water,mL/mouse/day,False,6,6,STZ,MALE,56,True,3B1;3B2;3B3,1,DM,DM,DATA_BASE.csv: every animal in the cage,STZ,Male,STZ Male,baseline,True,DM2,2025-06-21
+3C,CTR_M_3,T6,3.33,water,mL/mouse/day,False,6,6,CONTROL,MALE,56,True,3C1;3C2;3C3,2,CONTROL,CONTROL;DM,"assigned by the investigator, 2026-11-03",Control,Male,Control Male,baseline,True,Control,2025-06-21
+4A,DM_M_3,T6,20,water,mL/mouse/day,False,6,6,STZ,MALE,57,True,4A1;4A2;4A3,1,DM1,DM1,DATA_BASE.csv: every animal in the cage,STZ,Male,STZ Male,baseline,True,DM1,2025-06-29
+4B,DM_H_1,T6,3.33,water,mL/mouse/day,False,6,6,STZ,FEMALE,57,True,4B1;4B2;4B3,1,DM,DM,DATA_BASE.csv: every animal in the cage,STZ,Female,STZ Female,baseline,True,DM2,2025-06-29
+5A,CTR_M_4,T6,2.5,water,mL/mouse/day,False,6,6,CONTROL,MALE,57,True,5A1;5A2,1,CONTROL,CONTROL,DATA_BASE.csv: every animal in the cage,Control,Male,Control Male,baseline,True,Control,2025-07-01
+5B,CTR_H_4,T6,5,water,mL/mouse/day,False,6,6,CONTROL,FEMALE,57,True,5B1;5B2;5B3;5B4,1,CONTROL,CONTROL,DATA_BASE.csv: every animal in the cage,Control,Female,Control Female,baseline,True,Control,2025-07-01
+11A,CTR_H_11,T6,,water,mL/mouse/day,False,6,6,CONTROL,FEMALE,57,True,11A1;11A2,1,CONTROL,CONTROL,DATA_BASE.csv: every animal in the cage,Control,Female,Control Female,baseline,False,Control,2025-06-16
+6A,DM_H123,T6,17.5,water,mL/mouse/day,False,6,6,STZ,FEMALE,73,True,H1;H2;H3,1,DM,DM,DATA_BASE.csv: every animal in the cage,STZ,Female,STZ Female,baseline,True,DM2,2026-03-28
+6B,DM_M123,T6,7.5,water,mL/mouse/day,False,6,6,STZ,MALE,73,True,M1;M2;M3;M4,2,MIXED,DM;DM1,"assigned by the investigator, 2026-11-03",STZ,Male,STZ Male,baseline,True,Mixed cage,2026-03-28
+7A,DM_H45,T6,3.57,water,mL/mouse/day,False,6,6,STZ,FEMALE,67,True,H4;H5,1,STZ2m,STZ2m,DATA_BASE.csv: every animal in the cage,STZ,Female,STZ Female,baseline,True,STZ2m,2026-06-05
+7B,DM_M45,T6,6,water,mL/mouse/day,False,6,6,STZ,MALE,67,True,M5,1,STZ2m,STZ2m,DATA_BASE.csv: every animal in the cage,STZ,Male,STZ Male,baseline,True,STZ2m,2026-06-05
+1A,CTR_H_1,T7,5,water,mL/mouse/day,False,7,7,CONTROL,FEMALE,62,True,1A1;1A2,1,CONTROL,CONTROL,DATA_BASE.csv: every animal in the cage,Control,Female,Control Female,baseline,True,Control,2025-06-21
+1B,DM_M_11,T7,6.67,water,mL/mouse/day,False,7,7,STZ,MALE,62,True,1B1;1B2;1B3,1,DM,DM,DATA_BASE.csv: every animal in the cage,STZ,Male,STZ Male,baseline,True,DM2,2025-06-21
+2A,DM_M_1,T7,5,water,mL/mouse/day,False,7,7,STZ,MALE,62,True,2A1;2A2,1,DM,DM,DATA_BASE.csv: every animal in the cage,STZ,Male,STZ Male,baseline,True,DM2,2025-06-25
+2B,CTR_H_2,T7,4.17,water,mL/mouse/day,False,7,7,CONTROL,FEMALE,62,True,2B1;2B2;2B3;2B4,2,CONTROL,CONTROL;DM,"assigned by the investigator, 2026-11-03",Control,Female,Control Female,baseline,True,Control,2025-06-25
+3A,CTR_H_3,T7,5,water,mL/mouse/day,False,7,7,CONTROL,FEMALE,61,True,3A,1,CONTROL,CONTROL,DATA_BASE.csv: every animal in the cage,Control,Female,Control Female,baseline,True,Control,2025-06-26
+3B,DM_M_2,T7,10,water,mL/mouse/day,False,7,7,STZ,MALE,61,True,3B1;3B2;3B3,1,DM,DM,DATA_BASE.csv: every animal in the cage,STZ,Male,STZ Male,baseline,True,DM2,2025-06-26
+3C,CTR_M_3,T7,3.33,water,mL/mouse/day,False,7,7,CONTROL,MALE,61,True,3C1;3C2;3C3,2,CONTROL,CONTROL;DM,"assigned by the investigator, 2026-11-03",Control,Male,Control Male,baseline,True,Control,2025-06-26
+4A,DM_M_3,T7,16.11,water,mL/mouse/day,False,7,7,STZ,MALE,62,True,4A1;4A2;4A3,1,DM1,DM1,DATA_BASE.csv: every animal in the cage,STZ,Male,STZ Male,baseline,True,DM1,2025-07-04
+4B,DM_H_1,T7,5.56,water,mL/mouse/day,False,7,7,STZ,FEMALE,62,True,4B1;4B2;4B3,1,DM,DM,DATA_BASE.csv: every animal in the cage,STZ,Female,STZ Female,baseline,True,DM2,2025-07-04
+5A,CTR_M_4,T7,4.17,water,mL/mouse/day,False,7,7,CONTROL,MALE,62,True,5A1;5A2,1,CONTROL,CONTROL,DATA_BASE.csv: every animal in the cage,Control,Male,Control Male,baseline,True,Control,2025-07-06
+5B,CTR_H_4,T7,2.08,water,mL/mouse/day,False,7,7,CONTROL,FEMALE,62,True,5B1;5B2;5B3;5B4,1,CONTROL,CONTROL,DATA_BASE.csv: every animal in the cage,Control,Female,Control Female,baseline,True,Control,2025-07-06
+11A,CTR_H_11,T7,,water,mL/mouse/day,False,7,7,CONTROL,FEMALE,62,True,11A1;11A2,1,CONTROL,CONTROL,DATA_BASE.csv: every animal in the cage,Control,Female,Control Female,baseline,False,Control,2025-06-21
+6A,DM_H123,T7,16.67,water,mL/mouse/day,False,7,7,STZ,FEMALE,78,True,H1;H2;H3,1,DM,DM,DATA_BASE.csv: every animal in the cage,STZ,Female,STZ Female,baseline,True,DM2,2026-04-02
+6B,DM_M123,T7,10.71,water,mL/mouse/day,False,7,7,STZ,MALE,78,True,M1;M2;M3;M4,2,MIXED,DM;DM1,"assigned by the investigator, 2026-11-03",STZ,Male,STZ Male,baseline,True,Mixed cage,2026-04-02
+7A,DM_H45,T7,,water,mL/mouse/day,False,7,7,STZ,FEMALE,72,True,H4;H5,1,STZ2m,STZ2m,DATA_BASE.csv: every animal in the cage,STZ,Female,STZ Female,baseline,False,STZ2m,2026-06-10
+7B,DM_M45,T7,13.33,water,mL/mouse/day,False,7,7,STZ,MALE,72,True,M5,1,STZ2m,STZ2m,DATA_BASE.csv: every animal in the cage,STZ,Male,STZ Male,baseline,True,STZ2m,2026-06-10
+1A,CTR_H_1,T8,2.5,water,mL/mouse/day,False,8,8,CONTROL,FEMALE,67,True,1A1;1A2,1,CONTROL,CONTROL,DATA_BASE.csv: every animal in the cage,Control,Female,Control Female,baseline,True,Control,2025-06-26
+1B,DM_M_11,T8,3.33,water,mL/mouse/day,False,8,8,STZ,MALE,67,True,1B1;1B2;1B3,1,DM,DM,DATA_BASE.csv: every animal in the cage,STZ,Male,STZ Male,baseline,True,DM2,2025-06-26
+2A,DM_M_1,T8,3.33,water,mL/mouse/day,False,8,8,STZ,MALE,67,True,2A1;2A2,1,DM,DM,DATA_BASE.csv: every animal in the cage,STZ,Male,STZ Male,baseline,True,DM2,2025-06-30
+2B,CTR_H_2,T8,2.08,water,mL/mouse/day,False,8,8,CONTROL,FEMALE,67,True,2B1;2B2;2B3;2B4,2,CONTROL,CONTROL;DM,"assigned by the investigator, 2026-11-03",Control,Female,Control Female,baseline,True,Control,2025-06-30
+3A,CTR_H_3,T8,1.67,water,mL/mouse/day,False,8,8,CONTROL,FEMALE,66,True,3A,1,CONTROL,CONTROL,DATA_BASE.csv: every animal in the cage,Control,Female,Control Female,baseline,True,Control,2025-07-01
+3B,DM_M_2,T8,10,water,mL/mouse/day,False,8,8,STZ,MALE,66,True,3B1;3B2;3B3,1,DM,DM,DATA_BASE.csv: every animal in the cage,STZ,Male,STZ Male,baseline,True,DM2,2025-07-01
+3C,CTR_M_3,T8,2.78,water,mL/mouse/day,False,8,8,CONTROL,MALE,66,True,3C1;3C2;3C3,2,CONTROL,CONTROL;DM,"assigned by the investigator, 2026-11-03",Control,Male,Control Male,baseline,True,Control,2025-07-01
+4A,DM_M_3,T8,19.44,water,mL/mouse/day,False,8,8,STZ,MALE,67,True,4A1;4A2;4A3,1,DM1,DM1,DATA_BASE.csv: every animal in the cage,STZ,Male,STZ Male,baseline,True,DM1,2025-07-09
+4B,DM_H_1,T8,3.33,water,mL/mouse/day,False,8,8,STZ,FEMALE,67,True,4B1;4B2;4B3,1,DM,DM,DATA_BASE.csv: every animal in the cage,STZ,Female,STZ Female,baseline,True,DM2,2025-07-09
+5A,CTR_M_4,T8,3.33,water,mL/mouse/day,False,8,8,CONTROL,MALE,67,True,5A1;5A2,1,CONTROL,CONTROL,DATA_BASE.csv: every animal in the cage,Control,Male,Control Male,baseline,True,Control,2025-07-11
+5B,CTR_H_4,T8,2.08,water,mL/mouse/day,False,8,8,CONTROL,FEMALE,67,True,5B1;5B2;5B3;5B4,1,CONTROL,CONTROL,DATA_BASE.csv: every animal in the cage,Control,Female,Control Female,baseline,True,Control,2025-07-11
+11A,CTR_H_11,T8,,water,mL/mouse/day,False,8,8,CONTROL,FEMALE,67,True,11A1;11A2,1,CONTROL,CONTROL,DATA_BASE.csv: every animal in the cage,Control,Female,Control Female,baseline,False,Control,2025-06-26
+6A,DM_H123,T8,17.5,water,mL/mouse/day,False,8,8,STZ,FEMALE,83,True,H1;H2;H3,1,DM,DM,DATA_BASE.csv: every animal in the cage,STZ,Female,STZ Female,baseline,True,DM2,2026-04-07
+6B,DM_M123,T8,10.71,water,mL/mouse/day,False,8,8,STZ,MALE,83,True,M1;M2;M3;M4,2,MIXED,DM;DM1,"assigned by the investigator, 2026-11-03",STZ,Male,STZ Male,baseline,True,Mixed cage,2026-04-07
+7A,DM_H45,T8,,water,mL/mouse/day,False,8,8,STZ,FEMALE,77,True,H4;H5,1,STZ2m,STZ2m,DATA_BASE.csv: every animal in the cage,STZ,Female,STZ Female,baseline,False,STZ2m,2026-06-15
+7B,DM_M45,T8,12.5,water,mL/mouse/day,False,8,8,STZ,MALE,77,True,M5,1,STZ2m,STZ2m,DATA_BASE.csv: every animal in the cage,STZ,Male,STZ Male,baseline,True,STZ2m,2026-06-15
+1A,CTR_H_1,T9,5,water,mL/mouse/day,False,9,9,CONTROL,FEMALE,72,True,1A1;1A2,1,CONTROL,CONTROL,DATA_BASE.csv: every animal in the cage,Control,Female,Control Female,baseline,True,Control,2025-07-01
+1B,DM_M_11,T9,6.67,water,mL/mouse/day,False,9,9,STZ,MALE,72,True,1B1;1B2;1B3,1,DM,DM,DATA_BASE.csv: every animal in the cage,STZ,Male,STZ Male,baseline,True,DM2,2025-07-01
+2A,DM_M_1,T9,2.5,water,mL/mouse/day,False,9,9,STZ,MALE,72,True,2A1;2A2,1,DM,DM,DATA_BASE.csv: every animal in the cage,STZ,Male,STZ Male,baseline,True,DM2,2025-07-05
+2B,CTR_H_2,T9,6.25,water,mL/mouse/day,False,9,9,CONTROL,FEMALE,72,True,2B1;2B2;2B3;2B4,2,CONTROL,CONTROL;DM,"assigned by the investigator, 2026-11-03",Control,Female,Control Female,baseline,True,Control,2025-07-05
+3A,CTR_H_3,T9,15,water,mL/mouse/day,False,9,9,CONTROL,FEMALE,71,True,3A,1,CONTROL,CONTROL,DATA_BASE.csv: every animal in the cage,Control,Female,Control Female,baseline,True,Control,2025-07-06
+3B,DM_M_2,T9,8.33,water,mL/mouse/day,False,9,9,STZ,MALE,71,True,3B1;3B2;3B3,1,DM,DM,DATA_BASE.csv: every animal in the cage,STZ,Male,STZ Male,baseline,True,DM2,2025-07-06
+3C,CTR_M_3,T9,3.33,water,mL/mouse/day,False,9,9,CONTROL,MALE,71,True,3C1;3C2;3C3,2,CONTROL,CONTROL;DM,"assigned by the investigator, 2026-11-03",Control,Male,Control Male,baseline,True,Control,2025-07-06
+4A,DM_M_3,T9,20,water,mL/mouse/day,False,9,9,STZ,MALE,72,True,4A1;4A2;4A3,1,DM1,DM1,DATA_BASE.csv: every animal in the cage,STZ,Male,STZ Male,baseline,True,DM1,2025-07-14
+4B,DM_H_1,T9,6.67,water,mL/mouse/day,False,9,9,STZ,FEMALE,72,True,4B1;4B2;4B3,1,DM,DM,DATA_BASE.csv: every animal in the cage,STZ,Female,STZ Female,baseline,True,DM2,2025-07-14
+5A,CTR_M_4,T9,2.5,water,mL/mouse/day,False,9,9,CONTROL,MALE,72,True,5A1;5A2,1,CONTROL,CONTROL,DATA_BASE.csv: every animal in the cage,Control,Male,Control Male,baseline,True,Control,2025-07-16
+5B,CTR_H_4,T9,5,water,mL/mouse/day,False,9,9,CONTROL,FEMALE,72,True,5B1;5B2;5B3;5B4,1,CONTROL,CONTROL,DATA_BASE.csv: every animal in the cage,Control,Female,Control Female,baseline,True,Control,2025-07-16
+11A,CTR_H_11,T9,,water,mL/mouse/day,False,9,9,CONTROL,FEMALE,72,True,11A1;11A2,1,CONTROL,CONTROL,DATA_BASE.csv: every animal in the cage,Control,Female,Control Female,baseline,False,Control,2025-07-01
+6A,DM_H123,T9,7.29,water,mL/mouse/day,False,9,9,STZ,FEMALE,88,True,H1;H2;H3,1,DM,DM,DATA_BASE.csv: every animal in the cage,STZ,Female,STZ Female,baseline,True,DM2,2026-04-12
+6B,DM_M123,T9,,water,mL/mouse/day,False,9,9,STZ,MALE,88,True,M1;M2;M3;M4,2,MIXED,DM;DM1,"assigned by the investigator, 2026-11-03",STZ,Male,STZ Male,baseline,False,Mixed cage,2026-04-12
+7A,DM_H45,T9,,water,mL/mouse/day,False,9,9,STZ,FEMALE,82,True,H4;H5,1,STZ2m,STZ2m,DATA_BASE.csv: every animal in the cage,STZ,Female,STZ Female,baseline,False,STZ2m,2026-06-20
+7B,DM_M45,T9,12.5,water,mL/mouse/day,False,9,9,STZ,MALE,82,True,M5,1,STZ2m,STZ2m,DATA_BASE.csv: every animal in the cage,STZ,Male,STZ Male,baseline,True,STZ2m,2026-06-20
+1A,CTR_H_1,T10,4.17,water,mL/mouse/day,False,10,10,CONTROL,FEMALE,77,True,1A1;1A2,1,CONTROL,CONTROL,DATA_BASE.csv: every animal in the cage,Control,Female,Control Female,baseline,True,Control,2025-07-06
+1B,DM_M_11,T10,4.44,water,mL/mouse/day,False,10,10,STZ,MALE,77,True,1B1;1B2;1B3,1,DM,DM,DATA_BASE.csv: every animal in the cage,STZ,Male,STZ Male,baseline,True,DM2,2025-07-06
+2A,DM_M_1,T10,7.5,water,mL/mouse/day,False,10,10,STZ,MALE,77,True,2A1;2A2,1,DM,DM,DATA_BASE.csv: every animal in the cage,STZ,Male,STZ Male,baseline,True,DM2,2025-07-10
+2B,CTR_H_2,T10,2.92,water,mL/mouse/day,False,10,10,CONTROL,FEMALE,77,True,2B1;2B2;2B3;2B4,2,CONTROL,CONTROL;DM,"assigned by the investigator, 2026-11-03",Control,Female,Control Female,baseline,True,Control,2025-07-10
+3A,CTR_H_3,T10,6.67,water,mL/mouse/day,False,10,10,CONTROL,FEMALE,76,True,3A,1,CONTROL,CONTROL,DATA_BASE.csv: every animal in the cage,Control,Female,Control Female,baseline,True,Control,2025-07-11
+3B,DM_M_2,T10,8.33,water,mL/mouse/day,False,10,10,STZ,MALE,76,True,3B1;3B2;3B3,1,DM,DM,DATA_BASE.csv: every animal in the cage,STZ,Male,STZ Male,baseline,True,DM2,2025-07-11
+3C,CTR_M_3,T10,6.67,water,mL/mouse/day,False,10,10,CONTROL,MALE,76,True,3C1;3C2;3C3,2,CONTROL,CONTROL;DM,"assigned by the investigator, 2026-11-03",Control,Male,Control Male,baseline,True,Control,2025-07-11
+4A,DM_M_3,T10,16.67,water,mL/mouse/day,False,10,10,STZ,MALE,77,True,4A1;4A2;4A3,1,DM1,DM1,DATA_BASE.csv: every animal in the cage,STZ,Male,STZ Male,baseline,True,DM1,2025-07-19
+4B,DM_H_1,T10,7.78,water,mL/mouse/day,False,10,10,STZ,FEMALE,77,True,4B1;4B2;4B3,1,DM,DM,DATA_BASE.csv: every animal in the cage,STZ,Female,STZ Female,baseline,True,DM2,2025-07-19
+5A,CTR_M_4,T10,7.5,water,mL/mouse/day,False,10,10,CONTROL,MALE,77,True,5A1;5A2,1,CONTROL,CONTROL,DATA_BASE.csv: every animal in the cage,Control,Male,Control Male,baseline,True,Control,2025-07-21
+5B,CTR_H_4,T10,6.25,water,mL/mouse/day,False,10,10,CONTROL,FEMALE,77,True,5B1;5B2;5B3;5B4,1,CONTROL,CONTROL,DATA_BASE.csv: every animal in the cage,Control,Female,Control Female,baseline,True,Control,2025-07-21
+11A,CTR_H_11,T10,,water,mL/mouse/day,False,10,10,CONTROL,FEMALE,77,True,11A1;11A2,1,CONTROL,CONTROL,DATA_BASE.csv: every animal in the cage,Control,Female,Control Female,baseline,False,Control,2025-07-06
+6A,DM_H123,T10,12.5,water,mL/mouse/day,False,10,10,STZ,FEMALE,93,True,H1;H2;H3,1,DM,DM,DATA_BASE.csv: every animal in the cage,STZ,Female,STZ Female,baseline,True,DM2,2026-04-17
+6B,DM_M123,T10,,water,mL/mouse/day,False,10,10,STZ,MALE,93,True,M1;M2;M3;M4,2,MIXED,DM;DM1,"assigned by the investigator, 2026-11-03",STZ,Male,STZ Male,baseline,False,Mixed cage,2026-04-17
+7A,DM_H45,T10,,water,mL/mouse/day,False,10,10,STZ,FEMALE,87,True,H4;H5,1,STZ2m,STZ2m,DATA_BASE.csv: every animal in the cage,STZ,Female,STZ Female,baseline,False,STZ2m,2026-06-25
+7B,DM_M45,T10,14.29,water,mL/mouse/day,False,10,10,STZ,MALE,87,True,M5,1,STZ2m,STZ2m,DATA_BASE.csv: every animal in the cage,STZ,Male,STZ Male,baseline,True,STZ2m,2026-06-25
+1A,CTR_H_1,T11,2.08,water,mL/mouse/day,False,11,11,CONTROL,FEMALE,82,True,1A1;1A2,1,CONTROL,CONTROL,DATA_BASE.csv: every animal in the cage,Control,Female,Control Female,baseline,True,Control,2025-07-11
+1B,DM_M_11,T11,5,water,mL/mouse/day,False,11,11,STZ,MALE,82,True,1B1;1B2;1B3,1,DM,DM,DATA_BASE.csv: every animal in the cage,STZ,Male,STZ Male,baseline,True,DM2,2025-07-11
+2A,DM_M_1,T11,3.33,water,mL/mouse/day,False,11,11,STZ,MALE,82,True,2A1;2A2,1,DM,DM,DATA_BASE.csv: every animal in the cage,STZ,Male,STZ Male,baseline,True,DM2,2025-07-15
+2B,CTR_H_2,T11,2.5,water,mL/mouse/day,False,11,11,CONTROL,FEMALE,82,True,2B1;2B2;2B3;2B4,2,CONTROL,CONTROL;DM,"assigned by the investigator, 2026-11-03",Control,Female,Control Female,baseline,True,Control,2025-07-15
+3A,CTR_H_3,T11,3.33,water,mL/mouse/day,False,11,11,CONTROL,FEMALE,81,True,3A,1,CONTROL,CONTROL,DATA_BASE.csv: every animal in the cage,Control,Female,Control Female,baseline,True,Control,2025-07-16
+3B,DM_M_2,T11,8.33,water,mL/mouse/day,False,11,11,STZ,MALE,81,True,3B1;3B2;3B3,1,DM,DM,DATA_BASE.csv: every animal in the cage,STZ,Male,STZ Male,baseline,True,DM2,2025-07-16
+3C,CTR_M_3,T11,2.78,water,mL/mouse/day,False,11,11,CONTROL,MALE,81,True,3C1;3C2;3C3,2,CONTROL,CONTROL;DM,"assigned by the investigator, 2026-11-03",Control,Male,Control Male,baseline,True,Control,2025-07-16
+4A,DM_M_3,T11,19.44,water,mL/mouse/day,False,11,11,STZ,MALE,82,True,4A1;4A2;4A3,1,DM1,DM1,DATA_BASE.csv: every animal in the cage,STZ,Male,STZ Male,baseline,True,DM1,2025-07-24
+4B,DM_H_1,T11,3.33,water,mL/mouse/day,False,11,11,STZ,FEMALE,82,True,4B1;4B2;4B3,1,DM,DM,DATA_BASE.csv: every animal in the cage,STZ,Female,STZ Female,baseline,True,DM2,2025-07-24
+5A,CTR_M_4,T11,3.33,water,mL/mouse/day,False,11,11,CONTROL,MALE,82,True,5A1;5A2,1,CONTROL,CONTROL,DATA_BASE.csv: every animal in the cage,Control,Male,Control Male,baseline,True,Control,2025-07-26
+5B,CTR_H_4,T11,2.08,water,mL/mouse/day,False,11,11,CONTROL,FEMALE,82,True,5B1;5B2;5B3;5B4,1,CONTROL,CONTROL,DATA_BASE.csv: every animal in the cage,Control,Female,Control Female,baseline,True,Control,2025-07-26
+11A,CTR_H_11,T11,,water,mL/mouse/day,False,11,11,CONTROL,FEMALE,82,True,11A1;11A2,1,CONTROL,CONTROL,DATA_BASE.csv: every animal in the cage,Control,Female,Control Female,baseline,False,Control,2025-07-11
+6A,DM_H123,T11,9.05,water,mL/mouse/day,False,11,11,STZ,FEMALE,98,True,H1;H2;H3,1,DM,DM,DATA_BASE.csv: every animal in the cage,STZ,Female,STZ Female,baseline,True,DM2,2026-04-22
+6B,DM_M123,T11,,water,mL/mouse/day,False,11,11,STZ,MALE,98,True,M1;M2;M3;M4,2,MIXED,DM;DM1,"assigned by the investigator, 2026-11-03",STZ,Male,STZ Male,baseline,False,Mixed cage,2026-04-22
+7A,DM_H45,T11,,water,mL/mouse/day,False,11,11,STZ,FEMALE,92,True,H4;H5,1,STZ2m,STZ2m,DATA_BASE.csv: every animal in the cage,STZ,Female,STZ Female,baseline,False,STZ2m,2026-06-30
+7B,DM_M45,T11,,water,mL/mouse/day,False,11,11,STZ,MALE,92,True,M5,1,STZ2m,STZ2m,DATA_BASE.csv: every animal in the cage,STZ,Male,STZ Male,baseline,False,STZ2m,2026-06-30
+1A,CTR_H_1,T12,5.31,water,mL/mouse/day,False,12,12,CONTROL,FEMALE,87,True,1A1;1A2,1,CONTROL,CONTROL,DATA_BASE.csv: every animal in the cage,Control,Female,Control Female,baseline,True,Control,2025-07-16
+1B,DM_M_11,T12,5,water,mL/mouse/day,False,12,12,STZ,MALE,87,True,1B1;1B2;1B3,1,DM,DM,DATA_BASE.csv: every animal in the cage,STZ,Male,STZ Male,baseline,True,DM2,2025-07-16
+2A,DM_M_1,T12,6.88,water,mL/mouse/day,False,12,12,STZ,MALE,87,True,2A1;2A2,1,DM,DM,DATA_BASE.csv: every animal in the cage,STZ,Male,STZ Male,baseline,True,DM2,2025-07-20
+2B,CTR_H_2,T12,4.69,water,mL/mouse/day,False,12,12,CONTROL,FEMALE,87,True,2B1;2B2;2B3;2B4,2,CONTROL,CONTROL;DM,"assigned by the investigator, 2026-11-03",Control,Female,Control Female,baseline,True,Control,2025-07-20
+3A,CTR_H_3,T12,,water,mL/mouse/day,False,12,12,CONTROL,FEMALE,86,True,3A,1,CONTROL,CONTROL,DATA_BASE.csv: every animal in the cage,Control,Female,Control Female,baseline,False,Control,2025-07-21
+3B,DM_M_2,T12,4.17,water,mL/mouse/day,False,12,12,STZ,MALE,86,True,3B1;3B2;3B3,1,DM,DM,DATA_BASE.csv: every animal in the cage,STZ,Male,STZ Male,baseline,True,DM2,2025-07-21
+3C,CTR_M_3,T12,5.42,water,mL/mouse/day,False,12,12,CONTROL,MALE,86,True,3C1;3C2;3C3,2,CONTROL,CONTROL;DM,"assigned by the investigator, 2026-11-03",Control,Male,Control Male,baseline,True,Control,2025-07-21
+4A,DM_M_3,T12,11.67,water,mL/mouse/day,False,12,12,STZ,MALE,87,True,4A1;4A2;4A3,1,DM1,DM1,DATA_BASE.csv: every animal in the cage,STZ,Male,STZ Male,baseline,True,DM1,2025-07-29
+4B,DM_H_1,T12,8.33,water,mL/mouse/day,False,12,12,STZ,FEMALE,87,True,4B1;4B2;4B3,1,DM,DM,DATA_BASE.csv: every animal in the cage,STZ,Female,STZ Female,baseline,True,DM2,2025-07-29
+5A,CTR_M_4,T12,6.88,water,mL/mouse/day,False,12,12,CONTROL,MALE,87,True,5A1;5A2,1,CONTROL,CONTROL,DATA_BASE.csv: every animal in the cage,Control,Male,Control Male,baseline,True,Control,2025-07-31
+5B,CTR_H_4,T12,3.67,water,mL/mouse/day,False,12,12,CONTROL,FEMALE,87,True,5B1;5B2;5B3;5B4,1,CONTROL,CONTROL,DATA_BASE.csv: every animal in the cage,Control,Female,Control Female,baseline,True,Control,2025-07-31
+11A,CTR_H_11,T12,,water,mL/mouse/day,False,12,12,CONTROL,FEMALE,87,True,11A1;11A2,1,CONTROL,CONTROL,DATA_BASE.csv: every animal in the cage,Control,Female,Control Female,baseline,False,Control,2025-07-16
+6A,DM_H123,T12,20.83,water,mL/mouse/day,False,12,12,STZ,FEMALE,103,True,H1;H2;H3,1,DM,DM,DATA_BASE.csv: every animal in the cage,STZ,Female,STZ Female,baseline,True,DM2,2026-04-27
+6B,DM_M123,T12,,water,mL/mouse/day,False,12,12,STZ,MALE,103,True,M1;M2;M3;M4,2,MIXED,DM;DM1,"assigned by the investigator, 2026-11-03",STZ,Male,STZ Male,baseline,False,Mixed cage,2026-04-27
+7A,DM_H45,T12,,water,mL/mouse/day,False,12,12,STZ,FEMALE,97,True,H4;H5,1,STZ2m,STZ2m,DATA_BASE.csv: every animal in the cage,STZ,Female,STZ Female,baseline,False,STZ2m,2026-07-05
+7B,DM_M45,T12,,water,mL/mouse/day,False,12,12,STZ,MALE,97,True,M5,1,STZ2m,STZ2m,DATA_BASE.csv: every animal in the cage,STZ,Male,STZ Male,baseline,False,STZ2m,2026-07-05
+1A,CTR_H_1,T13,2.92,water,mL/mouse/day,False,13,13,CONTROL,FEMALE,92,True,1A1;1A2,1,CONTROL,CONTROL,DATA_BASE.csv: every animal in the cage,Control,Female,Control Female,baseline,True,Control,2025-07-21
+1B,DM_M_11,T13,5.56,water,mL/mouse/day,False,13,13,STZ,MALE,92,True,1B1;1B2;1B3,1,DM,DM,DATA_BASE.csv: every animal in the cage,STZ,Male,STZ Male,baseline,True,DM2,2025-07-21
+2A,DM_M_1,T13,3.33,water,mL/mouse/day,False,13,13,STZ,MALE,92,True,2A1;2A2,1,DM,DM,DATA_BASE.csv: every animal in the cage,STZ,Male,STZ Male,baseline,True,DM2,2025-07-25
+2B,CTR_H_2,T13,2.08,water,mL/mouse/day,False,13,13,CONTROL,FEMALE,92,True,2B1;2B2;2B3;2B4,2,CONTROL,CONTROL;DM,"assigned by the investigator, 2026-11-03",Control,Female,Control Female,baseline,True,Control,2025-07-25
+3A,CTR_H_3,T13,,water,mL/mouse/day,False,13,13,CONTROL,FEMALE,91,True,3A,1,CONTROL,CONTROL,DATA_BASE.csv: every animal in the cage,Control,Female,Control Female,baseline,False,Control,2025-07-26
+3B,DM_M_2,T13,8.33,water,mL/mouse/day,False,13,13,STZ,MALE,91,True,3B1;3B2;3B3,1,DM,DM,DATA_BASE.csv: every animal in the cage,STZ,Male,STZ Male,baseline,True,DM2,2025-07-26
+3C,CTR_M_3,T13,3.33,water,mL/mouse/day,False,13,13,CONTROL,MALE,91,True,3C1;3C2;3C3,2,CONTROL,CONTROL;DM,"assigned by the investigator, 2026-11-03",Control,Male,Control Male,baseline,True,Control,2025-07-26
+4A,DM_M_3,T13,10,water,mL/mouse/day,False,13,13,STZ,MALE,92,True,4A1;4A2;4A3,1,DM1,DM1,DATA_BASE.csv: every animal in the cage,STZ,Male,STZ Male,baseline,True,DM1,2025-08-03
+4B,DM_H_1,T13,2.78,water,mL/mouse/day,False,13,13,STZ,FEMALE,92,True,4B1;4B2;4B3,1,DM,DM,DATA_BASE.csv: every animal in the cage,STZ,Female,STZ Female,baseline,True,DM2,2025-08-03
+5A,CTR_M_4,T13,3.33,water,mL/mouse/day,False,13,13,CONTROL,MALE,92,True,5A1;5A2,1,CONTROL,CONTROL,DATA_BASE.csv: every animal in the cage,Control,Male,Control Male,baseline,True,Control,2025-08-05
+5B,CTR_H_4,T13,2.08,water,mL/mouse/day,False,13,13,CONTROL,FEMALE,92,True,5B1;5B2;5B3;5B4,1,CONTROL,CONTROL,DATA_BASE.csv: every animal in the cage,Control,Female,Control Female,baseline,True,Control,2025-08-05
+11A,CTR_H_11,T13,,water,mL/mouse/day,False,13,13,CONTROL,FEMALE,92,True,11A1;11A2,1,CONTROL,CONTROL,DATA_BASE.csv: every animal in the cage,Control,Female,Control Female,baseline,False,Control,2025-07-21
+6A,DM_H123,T13,,water,mL/mouse/day,False,13,13,STZ,FEMALE,108,True,H1;H2;H3,1,DM,DM,DATA_BASE.csv: every animal in the cage,STZ,Female,STZ Female,baseline,False,DM2,2026-05-02
+6B,DM_M123,T13,,water,mL/mouse/day,False,13,13,STZ,MALE,108,True,M1;M2;M3;M4,2,MIXED,DM;DM1,"assigned by the investigator, 2026-11-03",STZ,Male,STZ Male,baseline,False,Mixed cage,2026-05-02
+7A,DM_H45,T13,,water,mL/mouse/day,False,13,13,STZ,FEMALE,102,True,H4;H5,1,STZ2m,STZ2m,DATA_BASE.csv: every animal in the cage,STZ,Female,STZ Female,baseline,False,STZ2m,2026-07-10
+7B,DM_M45,T13,,water,mL/mouse/day,False,13,13,STZ,MALE,102,True,M5,1,STZ2m,STZ2m,DATA_BASE.csv: every animal in the cage,STZ,Male,STZ Male,baseline,False,STZ2m,2026-07-10
+1A,CTR_H_1,T14,3.75,water,mL/mouse/day,False,14,14,CONTROL,FEMALE,97,True,1A1;1A2,1,CONTROL,CONTROL,DATA_BASE.csv: every animal in the cage,Control,Female,Control Female,baseline,True,Control,2025-07-26
+1B,DM_M_11,T14,8.75,water,mL/mouse/day,False,14,14,STZ,MALE,97,True,1B1;1B2;1B3,1,DM,DM,DATA_BASE.csv: every animal in the cage,STZ,Male,STZ Male,baseline,True,DM2,2025-07-26
+2A,DM_M_1,T14,3.75,water,mL/mouse/day,False,14,14,STZ,MALE,97,True,2A1;2A2,1,DM,DM,DATA_BASE.csv: every animal in the cage,STZ,Male,STZ Male,baseline,True,DM2,2025-07-30
+2B,CTR_H_2,T14,3.75,water,mL/mouse/day,False,14,14,CONTROL,FEMALE,97,True,2B1;2B2;2B3;2B4,2,CONTROL,CONTROL;DM,"assigned by the investigator, 2026-11-03",Control,Female,Control Female,baseline,True,Control,2025-07-30
+3A,CTR_H_3,T14,,water,mL/mouse/day,False,14,14,CONTROL,FEMALE,96,True,3A,1,CONTROL,CONTROL,DATA_BASE.csv: every animal in the cage,Control,Female,Control Female,baseline,False,Control,2025-07-31
+3B,DM_M_2,T14,10.42,water,mL/mouse/day,False,14,14,STZ,MALE,96,True,3B1;3B2;3B3,1,DM,DM,DATA_BASE.csv: every animal in the cage,STZ,Male,STZ Male,baseline,True,DM2,2025-07-31
+3C,CTR_M_3,T14,5,water,mL/mouse/day,False,14,14,CONTROL,MALE,96,True,3C1;3C2;3C3,2,CONTROL,CONTROL;DM,"assigned by the investigator, 2026-11-03",Control,Male,Control Male,baseline,True,Control,2025-07-31
+4A,DM_M_3,T14,12.5,water,mL/mouse/day,False,14,14,STZ,MALE,97,True,4A1;4A2;4A3,1,DM1,DM1,DATA_BASE.csv: every animal in the cage,STZ,Male,STZ Male,baseline,True,DM1,2025-08-08
+4B,DM_H_1,T14,5,water,mL/mouse/day,False,14,14,STZ,FEMALE,97,True,4B1;4B2;4B3,1,DM,DM,DATA_BASE.csv: every animal in the cage,STZ,Female,STZ Female,baseline,True,DM2,2025-08-08
+5A,CTR_M_4,T14,5,water,mL/mouse/day,False,14,14,CONTROL,MALE,97,True,5A1;5A2,1,CONTROL,CONTROL,DATA_BASE.csv: every animal in the cage,Control,Male,Control Male,baseline,True,Control,2025-08-10
+5B,CTR_H_4,T14,2.5,water,mL/mouse/day,False,14,14,CONTROL,FEMALE,97,True,5B1;5B2;5B3;5B4,1,CONTROL,CONTROL,DATA_BASE.csv: every animal in the cage,Control,Female,Control Female,baseline,True,Control,2025-08-10
+11A,CTR_H_11,T14,,water,mL/mouse/day,False,14,14,CONTROL,FEMALE,97,True,11A1;11A2,1,CONTROL,CONTROL,DATA_BASE.csv: every animal in the cage,Control,Female,Control Female,baseline,False,Control,2025-07-26
+6A,DM_H123,T14,,water,mL/mouse/day,False,14,14,STZ,FEMALE,113,True,H1;H2;H3,1,DM,DM,DATA_BASE.csv: every animal in the cage,STZ,Female,STZ Female,baseline,False,DM2,2026-05-07
+6B,DM_M123,T14,,water,mL/mouse/day,False,14,14,STZ,MALE,113,True,M1;M2;M3;M4,2,MIXED,DM;DM1,"assigned by the investigator, 2026-11-03",STZ,Male,STZ Male,baseline,False,Mixed cage,2026-05-07
+7A,DM_H45,T14,,water,mL/mouse/day,False,14,14,STZ,FEMALE,107,True,H4;H5,1,STZ2m,STZ2m,DATA_BASE.csv: every animal in the cage,STZ,Female,STZ Female,baseline,False,STZ2m,2026-07-15
+7B,DM_M45,T14,,water,mL/mouse/day,False,14,14,STZ,MALE,107,True,M5,1,STZ2m,STZ2m,DATA_BASE.csv: every animal in the cage,STZ,Male,STZ Male,baseline,False,STZ2m,2026-07-15
+1A,CTR_H_1,T15,5,water,mL/mouse/day,False,15,15,CONTROL,FEMALE,102,True,1A1;1A2,1,CONTROL,CONTROL,DATA_BASE.csv: every animal in the cage,Control,Female,Control Female,late standard chow,True,Control,2025-07-31
+1B,DM_M_11,T15,5.56,water,mL/mouse/day,False,15,15,STZ,MALE,102,True,1B1;1B2;1B3,1,DM,DM,DATA_BASE.csv: every animal in the cage,STZ,Male,STZ Male,late standard chow,True,DM2,2025-07-31
+2A,DM_M_1,T15,4.17,water,mL/mouse/day,False,15,15,STZ,MALE,102,True,2A1;2A2,1,DM,DM,DATA_BASE.csv: every animal in the cage,STZ,Male,STZ Male,late standard chow,True,DM2,2025-08-04
+2B,CTR_H_2,T15,3.33,water,mL/mouse/day,False,15,15,CONTROL,FEMALE,102,True,2B1;2B2;2B3;2B4,2,CONTROL,CONTROL;DM,"assigned by the investigator, 2026-11-03",Control,Female,Control Female,late standard chow,True,Control,2025-08-04
+3A,CTR_H_3,T15,,water,mL/mouse/day,False,15,15,CONTROL,FEMALE,101,True,3A,1,CONTROL,CONTROL,DATA_BASE.csv: every animal in the cage,Control,Female,Control Female,late standard chow,False,Control,2025-08-05
+3B,DM_M_2,T15,10,water,mL/mouse/day,False,15,15,STZ,MALE,101,True,3B1;3B2;3B3,1,DM,DM,DATA_BASE.csv: every animal in the cage,STZ,Male,STZ Male,late standard chow,True,DM2,2025-08-05
+3C,CTR_M_3,T15,2.78,water,mL/mouse/day,False,15,15,CONTROL,MALE,101,True,3C1;3C2;3C3,2,CONTROL,CONTROL;DM,"assigned by the investigator, 2026-11-03",Control,Male,Control Male,late standard chow,True,Control,2025-08-05
+4A,DM_M_3,T15,13.33,water,mL/mouse/day,False,15,15,STZ,MALE,102,True,4A1;4A2;4A3,1,DM1,DM1,DATA_BASE.csv: every animal in the cage,STZ,Male,STZ Male,late standard chow,True,DM1,2025-08-13
+4B,DM_H_1,T15,4.44,water,mL/mouse/day,False,15,15,STZ,FEMALE,102,True,4B1;4B2;4B3,1,DM,DM,DATA_BASE.csv: every animal in the cage,STZ,Female,STZ Female,late standard chow,True,DM2,2025-08-13
+5A,CTR_M_4,T15,4.17,water,mL/mouse/day,False,15,15,CONTROL,MALE,102,True,5A1;5A2,1,CONTROL,CONTROL,DATA_BASE.csv: every animal in the cage,Control,Male,Control Male,late standard chow,True,Control,2025-08-15
+5B,CTR_H_4,T15,2.5,water,mL/mouse/day,False,15,15,CONTROL,FEMALE,102,True,5B1;5B2;5B3;5B4,1,CONTROL,CONTROL,DATA_BASE.csv: every animal in the cage,Control,Female,Control Female,late standard chow,True,Control,2025-08-15
+11A,CTR_H_11,T15,,water,mL/mouse/day,False,15,15,CONTROL,FEMALE,102,True,11A1;11A2,1,CONTROL,CONTROL,DATA_BASE.csv: every animal in the cage,Control,Female,Control Female,late standard chow,False,Control,2025-07-31
+6A,DM_H123,T15,,water,mL/mouse/day,False,15,15,STZ,FEMALE,118,True,H1;H2;H3,1,DM,DM,DATA_BASE.csv: every animal in the cage,STZ,Female,STZ Female,late standard chow,False,DM2,2026-05-12
+6B,DM_M123,T15,,water,mL/mouse/day,False,15,15,STZ,MALE,118,True,M1;M2;M3;M4,2,MIXED,DM;DM1,"assigned by the investigator, 2026-11-03",STZ,Male,STZ Male,late standard chow,False,Mixed cage,2026-05-12
+7A,DM_H45,T15,,water,mL/mouse/day,False,15,15,STZ,FEMALE,112,True,H4;H5,1,STZ2m,STZ2m,DATA_BASE.csv: every animal in the cage,STZ,Female,STZ Female,late standard chow,False,STZ2m,2026-07-20
+7B,DM_M45,T15,,water,mL/mouse/day,False,15,15,STZ,MALE,112,True,M5,1,STZ2m,STZ2m,DATA_BASE.csv: every animal in the cage,STZ,Male,STZ Male,late standard chow,False,STZ2m,2026-07-20
+1A,CTR_H_1,T15HFD,,water,mL/mouse/day,True,15,15,CONTROL,FEMALE,102,True,1A1;1A2,1,CONTROL,CONTROL,DATA_BASE.csv: every animal in the cage,Control,Female,Control Female,HFD,False,Control,2025-07-31
+1B,DM_M_11,T15HFD,,water,mL/mouse/day,True,15,15,STZ,MALE,102,True,1B1;1B2;1B3,1,DM,DM,DATA_BASE.csv: every animal in the cage,STZ,Male,STZ Male,HFD,False,DM2,2025-07-31
+2A,DM_M_1,T15HFD,,water,mL/mouse/day,True,15,15,STZ,MALE,102,True,2A1;2A2,1,DM,DM,DATA_BASE.csv: every animal in the cage,STZ,Male,STZ Male,HFD,False,DM2,2025-08-04
+2B,CTR_H_2,T15HFD,,water,mL/mouse/day,True,15,15,CONTROL,FEMALE,102,True,2B1;2B2;2B3;2B4,2,CONTROL,CONTROL;DM,"assigned by the investigator, 2026-11-03",Control,Female,Control Female,HFD,False,Control,2025-08-04
+3A,CTR_H_3,T15HFD,,water,mL/mouse/day,True,15,15,CONTROL,FEMALE,101,True,3A,1,CONTROL,CONTROL,DATA_BASE.csv: every animal in the cage,Control,Female,Control Female,HFD,False,Control,2025-08-05
+3B,DM_M_2,T15HFD,,water,mL/mouse/day,True,15,15,STZ,MALE,101,True,3B1;3B2;3B3,1,DM,DM,DATA_BASE.csv: every animal in the cage,STZ,Male,STZ Male,HFD,False,DM2,2025-08-05
+3C,CTR_M_3,T15HFD,,water,mL/mouse/day,True,15,15,CONTROL,MALE,101,True,3C1;3C2;3C3,2,CONTROL,CONTROL;DM,"assigned by the investigator, 2026-11-03",Control,Male,Control Male,HFD,False,Control,2025-08-05
+4A,DM_M_3,T15HFD,,water,mL/mouse/day,True,15,15,STZ,MALE,102,True,4A1;4A2;4A3,1,DM1,DM1,DATA_BASE.csv: every animal in the cage,STZ,Male,STZ Male,HFD,False,DM1,2025-08-13
+4B,DM_H_1,T15HFD,,water,mL/mouse/day,True,15,15,STZ,FEMALE,102,True,4B1;4B2;4B3,1,DM,DM,DATA_BASE.csv: every animal in the cage,STZ,Female,STZ Female,HFD,False,DM2,2025-08-13
+5A,CTR_M_4,T15HFD,,water,mL/mouse/day,True,15,15,CONTROL,MALE,102,True,5A1;5A2,1,CONTROL,CONTROL,DATA_BASE.csv: every animal in the cage,Control,Male,Control Male,HFD,False,Control,2025-08-15
+5B,CTR_H_4,T15HFD,,water,mL/mouse/day,True,15,15,CONTROL,FEMALE,102,True,5B1;5B2;5B3;5B4,1,CONTROL,CONTROL,DATA_BASE.csv: every animal in the cage,Control,Female,Control Female,HFD,False,Control,2025-08-15
+11A,CTR_H_11,T15HFD,5,water,mL/mouse/day,True,15,15,CONTROL,FEMALE,102,True,11A1;11A2,1,CONTROL,CONTROL,DATA_BASE.csv: every animal in the cage,Control,Female,Control Female,HFD,False,Control,2025-07-31
+6A,DM_H123,T15HFD,12.5,water,mL/mouse/day,True,15,15,STZ,FEMALE,118,True,H1;H2;H3,1,DM,DM,DATA_BASE.csv: every animal in the cage,STZ,Female,STZ Female,HFD,False,DM2,2026-05-12
+6B,DM_M123,T15HFD,5.56,water,mL/mouse/day,True,15,15,STZ,MALE,118,True,M1;M2;M3;M4,2,MIXED,DM;DM1,"assigned by the investigator, 2026-11-03",STZ,Male,STZ Male,HFD,False,Mixed cage,2026-05-12
+7A,DM_H45,T15HFD,,water,mL/mouse/day,True,15,15,STZ,FEMALE,112,True,H4;H5,1,STZ2m,STZ2m,DATA_BASE.csv: every animal in the cage,STZ,Female,STZ Female,HFD,False,STZ2m,2026-07-20
+7B,DM_M45,T15HFD,,water,mL/mouse/day,True,15,15,STZ,MALE,112,True,M5,1,STZ2m,STZ2m,DATA_BASE.csv: every animal in the cage,STZ,Male,STZ Male,HFD,False,STZ2m,2026-07-20
+1A,CTR_H_1,T16,4.17,water,mL/mouse/day,False,16,16,CONTROL,FEMALE,107,True,1A1;1A2,1,CONTROL,CONTROL,DATA_BASE.csv: every animal in the cage,Control,Female,Control Female,late standard chow,True,Control,2025-08-05
+1B,DM_M_11,T16,,water,mL/mouse/day,False,16,16,STZ,MALE,107,True,1B1;1B2;1B3,1,DM,DM,DATA_BASE.csv: every animal in the cage,STZ,Male,STZ Male,late standard chow,False,DM2,2025-08-05
+2A,DM_M_1,T16,6,water,mL/mouse/day,False,16,16,STZ,MALE,107,True,2A1;2A2,1,DM,DM,DATA_BASE.csv: every animal in the cage,STZ,Male,STZ Male,late standard chow,True,DM2,2025-08-09
+2B,CTR_H_2,T16,5,water,mL/mouse/day,False,16,16,CONTROL,FEMALE,107,True,2B1;2B2;2B3;2B4,2,CONTROL,CONTROL;DM,"assigned by the investigator, 2026-11-03",Control,Female,Control Female,late standard chow,True,Control,2025-08-09
+3A,CTR_H_3,T16,,water,mL/mouse/day,False,16,16,CONTROL,FEMALE,106,True,3A,1,CONTROL,CONTROL,DATA_BASE.csv: every animal in the cage,Control,Female,Control Female,late standard chow,False,Control,2025-08-10
+3B,DM_M_2,T16,,water,mL/mouse/day,False,16,16,STZ,MALE,106,True,3B1;3B2;3B3,1,DM,DM,DATA_BASE.csv: every animal in the cage,STZ,Male,STZ Male,late standard chow,False,DM2,2025-08-10
+3C,CTR_M_3,T16,2.5,water,mL/mouse/day,False,16,16,CONTROL,MALE,106,True,3C1;3C2;3C3,2,CONTROL,CONTROL;DM,"assigned by the investigator, 2026-11-03",Control,Male,Control Male,late standard chow,True,Control,2025-08-10
+4A,DM_M_3,T16,,water,mL/mouse/day,False,16,16,STZ,MALE,107,True,4A1;4A2;4A3,1,DM1,DM1,DATA_BASE.csv: every animal in the cage,STZ,Male,STZ Male,late standard chow,False,DM1,2025-08-18
+4B,DM_H_1,T16,6.67,water,mL/mouse/day,False,16,16,STZ,FEMALE,107,True,4B1;4B2;4B3,1,DM,DM,DATA_BASE.csv: every animal in the cage,STZ,Female,STZ Female,late standard chow,True,DM2,2025-08-18
+5A,CTR_M_4,T16,6.25,water,mL/mouse/day,False,16,16,CONTROL,MALE,107,True,5A1;5A2,1,CONTROL,CONTROL,DATA_BASE.csv: every animal in the cage,Control,Male,Control Male,late standard chow,True,Control,2025-08-20
+5B,CTR_H_4,T16,3,water,mL/mouse/day,False,16,16,CONTROL,FEMALE,107,True,5B1;5B2;5B3;5B4,1,CONTROL,CONTROL,DATA_BASE.csv: every animal in the cage,Control,Female,Control Female,late standard chow,True,Control,2025-08-20
+11A,CTR_H_11,T16,,water,mL/mouse/day,False,16,16,CONTROL,FEMALE,107,True,11A1;11A2,1,CONTROL,CONTROL,DATA_BASE.csv: every animal in the cage,Control,Female,Control Female,late standard chow,False,Control,2025-08-05
+6A,DM_H123,T16,,water,mL/mouse/day,False,16,16,STZ,FEMALE,123,True,H1;H2;H3,1,DM,DM,DATA_BASE.csv: every animal in the cage,STZ,Female,STZ Female,late standard chow,False,DM2,2026-05-17
+6B,DM_M123,T16,,water,mL/mouse/day,False,16,16,STZ,MALE,123,True,M1;M2;M3;M4,2,MIXED,DM;DM1,"assigned by the investigator, 2026-11-03",STZ,Male,STZ Male,late standard chow,False,Mixed cage,2026-05-17
+7A,DM_H45,T16,,water,mL/mouse/day,False,16,16,STZ,FEMALE,117,True,H4;H5,1,STZ2m,STZ2m,DATA_BASE.csv: every animal in the cage,STZ,Female,STZ Female,late standard chow,False,STZ2m,2026-07-25
+7B,DM_M45,T16,,water,mL/mouse/day,False,16,16,STZ,MALE,117,True,M5,1,STZ2m,STZ2m,DATA_BASE.csv: every animal in the cage,STZ,Male,STZ Male,late standard chow,False,STZ2m,2026-07-25
+1A,CTR_H_1,T16HFD,,water,mL/mouse/day,True,16,16,CONTROL,FEMALE,107,True,1A1;1A2,1,CONTROL,CONTROL,DATA_BASE.csv: every animal in the cage,Control,Female,Control Female,HFD,False,Control,2025-08-05
+1B,DM_M_11,T16HFD,,water,mL/mouse/day,True,16,16,STZ,MALE,107,True,1B1;1B2;1B3,1,DM,DM,DATA_BASE.csv: every animal in the cage,STZ,Male,STZ Male,HFD,False,DM2,2025-08-05
+2A,DM_M_1,T16HFD,10.53,water,mL/mouse/day,True,16,16,STZ,MALE,107,True,2A1;2A2,1,DM,DM,DATA_BASE.csv: every animal in the cage,STZ,Male,STZ Male,HFD,False,DM2,2025-08-09
+2B,CTR_H_2,T16HFD,,water,mL/mouse/day,True,16,16,CONTROL,FEMALE,107,True,2B1;2B2;2B3;2B4,2,CONTROL,CONTROL;DM,"assigned by the investigator, 2026-11-03",Control,Female,Control Female,HFD,False,Control,2025-08-09
+3A,CTR_H_3,T16HFD,,water,mL/mouse/day,True,16,16,CONTROL,FEMALE,106,True,3A,1,CONTROL,CONTROL,DATA_BASE.csv: every animal in the cage,Control,Female,Control Female,HFD,False,Control,2025-08-10
+3B,DM_M_2,T16HFD,8.33,water,mL/mouse/day,True,16,16,STZ,MALE,106,True,3B1;3B2;3B3,1,DM,DM,DATA_BASE.csv: every animal in the cage,STZ,Male,STZ Male,HFD,False,DM2,2025-08-10
+3C,CTR_M_3,T16HFD,,water,mL/mouse/day,True,16,16,CONTROL,MALE,106,True,3C1;3C2;3C3,2,CONTROL,CONTROL;DM,"assigned by the investigator, 2026-11-03",Control,Male,Control Male,HFD,False,Control,2025-08-10
+4A,DM_M_3,T16HFD,,water,mL/mouse/day,True,16,16,STZ,MALE,107,True,4A1;4A2;4A3,1,DM1,DM1,DATA_BASE.csv: every animal in the cage,STZ,Male,STZ Male,HFD,False,DM1,2025-08-18
+4B,DM_H_1,T16HFD,,water,mL/mouse/day,True,16,16,STZ,FEMALE,107,True,4B1;4B2;4B3,1,DM,DM,DATA_BASE.csv: every animal in the cage,STZ,Female,STZ Female,HFD,False,DM2,2025-08-18
+5A,CTR_M_4,T16HFD,,water,mL/mouse/day,True,16,16,CONTROL,MALE,107,True,5A1;5A2,1,CONTROL,CONTROL,DATA_BASE.csv: every animal in the cage,Control,Male,Control Male,HFD,False,Control,2025-08-20
+5B,CTR_H_4,T16HFD,,water,mL/mouse/day,True,16,16,CONTROL,FEMALE,107,True,5B1;5B2;5B3;5B4,1,CONTROL,CONTROL,DATA_BASE.csv: every animal in the cage,Control,Female,Control Female,HFD,False,Control,2025-08-20
+11A,CTR_H_11,T16HFD,7.5,water,mL/mouse/day,True,16,16,CONTROL,FEMALE,107,True,11A1;11A2,1,CONTROL,CONTROL,DATA_BASE.csv: every animal in the cage,Control,Female,Control Female,HFD,False,Control,2025-08-05
+6A,DM_H123,T16HFD,16.67,water,mL/mouse/day,True,16,16,STZ,FEMALE,123,True,H1;H2;H3,1,DM,DM,DATA_BASE.csv: every animal in the cage,STZ,Female,STZ Female,HFD,False,DM2,2026-05-17
+6B,DM_M123,T16HFD,6.25,water,mL/mouse/day,True,16,16,STZ,MALE,123,True,M1;M2;M3;M4,2,MIXED,DM;DM1,"assigned by the investigator, 2026-11-03",STZ,Male,STZ Male,HFD,False,Mixed cage,2026-05-17
+7A,DM_H45,T16HFD,,water,mL/mouse/day,True,16,16,STZ,FEMALE,117,True,H4;H5,1,STZ2m,STZ2m,DATA_BASE.csv: every animal in the cage,STZ,Female,STZ Female,HFD,False,STZ2m,2026-07-25
+7B,DM_M45,T16HFD,,water,mL/mouse/day,True,16,16,STZ,MALE,117,True,M5,1,STZ2m,STZ2m,DATA_BASE.csv: every animal in the cage,STZ,Male,STZ Male,HFD,False,STZ2m,2026-07-25
+1A,CTR_H_1,T17,2.19,water,mL/mouse/day,False,17,17,CONTROL,FEMALE,112,True,1A1;1A2,1,CONTROL,CONTROL,DATA_BASE.csv: every animal in the cage,Control,Female,Control Female,late standard chow,True,Control,2025-08-10
+1B,DM_M_11,T17,6.67,water,mL/mouse/day,False,17,17,STZ,MALE,112,True,1B1;1B2;1B3,1,DM,DM,DATA_BASE.csv: every animal in the cage,STZ,Male,STZ Male,late standard chow,True,DM2,2025-08-10
+2A,DM_M_1,T17,,water,mL/mouse/day,False,17,17,STZ,MALE,112,True,2A1;2A2,1,DM,DM,DATA_BASE.csv: every animal in the cage,STZ,Male,STZ Male,late standard chow,False,DM2,2025-08-14
+2B,CTR_H_2,T17,2.81,water,mL/mouse/day,False,17,17,CONTROL,FEMALE,112,True,2B1;2B2;2B3;2B4,2,CONTROL,CONTROL;DM,"assigned by the investigator, 2026-11-03",Control,Female,Control Female,late standard chow,True,Control,2025-08-14
+3A,CTR_H_3,T17,,water,mL/mouse/day,False,17,17,CONTROL,FEMALE,111,True,3A,1,CONTROL,CONTROL,DATA_BASE.csv: every animal in the cage,Control,Female,Control Female,late standard chow,False,Control,2025-08-15
+3B,DM_M_2,T17,,water,mL/mouse/day,False,17,17,STZ,MALE,111,True,3B1;3B2;3B3,1,DM,DM,DATA_BASE.csv: every animal in the cage,STZ,Male,STZ Male,late standard chow,False,DM2,2025-08-15
+3C,CTR_M_3,T17,,water,mL/mouse/day,False,17,17,CONTROL,MALE,111,True,3C1;3C2;3C3,2,CONTROL,CONTROL;DM,"assigned by the investigator, 2026-11-03",Control,Male,Control Male,late standard chow,False,Control,2025-08-15
+4A,DM_M_3,T17,,water,mL/mouse/day,False,17,17,STZ,MALE,112,True,4A1;4A2;4A3,1,DM1,DM1,DATA_BASE.csv: every animal in the cage,STZ,Male,STZ Male,late standard chow,False,DM1,2025-08-23
+4B,DM_H_1,T17,,water,mL/mouse/day,False,17,17,STZ,FEMALE,112,True,4B1;4B2;4B3,1,DM,DM,DATA_BASE.csv: every animal in the cage,STZ,Female,STZ Female,late standard chow,False,DM2,2025-08-23
+5A,CTR_M_4,T17,2.5,water,mL/mouse/day,False,17,17,CONTROL,MALE,112,True,5A1;5A2,1,CONTROL,CONTROL,DATA_BASE.csv: every animal in the cage,Control,Male,Control Male,late standard chow,True,Control,2025-08-25
+5B,CTR_H_4,T17,2.5,water,mL/mouse/day,False,17,17,CONTROL,FEMALE,112,True,5B1;5B2;5B3;5B4,1,CONTROL,CONTROL,DATA_BASE.csv: every animal in the cage,Control,Female,Control Female,late standard chow,True,Control,2025-08-25
+11A,CTR_H_11,T17,,water,mL/mouse/day,False,17,17,CONTROL,FEMALE,112,True,11A1;11A2,1,CONTROL,CONTROL,DATA_BASE.csv: every animal in the cage,Control,Female,Control Female,late standard chow,False,Control,2025-08-10
+6A,DM_H123,T17,,water,mL/mouse/day,False,17,17,STZ,FEMALE,128,True,H1;H2;H3,1,DM,DM,DATA_BASE.csv: every animal in the cage,STZ,Female,STZ Female,late standard chow,False,DM2,2026-05-22
+6B,DM_M123,T17,,water,mL/mouse/day,False,17,17,STZ,MALE,128,True,M1;M2;M3;M4,2,MIXED,DM;DM1,"assigned by the investigator, 2026-11-03",STZ,Male,STZ Male,late standard chow,False,Mixed cage,2026-05-22
+7A,DM_H45,T17,,water,mL/mouse/day,False,17,17,STZ,FEMALE,122,True,H4;H5,1,STZ2m,STZ2m,DATA_BASE.csv: every animal in the cage,STZ,Female,STZ Female,late standard chow,False,STZ2m,2026-07-30
+7B,DM_M45,T17,,water,mL/mouse/day,False,17,17,STZ,MALE,122,True,M5,1,STZ2m,STZ2m,DATA_BASE.csv: every animal in the cage,STZ,Male,STZ Male,late standard chow,False,STZ2m,2026-07-30
+1A,CTR_H_1,T17HFD,,water,mL/mouse/day,True,17,17,CONTROL,FEMALE,112,True,1A1;1A2,1,CONTROL,CONTROL,DATA_BASE.csv: every animal in the cage,Control,Female,Control Female,HFD,False,Control,2025-08-10
+1B,DM_M_11,T17HFD,,water,mL/mouse/day,True,17,17,STZ,MALE,112,True,1B1;1B2;1B3,1,DM,DM,DATA_BASE.csv: every animal in the cage,STZ,Male,STZ Male,HFD,False,DM2,2025-08-10
+2A,DM_M_1,T17HFD,4.38,water,mL/mouse/day,True,17,17,STZ,MALE,112,True,2A1;2A2,1,DM,DM,DATA_BASE.csv: every animal in the cage,STZ,Male,STZ Male,HFD,False,DM2,2025-08-14
+2B,CTR_H_2,T17HFD,,water,mL/mouse/day,True,17,17,CONTROL,FEMALE,112,True,2B1;2B2;2B3;2B4,2,CONTROL,CONTROL;DM,"assigned by the investigator, 2026-11-03",Control,Female,Control Female,HFD,False,Control,2025-08-14
+3A,CTR_H_3,T17HFD,,water,mL/mouse/day,True,17,17,CONTROL,FEMALE,111,True,3A,1,CONTROL,CONTROL,DATA_BASE.csv: every animal in the cage,Control,Female,Control Female,HFD,False,Control,2025-08-15
+3B,DM_M_2,T17HFD,8.33,water,mL/mouse/day,True,17,17,STZ,MALE,111,True,3B1;3B2;3B3,1,DM,DM,DATA_BASE.csv: every animal in the cage,STZ,Male,STZ Male,HFD,False,DM2,2025-08-15
+3C,CTR_M_3,T17HFD,,water,mL/mouse/day,True,17,17,CONTROL,MALE,111,True,3C1;3C2;3C3,2,CONTROL,CONTROL;DM,"assigned by the investigator, 2026-11-03",Control,Male,Control Male,HFD,False,Control,2025-08-15
+4A,DM_M_3,T17HFD,,water,mL/mouse/day,True,17,17,STZ,MALE,112,True,4A1;4A2;4A3,1,DM1,DM1,DATA_BASE.csv: every animal in the cage,STZ,Male,STZ Male,HFD,False,DM1,2025-08-23
+4B,DM_H_1,T17HFD,,water,mL/mouse/day,True,17,17,STZ,FEMALE,112,True,4B1;4B2;4B3,1,DM,DM,DATA_BASE.csv: every animal in the cage,STZ,Female,STZ Female,HFD,False,DM2,2025-08-23
+5A,CTR_M_4,T17HFD,,water,mL/mouse/day,True,17,17,CONTROL,MALE,112,True,5A1;5A2,1,CONTROL,CONTROL,DATA_BASE.csv: every animal in the cage,Control,Male,Control Male,HFD,False,Control,2025-08-25
+5B,CTR_H_4,T17HFD,,water,mL/mouse/day,True,17,17,CONTROL,FEMALE,112,True,5B1;5B2;5B3;5B4,1,CONTROL,CONTROL,DATA_BASE.csv: every animal in the cage,Control,Female,Control Female,HFD,False,Control,2025-08-25
+11A,CTR_H_11,T17HFD,3.13,water,mL/mouse/day,True,17,17,CONTROL,FEMALE,112,True,11A1;11A2,1,CONTROL,CONTROL,DATA_BASE.csv: every animal in the cage,Control,Female,Control Female,HFD,False,Control,2025-08-10
+6A,DM_H123,T17HFD,15,water,mL/mouse/day,True,17,17,STZ,FEMALE,128,True,H1;H2;H3,1,DM,DM,DATA_BASE.csv: every animal in the cage,STZ,Female,STZ Female,HFD,False,DM2,2026-05-22
+6B,DM_M123,T17HFD,10,water,mL/mouse/day,True,17,17,STZ,MALE,128,True,M1;M2;M3;M4,2,MIXED,DM;DM1,"assigned by the investigator, 2026-11-03",STZ,Male,STZ Male,HFD,False,Mixed cage,2026-05-22
+7A,DM_H45,T17HFD,,water,mL/mouse/day,True,17,17,STZ,FEMALE,122,True,H4;H5,1,STZ2m,STZ2m,DATA_BASE.csv: every animal in the cage,STZ,Female,STZ Female,HFD,False,STZ2m,2026-07-30
+7B,DM_M45,T17HFD,,water,mL/mouse/day,True,17,17,STZ,MALE,122,True,M5,1,STZ2m,STZ2m,DATA_BASE.csv: every animal in the cage,STZ,Male,STZ Male,HFD,False,STZ2m,2026-07-30
+1A,CTR_H_1,T18,,water,mL/mouse/day,False,18,18,CONTROL,FEMALE,117,True,1A1;1A2,1,CONTROL,CONTROL,DATA_BASE.csv: every animal in the cage,Control,Female,Control Female,late standard chow,False,Control,2025-08-15
+1B,DM_M_11,T18,,water,mL/mouse/day,False,18,18,STZ,MALE,117,True,1B1;1B2;1B3,1,DM,DM,DATA_BASE.csv: every animal in the cage,STZ,Male,STZ Male,late standard chow,False,DM2,2025-08-15
+2A,DM_M_1,T18,,water,mL/mouse/day,False,18,18,STZ,MALE,117,True,2A1;2A2,1,DM,DM,DATA_BASE.csv: every animal in the cage,STZ,Male,STZ Male,late standard chow,False,DM2,2025-08-19
+2B,CTR_H_2,T18,3.21,water,mL/mouse/day,False,18,18,CONTROL,FEMALE,117,True,2B1;2B2;2B3;2B4,2,CONTROL,CONTROL;DM,"assigned by the investigator, 2026-11-03",Control,Female,Control Female,late standard chow,True,Control,2025-08-19
+3A,CTR_H_3,T18,,water,mL/mouse/day,False,18,18,CONTROL,FEMALE,116,True,3A,1,CONTROL,CONTROL,DATA_BASE.csv: every animal in the cage,Control,Female,Control Female,late standard chow,False,Control,2025-08-20
+3B,DM_M_2,T18,,water,mL/mouse/day,False,18,18,STZ,MALE,116,True,3B1;3B2;3B3,1,DM,DM,DATA_BASE.csv: every animal in the cage,STZ,Male,STZ Male,late standard chow,False,DM2,2025-08-20
+3C,CTR_M_3,T18,5.63,water,mL/mouse/day,False,18,18,CONTROL,MALE,116,True,3C1;3C2;3C3,2,CONTROL,CONTROL;DM,"assigned by the investigator, 2026-11-03",Control,Male,Control Male,late standard chow,True,Control,2025-08-20
+4A,DM_M_3,T18,,water,mL/mouse/day,False,18,18,STZ,MALE,117,True,4A1;4A2;4A3,1,DM1,DM1,DATA_BASE.csv: every animal in the cage,STZ,Male,STZ Male,late standard chow,False,DM1,2025-08-28
+4B,DM_H_1,T18,3.13,water,mL/mouse/day,False,18,18,STZ,FEMALE,117,True,4B1;4B2;4B3,1,DM,DM,DATA_BASE.csv: every animal in the cage,STZ,Female,STZ Female,late standard chow,True,DM2,2025-08-28
+5A,CTR_M_4,T18,3.75,water,mL/mouse/day,False,18,18,CONTROL,MALE,117,True,5A1;5A2,1,CONTROL,CONTROL,DATA_BASE.csv: every animal in the cage,Control,Male,Control Male,late standard chow,True,Control,2025-08-30
+5B,CTR_H_4,T18,2.5,water,mL/mouse/day,False,18,18,CONTROL,FEMALE,117,True,5B1;5B2;5B3;5B4,1,CONTROL,CONTROL,DATA_BASE.csv: every animal in the cage,Control,Female,Control Female,late standard chow,True,Control,2025-08-30
+11A,CTR_H_11,T18,,water,mL/mouse/day,False,18,18,CONTROL,FEMALE,117,True,11A1;11A2,1,CONTROL,CONTROL,DATA_BASE.csv: every animal in the cage,Control,Female,Control Female,late standard chow,False,Control,2025-08-15
+6A,DM_H123,T18,,water,mL/mouse/day,False,18,18,STZ,FEMALE,133,True,H1;H2;H3,1,DM,DM,DATA_BASE.csv: every animal in the cage,STZ,Female,STZ Female,late standard chow,False,DM2,2026-05-27
+6B,DM_M123,T18,,water,mL/mouse/day,False,18,18,STZ,MALE,133,True,M1;M2;M3;M4,2,MIXED,DM;DM1,"assigned by the investigator, 2026-11-03",STZ,Male,STZ Male,late standard chow,False,Mixed cage,2026-05-27
+7A,DM_H45,T18,,water,mL/mouse/day,False,18,18,STZ,FEMALE,127,True,H4;H5,1,STZ2m,STZ2m,DATA_BASE.csv: every animal in the cage,STZ,Female,STZ Female,late standard chow,False,STZ2m,2026-08-04
+7B,DM_M45,T18,,water,mL/mouse/day,False,18,18,STZ,MALE,127,True,M5,1,STZ2m,STZ2m,DATA_BASE.csv: every animal in the cage,STZ,Male,STZ Male,late standard chow,False,STZ2m,2026-08-04
+1A,CTR_H_1,T18HFD,,water,mL/mouse/day,True,18,18,CONTROL,FEMALE,117,True,1A1;1A2,1,CONTROL,CONTROL,DATA_BASE.csv: every animal in the cage,Control,Female,Control Female,HFD,False,Control,2025-08-15
+1B,DM_M_11,T18HFD,,water,mL/mouse/day,True,18,18,STZ,MALE,117,True,1B1;1B2;1B3,1,DM,DM,DATA_BASE.csv: every animal in the cage,STZ,Male,STZ Male,HFD,False,DM2,2025-08-15
+2A,DM_M_1,T18HFD,,water,mL/mouse/day,True,18,18,STZ,MALE,117,True,2A1;2A2,1,DM,DM,DATA_BASE.csv: every animal in the cage,STZ,Male,STZ Male,HFD,False,DM2,2025-08-19
+2B,CTR_H_2,T18HFD,,water,mL/mouse/day,True,18,18,CONTROL,FEMALE,117,True,2B1;2B2;2B3;2B4,2,CONTROL,CONTROL;DM,"assigned by the investigator, 2026-11-03",Control,Female,Control Female,HFD,False,Control,2025-08-19
+3A,CTR_H_3,T18HFD,,water,mL/mouse/day,True,18,18,CONTROL,FEMALE,116,True,3A,1,CONTROL,CONTROL,DATA_BASE.csv: every animal in the cage,Control,Female,Control Female,HFD,False,Control,2025-08-20
+3B,DM_M_2,T18HFD,8.33,water,mL/mouse/day,True,18,18,STZ,MALE,116,True,3B1;3B2;3B3,1,DM,DM,DATA_BASE.csv: every animal in the cage,STZ,Male,STZ Male,HFD,False,DM2,2025-08-20
+3C,CTR_M_3,T18HFD,,water,mL/mouse/day,True,18,18,CONTROL,MALE,116,True,3C1;3C2;3C3,2,CONTROL,CONTROL;DM,"assigned by the investigator, 2026-11-03",Control,Male,Control Male,HFD,False,Control,2025-08-20
+4A,DM_M_3,T18HFD,,water,mL/mouse/day,True,18,18,STZ,MALE,117,True,4A1;4A2;4A3,1,DM1,DM1,DATA_BASE.csv: every animal in the cage,STZ,Male,STZ Male,HFD,False,DM1,2025-08-28
+4B,DM_H_1,T18HFD,,water,mL/mouse/day,True,18,18,STZ,FEMALE,117,True,4B1;4B2;4B3,1,DM,DM,DATA_BASE.csv: every animal in the cage,STZ,Female,STZ Female,HFD,False,DM2,2025-08-28
+5A,CTR_M_4,T18HFD,,water,mL/mouse/day,True,18,18,CONTROL,MALE,117,True,5A1;5A2,1,CONTROL,CONTROL,DATA_BASE.csv: every animal in the cage,Control,Male,Control Male,HFD,False,Control,2025-08-30
+5B,CTR_H_4,T18HFD,,water,mL/mouse/day,True,18,18,CONTROL,FEMALE,117,True,5B1;5B2;5B3;5B4,1,CONTROL,CONTROL,DATA_BASE.csv: every animal in the cage,Control,Female,Control Female,HFD,False,Control,2025-08-30
+11A,CTR_H_11,T18HFD,,water,mL/mouse/day,True,18,18,CONTROL,FEMALE,117,True,11A1;11A2,1,CONTROL,CONTROL,DATA_BASE.csv: every animal in the cage,Control,Female,Control Female,HFD,False,Control,2025-08-15
+6A,DM_H123,T18HFD,15.83,water,mL/mouse/day,True,18,18,STZ,FEMALE,133,True,H1;H2;H3,1,DM,DM,DATA_BASE.csv: every animal in the cage,STZ,Female,STZ Female,HFD,False,DM2,2026-05-27
+6B,DM_M123,T18HFD,12,water,mL/mouse/day,True,18,18,STZ,MALE,133,True,M1;M2;M3;M4,2,MIXED,DM;DM1,"assigned by the investigator, 2026-11-03",STZ,Male,STZ Male,HFD,False,Mixed cage,2026-05-27
+7A,DM_H45,T18HFD,,water,mL/mouse/day,True,18,18,STZ,FEMALE,127,True,H4;H5,1,STZ2m,STZ2m,DATA_BASE.csv: every animal in the cage,STZ,Female,STZ Female,HFD,False,STZ2m,2026-08-04
+7B,DM_M45,T18HFD,,water,mL/mouse/day,True,18,18,STZ,MALE,127,True,M5,1,STZ2m,STZ2m,DATA_BASE.csv: every animal in the cage,STZ,Male,STZ Male,HFD,False,STZ2m,2026-08-04
+1A,CTR_H_1,T19,,water,mL/mouse/day,False,19,19,CONTROL,FEMALE,122,True,1A1;1A2,1,CONTROL,CONTROL,DATA_BASE.csv: every animal in the cage,Control,Female,Control Female,late standard chow,False,Control,2025-08-20
+1B,DM_M_11,T19,,water,mL/mouse/day,False,19,19,STZ,MALE,122,True,1B1;1B2;1B3,1,DM,DM,DATA_BASE.csv: every animal in the cage,STZ,Male,STZ Male,late standard chow,False,DM2,2025-08-20
+2A,DM_M_1,T19,,water,mL/mouse/day,False,19,19,STZ,MALE,122,True,2A1;2A2,1,DM,DM,DATA_BASE.csv: every animal in the cage,STZ,Male,STZ Male,late standard chow,False,DM2,2025-08-24
+2B,CTR_H_2,T19,5,water,mL/mouse/day,False,19,19,CONTROL,FEMALE,122,True,2B1;2B2;2B3;2B4,2,CONTROL,CONTROL;DM,"assigned by the investigator, 2026-11-03",Control,Female,Control Female,late standard chow,True,Control,2025-08-24
+3A,CTR_H_3,T19,,water,mL/mouse/day,False,19,19,CONTROL,FEMALE,121,True,3A,1,CONTROL,CONTROL,DATA_BASE.csv: every animal in the cage,Control,Female,Control Female,late standard chow,False,Control,2025-08-25
+3B,DM_M_2,T19,,water,mL/mouse/day,False,19,19,STZ,MALE,121,True,3B1;3B2;3B3,1,DM,DM,DATA_BASE.csv: every animal in the cage,STZ,Male,STZ Male,late standard chow,False,DM2,2025-08-25
+3C,CTR_M_3,T19,5,water,mL/mouse/day,False,19,19,CONTROL,MALE,121,True,3C1;3C2;3C3,2,CONTROL,CONTROL;DM,"assigned by the investigator, 2026-11-03",Control,Male,Control Male,late standard chow,True,Control,2025-08-25
+4A,DM_M_3,T19,,water,mL/mouse/day,False,19,19,STZ,MALE,122,True,4A1;4A2;4A3,1,DM1,DM1,DATA_BASE.csv: every animal in the cage,STZ,Male,STZ Male,late standard chow,False,DM1,2025-09-02
+4B,DM_H_1,T19,3.57,water,mL/mouse/day,False,19,19,STZ,FEMALE,122,True,4B1;4B2;4B3,1,DM,DM,DATA_BASE.csv: every animal in the cage,STZ,Female,STZ Female,late standard chow,True,DM2,2025-09-02
+5A,CTR_M_4,T19,3.57,water,mL/mouse/day,False,19,19,CONTROL,MALE,122,True,5A1;5A2,1,CONTROL,CONTROL,DATA_BASE.csv: every animal in the cage,Control,Male,Control Male,late standard chow,True,Control,2025-09-04
+5B,CTR_H_4,T19,,water,mL/mouse/day,False,19,19,CONTROL,FEMALE,122,True,5B1;5B2;5B3;5B4,1,CONTROL,CONTROL,DATA_BASE.csv: every animal in the cage,Control,Female,Control Female,late standard chow,False,Control,2025-09-04
+11A,CTR_H_11,T19,,water,mL/mouse/day,False,19,19,CONTROL,FEMALE,122,True,11A1;11A2,1,CONTROL,CONTROL,DATA_BASE.csv: every animal in the cage,Control,Female,Control Female,late standard chow,False,Control,2025-08-20
+6A,DM_H123,T19,,water,mL/mouse/day,False,19,19,STZ,FEMALE,138,True,H1;H2;H3,1,DM,DM,DATA_BASE.csv: every animal in the cage,STZ,Female,STZ Female,late standard chow,False,DM2,2026-06-01
+6B,DM_M123,T19,,water,mL/mouse/day,False,19,19,STZ,MALE,138,True,M1;M2;M3;M4,2,MIXED,DM;DM1,"assigned by the investigator, 2026-11-03",STZ,Male,STZ Male,late standard chow,False,Mixed cage,2026-06-01
+7A,DM_H45,T19,,water,mL/mouse/day,False,19,19,STZ,FEMALE,132,True,H4;H5,1,STZ2m,STZ2m,DATA_BASE.csv: every animal in the cage,STZ,Female,STZ Female,late standard chow,False,STZ2m,2026-08-09
+7B,DM_M45,T19,,water,mL/mouse/day,False,19,19,STZ,MALE,132,True,M5,1,STZ2m,STZ2m,DATA_BASE.csv: every animal in the cage,STZ,Male,STZ Male,late standard chow,False,STZ2m,2026-08-09
+1A,CTR_H_1,T19HFD,,water,mL/mouse/day,True,19,19,CONTROL,FEMALE,122,True,1A1;1A2,1,CONTROL,CONTROL,DATA_BASE.csv: every animal in the cage,Control,Female,Control Female,HFD,False,Control,2025-08-20
+1B,DM_M_11,T19HFD,,water,mL/mouse/day,True,19,19,STZ,MALE,122,True,1B1;1B2;1B3,1,DM,DM,DATA_BASE.csv: every animal in the cage,STZ,Male,STZ Male,HFD,False,DM2,2025-08-20
+2A,DM_M_1,T19HFD,,water,mL/mouse/day,True,19,19,STZ,MALE,122,True,2A1;2A2,1,DM,DM,DATA_BASE.csv: every animal in the cage,STZ,Male,STZ Male,HFD,False,DM2,2025-08-24
+2B,CTR_H_2,T19HFD,,water,mL/mouse/day,True,19,19,CONTROL,FEMALE,122,True,2B1;2B2;2B3;2B4,2,CONTROL,CONTROL;DM,"assigned by the investigator, 2026-11-03",Control,Female,Control Female,HFD,False,Control,2025-08-24
+3A,CTR_H_3,T19HFD,,water,mL/mouse/day,True,19,19,CONTROL,FEMALE,121,True,3A,1,CONTROL,CONTROL,DATA_BASE.csv: every animal in the cage,Control,Female,Control Female,HFD,False,Control,2025-08-25
+3B,DM_M_2,T19HFD,5.83,water,mL/mouse/day,True,19,19,STZ,MALE,121,True,3B1;3B2;3B3,1,DM,DM,DATA_BASE.csv: every animal in the cage,STZ,Male,STZ Male,HFD,False,DM2,2025-08-25
+3C,CTR_M_3,T19HFD,,water,mL/mouse/day,True,19,19,CONTROL,MALE,121,True,3C1;3C2;3C3,2,CONTROL,CONTROL;DM,"assigned by the investigator, 2026-11-03",Control,Male,Control Male,HFD,False,Control,2025-08-25
+4A,DM_M_3,T19HFD,,water,mL/mouse/day,True,19,19,STZ,MALE,122,True,4A1;4A2;4A3,1,DM1,DM1,DATA_BASE.csv: every animal in the cage,STZ,Male,STZ Male,HFD,False,DM1,2025-09-02
+4B,DM_H_1,T19HFD,8.33,water,mL/mouse/day,True,19,19,STZ,FEMALE,122,True,4B1;4B2;4B3,1,DM,DM,DATA_BASE.csv: every animal in the cage,STZ,Female,STZ Female,HFD,False,DM2,2025-09-02
+5A,CTR_M_4,T19HFD,,water,mL/mouse/day,True,19,19,CONTROL,MALE,122,True,5A1;5A2,1,CONTROL,CONTROL,DATA_BASE.csv: every animal in the cage,Control,Male,Control Male,HFD,False,Control,2025-09-04
+5B,CTR_H_4,T19HFD,3.33,water,mL/mouse/day,True,19,19,CONTROL,FEMALE,122,True,5B1;5B2;5B3;5B4,1,CONTROL,CONTROL,DATA_BASE.csv: every animal in the cage,Control,Female,Control Female,HFD,False,Control,2025-09-04
+11A,CTR_H_11,T19HFD,,water,mL/mouse/day,True,19,19,CONTROL,FEMALE,122,True,11A1;11A2,1,CONTROL,CONTROL,DATA_BASE.csv: every animal in the cage,Control,Female,Control Female,HFD,False,Control,2025-08-20
+6A,DM_H123,T19HFD,8.33,water,mL/mouse/day,True,19,19,STZ,FEMALE,138,True,H1;H2;H3,1,DM,DM,DATA_BASE.csv: every animal in the cage,STZ,Female,STZ Female,HFD,False,DM2,2026-06-01
+6B,DM_M123,T19HFD,,water,mL/mouse/day,True,19,19,STZ,MALE,138,True,M1;M2;M3;M4,2,MIXED,DM;DM1,"assigned by the investigator, 2026-11-03",STZ,Male,STZ Male,HFD,False,Mixed cage,2026-06-01
+7A,DM_H45,T19HFD,,water,mL/mouse/day,True,19,19,STZ,FEMALE,132,True,H4;H5,1,STZ2m,STZ2m,DATA_BASE.csv: every animal in the cage,STZ,Female,STZ Female,HFD,False,STZ2m,2026-08-09
+7B,DM_M45,T19HFD,,water,mL/mouse/day,True,19,19,STZ,MALE,132,True,M5,1,STZ2m,STZ2m,DATA_BASE.csv: every animal in the cage,STZ,Male,STZ Male,HFD,False,STZ2m,2026-08-09
+1A,CTR_H_1,T20,,water,mL/mouse/day,False,20,20,CONTROL,FEMALE,127,True,1A1;1A2,1,CONTROL,CONTROL,DATA_BASE.csv: every animal in the cage,Control,Female,Control Female,late standard chow,False,Control,2025-08-25
+1B,DM_M_11,T20,,water,mL/mouse/day,False,20,20,STZ,MALE,127,True,1B1;1B2;1B3,1,DM,DM,DATA_BASE.csv: every animal in the cage,STZ,Male,STZ Male,late standard chow,False,DM2,2025-08-25
+2A,DM_M_1,T20,,water,mL/mouse/day,False,20,20,STZ,MALE,127,True,2A1;2A2,1,DM,DM,DATA_BASE.csv: every animal in the cage,STZ,Male,STZ Male,late standard chow,False,DM2,2025-08-29
+2B,CTR_H_2,T20,,water,mL/mouse/day,False,20,20,CONTROL,FEMALE,127,True,2B1;2B2;2B3;2B4,2,CONTROL,CONTROL;DM,"assigned by the investigator, 2026-11-03",Control,Female,Control Female,late standard chow,False,Control,2025-08-29
+3A,CTR_H_3,T20,,water,mL/mouse/day,False,20,20,CONTROL,FEMALE,126,True,3A,1,CONTROL,CONTROL,DATA_BASE.csv: every animal in the cage,Control,Female,Control Female,late standard chow,False,Control,2025-08-30
+3B,DM_M_2,T20,,water,mL/mouse/day,False,20,20,STZ,MALE,126,True,3B1;3B2;3B3,1,DM,DM,DATA_BASE.csv: every animal in the cage,STZ,Male,STZ Male,late standard chow,False,DM2,2025-08-30
+3C,CTR_M_3,T20,,water,mL/mouse/day,False,20,20,CONTROL,MALE,126,True,3C1;3C2;3C3,2,CONTROL,CONTROL;DM,"assigned by the investigator, 2026-11-03",Control,Male,Control Male,late standard chow,False,Control,2025-08-30
+4A,DM_M_3,T20,,water,mL/mouse/day,False,20,20,STZ,MALE,127,True,4A1;4A2;4A3,1,DM1,DM1,DATA_BASE.csv: every animal in the cage,STZ,Male,STZ Male,late standard chow,False,DM1,2025-09-07
+4B,DM_H_1,T20,,water,mL/mouse/day,False,20,20,STZ,FEMALE,127,True,4B1;4B2;4B3,1,DM,DM,DATA_BASE.csv: every animal in the cage,STZ,Female,STZ Female,late standard chow,False,DM2,2025-09-07
+5A,CTR_M_4,T20,3.75,water,mL/mouse/day,False,20,20,CONTROL,MALE,127,True,5A1;5A2,1,CONTROL,CONTROL,DATA_BASE.csv: every animal in the cage,Control,Male,Control Male,late standard chow,True,Control,2025-09-09
+5B,CTR_H_4,T20,2.5,water,mL/mouse/day,False,20,20,CONTROL,FEMALE,127,True,5B1;5B2;5B3;5B4,1,CONTROL,CONTROL,DATA_BASE.csv: every animal in the cage,Control,Female,Control Female,late standard chow,True,Control,2025-09-09
+11A,CTR_H_11,T20,,water,mL/mouse/day,False,20,20,CONTROL,FEMALE,127,True,11A1;11A2,1,CONTROL,CONTROL,DATA_BASE.csv: every animal in the cage,Control,Female,Control Female,late standard chow,False,Control,2025-08-25
+6A,DM_H123,T20,,water,mL/mouse/day,False,20,20,STZ,FEMALE,143,True,H1;H2;H3,1,DM,DM,DATA_BASE.csv: every animal in the cage,STZ,Female,STZ Female,late standard chow,False,DM2,2026-06-06
+6B,DM_M123,T20,,water,mL/mouse/day,False,20,20,STZ,MALE,143,True,M1;M2;M3;M4,2,MIXED,DM;DM1,"assigned by the investigator, 2026-11-03",STZ,Male,STZ Male,late standard chow,False,Mixed cage,2026-06-06
+7A,DM_H45,T20,,water,mL/mouse/day,False,20,20,STZ,FEMALE,137,True,H4;H5,1,STZ2m,STZ2m,DATA_BASE.csv: every animal in the cage,STZ,Female,STZ Female,late standard chow,False,STZ2m,2026-08-14
+7B,DM_M45,T20,,water,mL/mouse/day,False,20,20,STZ,MALE,137,True,M5,1,STZ2m,STZ2m,DATA_BASE.csv: every animal in the cage,STZ,Male,STZ Male,late standard chow,False,STZ2m,2026-08-14
+1A,CTR_H_1,T20HFD,,water,mL/mouse/day,True,20,20,CONTROL,FEMALE,127,True,1A1;1A2,1,CONTROL,CONTROL,DATA_BASE.csv: every animal in the cage,Control,Female,Control Female,HFD,False,Control,2025-08-25
+1B,DM_M_11,T20HFD,,water,mL/mouse/day,True,20,20,STZ,MALE,127,True,1B1;1B2;1B3,1,DM,DM,DATA_BASE.csv: every animal in the cage,STZ,Male,STZ Male,HFD,False,DM2,2025-08-25
+2A,DM_M_1,T20HFD,,water,mL/mouse/day,True,20,20,STZ,MALE,127,True,2A1;2A2,1,DM,DM,DATA_BASE.csv: every animal in the cage,STZ,Male,STZ Male,HFD,False,DM2,2025-08-29
+2B,CTR_H_2,T20HFD,,water,mL/mouse/day,True,20,20,CONTROL,FEMALE,127,True,2B1;2B2;2B3;2B4,2,CONTROL,CONTROL;DM,"assigned by the investigator, 2026-11-03",Control,Female,Control Female,HFD,False,Control,2025-08-29
+3A,CTR_H_3,T20HFD,,water,mL/mouse/day,True,20,20,CONTROL,FEMALE,126,True,3A,1,CONTROL,CONTROL,DATA_BASE.csv: every animal in the cage,Control,Female,Control Female,HFD,False,Control,2025-08-30
+3B,DM_M_2,T20HFD,2.59,water,mL/mouse/day,True,20,20,STZ,MALE,126,True,3B1;3B2;3B3,1,DM,DM,DATA_BASE.csv: every animal in the cage,STZ,Male,STZ Male,HFD,False,DM2,2025-08-30
+3C,CTR_M_3,T20HFD,,water,mL/mouse/day,True,20,20,CONTROL,MALE,126,True,3C1;3C2;3C3,2,CONTROL,CONTROL;DM,"assigned by the investigator, 2026-11-03",Control,Male,Control Male,HFD,False,Control,2025-08-30
+4A,DM_M_3,T20HFD,,water,mL/mouse/day,True,20,20,STZ,MALE,127,True,4A1;4A2;4A3,1,DM1,DM1,DATA_BASE.csv: every animal in the cage,STZ,Male,STZ Male,HFD,False,DM1,2025-09-07
+4B,DM_H_1,T20HFD,2.08,water,mL/mouse/day,True,20,20,STZ,FEMALE,127,True,4B1;4B2;4B3,1,DM,DM,DATA_BASE.csv: every animal in the cage,STZ,Female,STZ Female,HFD,False,DM2,2025-09-07
+5A,CTR_M_4,T20HFD,,water,mL/mouse/day,True,20,20,CONTROL,MALE,127,True,5A1;5A2,1,CONTROL,CONTROL,DATA_BASE.csv: every animal in the cage,Control,Male,Control Male,HFD,False,Control,2025-09-09
+5B,CTR_H_4,T20HFD,9.17,water,mL/mouse/day,True,20,20,CONTROL,FEMALE,127,True,5B1;5B2;5B3;5B4,1,CONTROL,CONTROL,DATA_BASE.csv: every animal in the cage,Control,Female,Control Female,HFD,False,Control,2025-09-09
+11A,CTR_H_11,T20HFD,,water,mL/mouse/day,True,20,20,CONTROL,FEMALE,127,True,11A1;11A2,1,CONTROL,CONTROL,DATA_BASE.csv: every animal in the cage,Control,Female,Control Female,HFD,False,Control,2025-08-25
+6A,DM_H123,T20HFD,16.67,water,mL/mouse/day,True,20,20,STZ,FEMALE,143,True,H1;H2;H3,1,DM,DM,DATA_BASE.csv: every animal in the cage,STZ,Female,STZ Female,HFD,False,DM2,2026-06-06
+6B,DM_M123,T20HFD,,water,mL/mouse/day,True,20,20,STZ,MALE,143,True,M1;M2;M3;M4,2,MIXED,DM;DM1,"assigned by the investigator, 2026-11-03",STZ,Male,STZ Male,HFD,False,Mixed cage,2026-06-06
+7A,DM_H45,T20HFD,,water,mL/mouse/day,True,20,20,STZ,FEMALE,137,True,H4;H5,1,STZ2m,STZ2m,DATA_BASE.csv: every animal in the cage,STZ,Female,STZ Female,HFD,False,STZ2m,2026-08-14
+7B,DM_M45,T20HFD,,water,mL/mouse/day,True,20,20,STZ,MALE,137,True,M5,1,STZ2m,STZ2m,DATA_BASE.csv: every animal in the cage,STZ,Male,STZ Male,HFD,False,STZ2m,2026-08-14
+1A,CTR_H_1,T21,,water,mL/mouse/day,False,21,21,CONTROL,FEMALE,132,True,1A1;1A2,1,CONTROL,CONTROL,DATA_BASE.csv: every animal in the cage,Control,Female,Control Female,late standard chow,False,Control,2025-08-30
+1B,DM_M_11,T21,,water,mL/mouse/day,False,21,21,STZ,MALE,132,True,1B1;1B2;1B3,1,DM,DM,DATA_BASE.csv: every animal in the cage,STZ,Male,STZ Male,late standard chow,False,DM2,2025-08-30
+2A,DM_M_1,T21,,water,mL/mouse/day,False,21,21,STZ,MALE,132,True,2A1;2A2,1,DM,DM,DATA_BASE.csv: every animal in the cage,STZ,Male,STZ Male,late standard chow,False,DM2,2025-09-03
+2B,CTR_H_2,T21,,water,mL/mouse/day,False,21,21,CONTROL,FEMALE,132,True,2B1;2B2;2B3;2B4,2,CONTROL,CONTROL;DM,"assigned by the investigator, 2026-11-03",Control,Female,Control Female,late standard chow,False,Control,2025-09-03
+3A,CTR_H_3,T21,,water,mL/mouse/day,False,21,21,CONTROL,FEMALE,131,True,3A,1,CONTROL,CONTROL,DATA_BASE.csv: every animal in the cage,Control,Female,Control Female,late standard chow,False,Control,2025-09-04
+3B,DM_M_2,T21,,water,mL/mouse/day,False,21,21,STZ,MALE,131,True,3B1;3B2;3B3,1,DM,DM,DATA_BASE.csv: every animal in the cage,STZ,Male,STZ Male,late standard chow,False,DM2,2025-09-04
+3C,CTR_M_3,T21,,water,mL/mouse/day,False,21,21,CONTROL,MALE,131,True,3C1;3C2;3C3,2,CONTROL,CONTROL;DM,"assigned by the investigator, 2026-11-03",Control,Male,Control Male,late standard chow,False,Control,2025-09-04
+4A,DM_M_3,T21,,water,mL/mouse/day,False,21,21,STZ,MALE,132,True,4A1;4A2;4A3,1,DM1,DM1,DATA_BASE.csv: every animal in the cage,STZ,Male,STZ Male,late standard chow,False,DM1,2025-09-12
+4B,DM_H_1,T21,,water,mL/mouse/day,False,21,21,STZ,FEMALE,132,True,4B1;4B2;4B3,1,DM,DM,DATA_BASE.csv: every animal in the cage,STZ,Female,STZ Female,late standard chow,False,DM2,2025-09-12
+5A,CTR_M_4,T21,5,water,mL/mouse/day,False,21,21,CONTROL,MALE,132,True,5A1;5A2,1,CONTROL,CONTROL,DATA_BASE.csv: every animal in the cage,Control,Male,Control Male,late standard chow,True,Control,2025-09-14
+5B,CTR_H_4,T21,2.5,water,mL/mouse/day,False,21,21,CONTROL,FEMALE,132,True,5B1;5B2;5B3;5B4,1,CONTROL,CONTROL,DATA_BASE.csv: every animal in the cage,Control,Female,Control Female,late standard chow,True,Control,2025-09-14
+11A,CTR_H_11,T21,,water,mL/mouse/day,False,21,21,CONTROL,FEMALE,132,True,11A1;11A2,1,CONTROL,CONTROL,DATA_BASE.csv: every animal in the cage,Control,Female,Control Female,late standard chow,False,Control,2025-08-30
+6A,DM_H123,T21,,water,mL/mouse/day,False,21,21,STZ,FEMALE,148,True,H1;H2;H3,1,DM,DM,DATA_BASE.csv: every animal in the cage,STZ,Female,STZ Female,late standard chow,False,DM2,2026-06-11
+6B,DM_M123,T21,,water,mL/mouse/day,False,21,21,STZ,MALE,148,True,M1;M2;M3;M4,2,MIXED,DM;DM1,"assigned by the investigator, 2026-11-03",STZ,Male,STZ Male,late standard chow,False,Mixed cage,2026-06-11
+7A,DM_H45,T21,,water,mL/mouse/day,False,21,21,STZ,FEMALE,142,True,H4;H5,1,STZ2m,STZ2m,DATA_BASE.csv: every animal in the cage,STZ,Female,STZ Female,late standard chow,False,STZ2m,2026-08-19
+7B,DM_M45,T21,,water,mL/mouse/day,False,21,21,STZ,MALE,142,True,M5,1,STZ2m,STZ2m,DATA_BASE.csv: every animal in the cage,STZ,Male,STZ Male,late standard chow,False,STZ2m,2026-08-19
+1A,CTR_H_1,T21HFD,,water,mL/mouse/day,True,21,21,CONTROL,FEMALE,132,True,1A1;1A2,1,CONTROL,CONTROL,DATA_BASE.csv: every animal in the cage,Control,Female,Control Female,HFD,False,Control,2025-08-30
+1B,DM_M_11,T21HFD,,water,mL/mouse/day,True,21,21,STZ,MALE,132,True,1B1;1B2;1B3,1,DM,DM,DATA_BASE.csv: every animal in the cage,STZ,Male,STZ Male,HFD,False,DM2,2025-08-30
+2A,DM_M_1,T21HFD,,water,mL/mouse/day,True,21,21,STZ,MALE,132,True,2A1;2A2,1,DM,DM,DATA_BASE.csv: every animal in the cage,STZ,Male,STZ Male,HFD,False,DM2,2025-09-03
+2B,CTR_H_2,T21HFD,,water,mL/mouse/day,True,21,21,CONTROL,FEMALE,132,True,2B1;2B2;2B3;2B4,2,CONTROL,CONTROL;DM,"assigned by the investigator, 2026-11-03",Control,Female,Control Female,HFD,False,Control,2025-09-03
+3A,CTR_H_3,T21HFD,,water,mL/mouse/day,True,21,21,CONTROL,FEMALE,131,True,3A,1,CONTROL,CONTROL,DATA_BASE.csv: every animal in the cage,Control,Female,Control Female,HFD,False,Control,2025-09-04
+3B,DM_M_2,T21HFD,,water,mL/mouse/day,True,21,21,STZ,MALE,131,True,3B1;3B2;3B3,1,DM,DM,DATA_BASE.csv: every animal in the cage,STZ,Male,STZ Male,HFD,False,DM2,2025-09-04
+3C,CTR_M_3,T21HFD,,water,mL/mouse/day,True,21,21,CONTROL,MALE,131,True,3C1;3C2;3C3,2,CONTROL,CONTROL;DM,"assigned by the investigator, 2026-11-03",Control,Male,Control Male,HFD,False,Control,2025-09-04
+4A,DM_M_3,T21HFD,,water,mL/mouse/day,True,21,21,STZ,MALE,132,True,4A1;4A2;4A3,1,DM1,DM1,DATA_BASE.csv: every animal in the cage,STZ,Male,STZ Male,HFD,False,DM1,2025-09-12
+4B,DM_H_1,T21HFD,,water,mL/mouse/day,True,21,21,STZ,FEMALE,132,True,4B1;4B2;4B3,1,DM,DM,DATA_BASE.csv: every animal in the cage,STZ,Female,STZ Female,HFD,False,DM2,2025-09-12
+5A,CTR_M_4,T21HFD,,water,mL/mouse/day,True,21,21,CONTROL,MALE,132,True,5A1;5A2,1,CONTROL,CONTROL,DATA_BASE.csv: every animal in the cage,Control,Male,Control Male,HFD,False,Control,2025-09-14
+5B,CTR_H_4,T21HFD,,water,mL/mouse/day,True,21,21,CONTROL,FEMALE,132,True,5B1;5B2;5B3;5B4,1,CONTROL,CONTROL,DATA_BASE.csv: every animal in the cage,Control,Female,Control Female,HFD,False,Control,2025-09-14
+11A,CTR_H_11,T21HFD,,water,mL/mouse/day,True,21,21,CONTROL,FEMALE,132,True,11A1;11A2,1,CONTROL,CONTROL,DATA_BASE.csv: every animal in the cage,Control,Female,Control Female,HFD,False,Control,2025-08-30
+6A,DM_H123,T21HFD,12.5,water,mL/mouse/day,True,21,21,STZ,FEMALE,148,True,H1;H2;H3,1,DM,DM,DATA_BASE.csv: every animal in the cage,STZ,Female,STZ Female,HFD,False,DM2,2026-06-11
+6B,DM_M123,T21HFD,,water,mL/mouse/day,True,21,21,STZ,MALE,148,True,M1;M2;M3;M4,2,MIXED,DM;DM1,"assigned by the investigator, 2026-11-03",STZ,Male,STZ Male,HFD,False,Mixed cage,2026-06-11
+7A,DM_H45,T21HFD,,water,mL/mouse/day,True,21,21,STZ,FEMALE,142,True,H4;H5,1,STZ2m,STZ2m,DATA_BASE.csv: every animal in the cage,STZ,Female,STZ Female,HFD,False,STZ2m,2026-08-19
+7B,DM_M45,T21HFD,,water,mL/mouse/day,True,21,21,STZ,MALE,142,True,M5,1,STZ2m,STZ2m,DATA_BASE.csv: every animal in the cage,STZ,Male,STZ Male,HFD,False,STZ2m,2026-08-19

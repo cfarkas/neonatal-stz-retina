@@ -1,0 +1,4 @@
+n1,n2,median1,median2,U,p,method,cliffs_delta,hedges_g,min_attainable_p,endpoint,stratum,group1,group2,test,p_holm,family,family_size,multiplicity_family,raw_p,adjusted_p,adjustment
+16,20,161.5,322.5,49,0.000208881,exact (tied ranks averaged),-0.69375,-1.40698,2.73677e-10,fasting_glucose,T1,Control,STZ,Mann-Whitney U (two-sided),0.000208881,fasting_glucose|T1,1,Control vs STZ across assessment rounds,0.000208881,0.000208881,p_holm
+16,19,146,426,24,3.38873e-06,exact (tied ranks averaged),-0.842105,-1.8125,4.92619e-10,fasting_glucose,T2,Control,STZ,Mann-Whitney U (two-sided),8.55029e-06,fasting_glucose|T2,1,Control vs STZ across assessment rounds,3.38873e-06,8.55029e-06,p_holm
+15,18,141,421.5,18,2.8501e-06,exact (tied ranks averaged),-0.866667,-2.00249,1.92835e-09,fasting_glucose,T3,Control,STZ,Mann-Whitney U (two-sided),8.55029e-06,fasting_glucose|T3,1,Control vs STZ across assessment rounds,2.8501e-06,8.55029e-06,p_holm

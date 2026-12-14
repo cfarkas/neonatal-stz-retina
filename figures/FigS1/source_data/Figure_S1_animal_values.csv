@@ -1,0 +1,40 @@
+animal_id,box,box_original,group,sex,group_sex,stage,stage_label,strain,in_contrast,set_aside_reason,glycaemia_peak_mgdl,confirmed_hyperglycaemic,failed_induction,cholesterol_mgdl,triglycerides_mgdl,ldl_mgdl,hdl_mgdl,glycosuria_mgdl,adipose_mass_g,insulin_ng_per_ml
+11A1,11A,11A,Control,Female,Control Female,CONTROL,Control,C57BL6,True,,254,True,False,72.65,37.69,88.34,34.38,24,0.7,3.48
+11A2,11A,11A,Control,Female,Control Female,CONTROL,Control,C57BL6,True,,253,True,False,82.51,65.96,82.03,,26,0.6,
+1A1,1A,1A,Control,Female,Control Female,CONTROL,Control,C57BL6,True,,199,False,False,,,,,8,,
+1A2,1A,1A,Control,Female,Control Female,CONTROL,Control,C57BL6,True,,175,False,False,,,,,46,,4.41
+1B1,1B,1B,STZ,Male,STZ Male,DM,DM2,C57BL6,True,,543,True,False,76.23,73.81,89.92,50,536,,4.86
+1B2,1B,1B,STZ,Male,STZ Male,DM,DM2,C57BL6,True,,436,True,False,,,,50,44,,3.88
+1B3,1B,1B,STZ,Male,STZ Male,DM,DM2,C57BL6,True,,318,True,False,92.38,,,,75,,3.35
+2A1,2A,2A,STZ,Male,STZ Male,DM,DM2,C57BL6,True,,506,True,False,133.63,153.9,134.08,50,,1.2,7.14
+2A2,2A,2A,STZ,Male,STZ Male,DM,DM2,C57BL6,True,,276,True,False,98.65,78.52,121.46,40.63,,1.6,12.3
+2B1,2B,2B,Control,Female,Control Female,CONTROL,Control,C57BL6,True,,189,False,False,,,138.82,37.5,23,,2.8
+2B2,2B,2B,Control,Female,Control Female,CONTROL,Control,C57BL6,True,,148,False,False,90.58,28.27,70.99,53.13,21,,3.56
+2B3,2B,2B,Control,Female,Control Female,CONTROL,Control,C57BL6,True,,136,False,False,135.43,,50.48,,12,0.4,8.25
+2B4,2B,2B,STZ,Female,STZ Female,DM,DM2,C57BL6,False,"excluded by the investigator, 2026-11-03; STZ without diabetes",207,False,True,104.04,31.41,130.93,46.88,,0.4,11.91
+3B1,3B,3B,STZ,Male,STZ Male,DM,DM2,C57BL6,True,,462,True,False,181.17,45.54,121.46,43.75,549,0.5,19.73
+3B2,3B,3B,STZ,Male,STZ Male,DM,DM2,C57BL6,True,,304,True,False,,,118.31,,158,1.1,12.97
+3B3,3B,3B,STZ,Male,STZ Male,DM,DM2,C57BL6,True,,600,True,False,245.74,172.75,146.7,81.25,555,0.2,9.59
+3C1,3C,,Control,Male,Control Male,CONTROL,Control,C57BL6,True,,171,False,False,,,,,,0.7,11.34
+3C2,3C,3C,Control,Male,Control Male,CONTROL,Control,C57BL6,True,,186,False,False,98.65,31.41,45.75,81.25,380,0.5,4.85
+3C3,3C,3C,STZ,Male,STZ Male,DM,DM2,C57BL6,True,,287,True,False,,,,,,0.6,4.06
+4A3,4A,4A,STZ,Male,STZ Male,DM1,DM1,C57BL6,False,one animal per analyte: cannot form a group,600,True,False,,18.85,75.72,75,,,20.57
+4B1,4B,,STZ,Female,STZ Female,DM,DM2,C57BL6,False,"excluded by the investigator, 2026-11-03; female, STZ without diabetes",173,False,True,,,,,,0.2,25.72
+4B2,4B,,STZ,Female,STZ Female,DM,DM2,C57BL6,True,,381,True,False,,,,,,0.8,18.02
+4B3,4B,,STZ,Female,STZ Female,DM,DM2,C57BL6,True,,426,True,False,,,,,,0.7,22.4
+5A1,5A,,Control,Male,Control Male,CONTROL,Control,C57BL6,True,,191,False,False,,,,,,0.3,4.17
+5A2,5A,5A,Control,Male,Control Male,CONTROL,Control,C57BL6,True,,159,False,False,115.7,25.13,37.86,56.25,,,4.2
+5B2,5B,5B,Control,Female,Control Female,CONTROL,Control,C57BL6,True,,180,False,False,118.39,,,,,,
+5B4,5B,5B,Control,Female,Control Female,CONTROL,Control,C57BL6,True,,177,False,False,121.08,,,,,,
+CTRERF1,,ND,Control,Female,Control Female,CONTROL,Control,C57BL6,True,,,False,False,,,,,25,,
+CTRERF2,,ND,Control,Female,Control Female,CONTROL,Control,C57BL6,True,,,False,False,,,,,7,,
+CTRERM,,ND,Control,Male,Control Male,CONTROL,Control,C57BL6,True,,,False,False,79.36,46.03,66.04,75,,,
+H1,6A,6A,STZ,Female,STZ Female,DM,DM2,C57BL6,True,,556,True,False,36.5,76.1,,,615,,
+H2,6A,6A,STZ,Female,STZ Female,DM,DM2,C57BL6,True,,467,True,False,75.6,194.5,,,21,,
+H3,6A,6A,STZ,Female,STZ Female,DM,DM2,C57BL6,True,,490,True,False,80.7,158.5,,,601,,
+H4,7A,7A,STZ,Female,STZ Female,STZ2m,STZ2m,C57BL6,False,"mixed type 2 model on a high-fat diet, not the same experiment",184,False,True,17.6,422.8,,,452,,
+H5,7A,7A,STZ,Female,STZ Female,STZ2m,STZ2m,C57BL6,False,"mixed type 2 model on a high-fat diet, not the same experiment",163,False,True,29,71.9,,,458,,
+M1,6B,6B,STZ,Male,STZ Male,DM,DM2,C57BL6,True,,442,True,False,76.9,69.8,,,81,,
+M2,6B,6B,STZ,Male,STZ Male,DM,DM2,C57BL6,True,,471,True,False,113.4,475.6,,,675,,
+M3,6B,6B,STZ,Male,STZ Male,DM1,DM1,C57BL6,False,one animal per analyte: cannot form a group,384,True,False,8.8,,,,12,,
+M5,7B,7B,STZ,Male,STZ Male,STZ2m,STZ2m,C57BL6,False,"mixed type 2 model on a high-fat diet, not the same experiment",235,False,True,22.7,722.9,,,292,,

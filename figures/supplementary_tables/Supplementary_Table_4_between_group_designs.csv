@@ -1,0 +1,11 @@
+preparation,magnification_class,antibody_panel,Control,Diabetic,MDA,design,groups_with_n_ge_3,largest_group,smallest_attainable_p,assessment,n_for_test
+transverse_section,40x,GLUT1,1,0,0,between-group,0,1,,only one group present; no contrast exists,Control 1/Diabetic 0/MDA 0
+transverse_section,40x,GLUT8_ATP,1,0,0,between-group,0,1,,only one group present; no contrast exists,Control 1/Diabetic 0/MDA 0
+transverse_section,40x,GLUT8_GFAP,1,0,0,between-group,0,1,,only one group present; no contrast exists,Control 1/Diabetic 0/MDA 0
+transverse_section,40x_low,ATP,1,0,2,between-group,0,2,0.66667,fewer than two groups reach n = 3,Control 1/Diabetic 0/MDA 2
+transverse_section,40x_low,DAPI,0,0,2,between-group,0,2,,only one group present; no contrast exists,Control 0/Diabetic 0/MDA 2
+transverse_section,63x,GLUT1_ATP_GFAP,2,5,0,between-group,1,5,0.09524,fewer than two groups reach n = 3,Control 2/Diabetic 5/MDA 0
+transverse_section,63x,GLUT8_ATP_GFAP,2,5,0,between-group,1,5,0.09524,fewer than two groups reach n = 3,Control 2/Diabetic 5/MDA 0
+wholemount,20x_tilescan,SMA,0,0,1,between-group,0,1,,only one group present; no contrast exists,Control 0/Diabetic 0/MDA 1
+wholemount,20x_tilescan,SMA_GFAP,2,1,6,between-group,1,6,0.07143,fewer than two groups reach n = 3,Control 2/Diabetic 1/MDA 6
+wholemount,40x,SMA_GFAP,0,6,3,between-group,2,6,0.02381,"testable, but no Control group: disease model vs disease model only",Control 0/Diabetic 6/MDA 3

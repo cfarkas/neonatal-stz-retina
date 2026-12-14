@@ -1,0 +1,52 @@
+analyte,grouping,stage,n,mean,sd,median,q1,q3,minimum,maximum,sem,group_sex
+cholesterol_mgdl,stage,CONTROL,9,101.594,21.8859,98.65,82.51,118.39,72.65,135.43,7.2953,
+cholesterol_mgdl,stage,DM,12,109.578,55.77,95.515,76.7325,118.458,36.5,245.74,16.0994,
+cholesterol_mgdl,stage,DM1,1,8.8,,8.8,8.8,8.8,8.8,8.8,,
+cholesterol_mgdl,stage,STZ2m,3,23.1,5.71052,22.7,20.15,25.85,17.6,29,3.29697,
+cholesterol_mgdl,stage x sex,,6,103.44,24.9379,104.485,84.5275,120.407,72.65,135.43,10.1809,Control Female
+cholesterol_mgdl,stage x sex,,3,97.9033,18.1815,98.65,89.005,107.175,79.36,115.7,10.4971,Control Male
+cholesterol_mgdl,stage x sex,,6,57.24,34.2832,56.05,30.875,79.425,17.6,104.04,13.996,STZ Female
+cholesterol_mgdl,stage x sex,,10,104.96,70.1938,95.515,76.3975,128.572,8.8,245.74,22.1972,STZ Male
+triglycerides_mgdl,stage,CONTROL,6,39.0817,15.1199,34.55,29.055,43.945,25.13,65.96,6.17267,
+triglycerides_mgdl,stage,DM,11,139.13,124.533,78.52,71.805,165.625,31.41,475.6,37.548,
+triglycerides_mgdl,stage,DM1,1,18.85,,18.85,18.85,18.85,18.85,18.85,,
+triglycerides_mgdl,stage,STZ2m,3,405.867,325.83,422.8,247.35,572.85,71.9,722.9,188.118,
+triglycerides_mgdl,stage x sex,,3,43.9733,19.6149,37.69,32.98,51.825,28.27,65.96,11.3247,Control Female
+triglycerides_mgdl,stage x sex,,3,34.19,10.7237,31.41,28.27,38.72,25.13,46.03,6.19136,Control Male
+triglycerides_mgdl,stage x sex,,6,159.202,142.54,117.3,72.95,185.5,31.41,422.8,58.1918,STZ Female
+triglycerides_mgdl,stage x sex,,9,201.297,238.888,78.52,69.8,172.75,18.85,722.9,79.6293,STZ Male
+ldl_mgdl,stage,CONTROL,8,72.5387,32.0367,68.515,49.2975,83.6075,37.86,138.82,11.3267,
+ldl_mgdl,stage,DM,7,123.266,17.644,121.46,119.885,132.505,89.92,146.7,6.66882,
+ldl_mgdl,stage,DM1,1,75.72,,75.72,75.72,75.72,75.72,75.72,,
+ldl_mgdl,stage x sex,,5,86.132,32.7798,82.03,70.99,88.34,50.48,138.82,14.6596,Control Female
+ldl_mgdl,stage x sex,,3,49.8833,14.5376,45.75,41.805,55.895,37.86,66.04,8.39328,Control Male
+ldl_mgdl,stage x sex,,1,130.93,,130.93,130.93,130.93,130.93,130.93,,STZ Female
+ldl_mgdl,stage x sex,,7,115.379,24.6112,121.46,104.115,127.77,75.72,146.7,9.30217,STZ Male
+hdl_mgdl,stage,CONTROL,6,56.2517,19.0586,54.69,41.4075,70.3125,34.38,81.25,7.78065,
+hdl_mgdl,stage,DM,7,51.7871,13.4833,50,45.315,50,40.63,81.25,5.09622,
+hdl_mgdl,stage,DM1,1,75,,75,75,75,75,75,,
+hdl_mgdl,stage x sex,,3,41.67,10.0465,37.5,35.94,45.315,34.38,53.13,5.80035,Control Female
+hdl_mgdl,stage x sex,,3,70.8333,13.0104,75,65.625,78.125,56.25,81.25,7.51157,Control Male
+hdl_mgdl,stage x sex,,1,46.88,,46.88,46.88,46.88,46.88,46.88,,STZ Female
+hdl_mgdl,stage x sex,,7,55.8043,15.7723,50,46.875,62.5,40.63,81.25,5.96137,STZ Male
+glycosuria_mgdl,stage,CONTROL,10,57.2,113.97,23.5,14.25,25.75,7,380,36.0403,
+glycosuria_mgdl,stage,DM,11,355.455,272.3,536,78,578,21,675,82.1015,
+glycosuria_mgdl,stage,DM1,1,12,,12,12,12,12,12,,
+glycosuria_mgdl,stage,STZ2m,3,400.667,94.1559,452,372,455,292,458,54.3609,
+glycosuria_mgdl,stage x sex,,9,21.3333,11.8533,23,12,25,7,46,3.95109,Control Female
+glycosuria_mgdl,stage x sex,,1,380,,380,380,380,380,380,,Control Male
+glycosuria_mgdl,stage x sex,,5,429.4,240.839,458,452,601,21,615,107.706,STZ Female
+glycosuria_mgdl,stage x sex,,10,297.7,256.166,225,76.5,545.75,12,675,81.0067,STZ Male
+adipose_mass_g,stage,CONTROL,6,0.533333,0.163299,0.55,0.425,0.675,0.3,0.7,0.0666667,
+adipose_mass_g,stage,DM,10,0.73,0.454728,0.65,0.425,1.025,0.2,1.6,0.143798,
+adipose_mass_g,stage x sex,,3,0.566667,0.152753,0.6,0.5,0.65,0.4,0.7,0.0881917,Control Female
+adipose_mass_g,stage x sex,,3,0.5,0.2,0.5,0.4,0.6,0.3,0.7,0.11547,Control Male
+adipose_mass_g,stage x sex,,4,0.525,0.275379,0.55,0.35,0.725,0.2,0.8,0.137689,STZ Female
+adipose_mass_g,stage x sex,,6,0.866667,0.520256,0.85,0.525,1.175,0.2,1.6,0.212394,STZ Male
+insulin_ng_per_ml,stage,CONTROL,9,5.22889,2.76609,4.2,3.56,4.85,2.8,11.34,0.92203,
+insulin_ng_per_ml,stage,DM,13,11.9946,7.51464,11.91,4.86,18.02,3.35,25.72,2.08419,
+insulin_ng_per_ml,stage,DM1,1,20.57,,20.57,20.57,20.57,20.57,20.57,,
+insulin_ng_per_ml,stage x sex,,5,4.5,2.17282,3.56,3.48,4.41,2.8,8.25,0.971715,Control Female
+insulin_ng_per_ml,stage x sex,,4,6.14,3.48083,4.525,4.1925,6.4725,4.17,11.34,1.74042,Control Male
+insulin_ng_per_ml,stage x sex,,4,19.5125,5.96926,20.21,16.4925,23.23,11.91,25.72,2.98463,STZ Female
+insulin_ng_per_ml,stage x sex,,10,9.845,6.42907,8.365,4.26,12.8025,3.35,20.57,2.03305,STZ Male

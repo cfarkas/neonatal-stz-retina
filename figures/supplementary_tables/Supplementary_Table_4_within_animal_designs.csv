@@ -1,0 +1,4 @@
+preparation,magnification_class,antibody_panel,n_pairs,animals,models,right_eye,left_eye,design,smallest_attainable_p,assessment,n_for_test
+transverse_section,40x_low,ATP,1,3M1,MDA,treated,vehicle_saline,within-animal (contralateral),1,fewer than three paired animals,1 paired animals
+transverse_section,63x,GLUT1_ATP_GFAP,5,"2A1,2A2,3C2,4A1,4A3","Control,Diabetic",treated,vehicle_saline,within-animal (contralateral),0.0625,three or more pairs but the exact floor exceeds 0.05,5 paired animals
+transverse_section,63x,GLUT8_ATP_GFAP,6,"2A1,2A2,3C2,4A1,4A3,5B2","Control,Diabetic",treated,vehicle_saline,within-animal (contralateral),0.03125,testable,6 paired animals

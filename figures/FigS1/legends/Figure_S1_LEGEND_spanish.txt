@@ -1,0 +1,11 @@
+Figura S1. Mediciones sistémicas en controles y DM2.
+
+Cada punto representa un animal. Las barras indican la media ± DE. Los círculos representan hembras y los triángulos machos. (F) Número de animales con datos por grupo y sexo. Los tres controles con datos exclusivos de laboratorio contribuyen según la prueba disponible. Se excluyó la insulina de 11A2. Los resultados de DM1 se conservan en las tablas. En algunas muestras el colesterol LDL superó el colesterol total. Los valores originales se conservan para verificación. Pruebas bilaterales exactas de Mann–Whitney con ajustes de Holm y Benjamini–Hochberg (BH) para 7 variables. Se presentan primero los controles.
+
+(A) Colesterol total (mg/dL), n=9 vs 11, mediana=98.65 vs 92.38, p=0.7249, Holm=1, BH q=0.7424.
+(B) Triglicéridos (mg/dL), n=6 vs 10, mediana=34.55 vs 116.2, p=0.000999, Holm=0.006993, BH q=0.003989.
+(C) Colesterol LDL (mg/dL), n=8 vs 6, mediana=68.52 vs 121.5, p=0.01132, Holm=0.05661, BH q=0.02642.
+(D) Colesterol HDL (mg/dL), n=6 vs 6, mediana=54.69 vs 50, p=0.7424, Holm=1, BH q=0.7424.
+(E) Glucosuria (mg/dL), n=10 vs 11, mediana=23.5 vs 536, p=0.00114, Holm=0.006993, BH q=0.003989.
+(G) Masa grasa (g), n=6 vs 8, mediana=0.55 vs 0.75, p=0.1718, Holm=0.5155, BH q=0.2406.
+(H) Insulina (ng/mL), n=9 vs 11, mediana=4.2 vs 9.59, p=0.06744, Holm=0.2698, BH q=0.118.

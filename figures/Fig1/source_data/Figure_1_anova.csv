@@ -1,0 +1,21 @@
+family,endpoint,cohort,term,sum_sq,df,F,PR(>F)
+mass,weight_gain_g,as assigned,group,48.6569,1,2.12737,0.154436
+mass,weight_gain_g,as assigned,sex,1.00148,1,0.0437866,0.835578
+mass,weight_gain_g,as assigned,group x sex,0.785852,1,0.0343588,0.854116
+mass,weight_gain_g,as assigned,Residual,731.901,32,,
+mass,growth_rate_g_per_day,as assigned,group,0.00361573,1,1.87668,0.180879
+mass,growth_rate_g_per_day,as assigned,sex,0.00211184,1,1.09611,0.303484
+mass,growth_rate_g_per_day,as assigned,group x sex,2.38322e-05,1,0.0123696,0.912184
+mass,growth_rate_g_per_day,as assigned,Residual,0.0578,30,,
+glycaemia,glycaemia_peak_mgdl,as assigned,group,509356,1,74.0793,7.77839e-10
+glycaemia,glycaemia_peak_mgdl,as assigned,sex,884.083,1,0.128579,0.722265
+glycaemia,glycaemia_peak_mgdl,as assigned,group x sex,7.70417,1,0.00112047,0.973505
+glycaemia,glycaemia_peak_mgdl,as assigned,Residual,220026,32,,
+glycaemia,final_auc_0_60,as assigned,group,2.02177e+09,1,51.8951,3.51017e-08
+glycaemia,final_auc_0_60,as assigned,sex,2.48203e+06,1,0.063709,0.802341
+glycaemia,final_auc_0_60,as assigned,group x sex,1.22344e+08,1,3.14034,0.0859002
+glycaemia,final_auc_0_60,as assigned,Residual,1.24668e+09,32,,
+glycaemia,final_auci_0_60,as assigned,group,1.75034e+08,1,9.36535,0.00445089
+glycaemia,final_auci_0_60,as assigned,sex,7.05717e+06,1,0.3776,0.543236
+glycaemia,final_auci_0_60,as assigned,group x sex,9.20515e+07,1,4.92529,0.0336778
+glycaemia,final_auci_0_60,as assigned,Residual,5.98066e+08,32,,

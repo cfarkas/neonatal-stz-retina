@@ -1,0 +1,611 @@
+figure,panel,unit_type,unit_id,animal_id,endpoint,role
+Fig1,B,animal,11A1,11A1,weight_first_g,plotted measurement
+Fig1,B,animal,11A2,11A2,weight_first_g,plotted measurement
+Fig1,B,animal,1A1,1A1,weight_first_g,plotted measurement
+Fig1,B,animal,1A2,1A2,weight_first_g,plotted measurement
+Fig1,B,animal,1B1,1B1,weight_first_g,plotted measurement
+Fig1,B,animal,1B2,1B2,weight_first_g,plotted measurement
+Fig1,B,animal,1B3,1B3,weight_first_g,plotted measurement
+Fig1,B,animal,2A1,2A1,weight_first_g,plotted measurement
+Fig1,B,animal,2A2,2A2,weight_first_g,plotted measurement
+Fig1,B,animal,2B1,2B1,weight_first_g,plotted measurement
+Fig1,B,animal,2B2,2B2,weight_first_g,plotted measurement
+Fig1,B,animal,2B3,2B3,weight_first_g,plotted measurement
+Fig1,B,animal,3A,3A,weight_first_g,plotted measurement
+Fig1,B,animal,3B1,3B1,weight_first_g,plotted measurement
+Fig1,B,animal,3B2,3B2,weight_first_g,plotted measurement
+Fig1,B,animal,3B3,3B3,weight_first_g,plotted measurement
+Fig1,B,animal,3C1,3C1,weight_first_g,plotted measurement
+Fig1,B,animal,3C2,3C2,weight_first_g,plotted measurement
+Fig1,B,animal,3C3,3C3,weight_first_g,plotted measurement
+Fig1,B,animal,4A1,4A1,weight_first_g,plotted measurement
+Fig1,B,animal,4A2,4A2,weight_first_g,plotted measurement
+Fig1,B,animal,4A3,4A3,weight_first_g,plotted measurement
+Fig1,B,animal,4B2,4B2,weight_first_g,plotted measurement
+Fig1,B,animal,4B3,4B3,weight_first_g,plotted measurement
+Fig1,B,animal,5A1,5A1,weight_first_g,plotted measurement
+Fig1,B,animal,5A2,5A2,weight_first_g,plotted measurement
+Fig1,B,animal,5B1,5B1,weight_first_g,plotted measurement
+Fig1,B,animal,5B2,5B2,weight_first_g,plotted measurement
+Fig1,B,animal,5B3,5B3,weight_first_g,plotted measurement
+Fig1,B,animal,5B4,5B4,weight_first_g,plotted measurement
+Fig1,B,animal,H1,H1,weight_first_g,plotted measurement
+Fig1,B,animal,H2,H2,weight_first_g,plotted measurement
+Fig1,B,animal,H3,H3,weight_first_g,plotted measurement
+Fig1,B,animal,M1,M1,weight_first_g,plotted measurement
+Fig1,B,animal,M2,M2,weight_first_g,plotted measurement
+Fig1,B,animal,M3,M3,weight_first_g,plotted measurement
+Fig1,C,animal,11A1,11A1,weight_gain_g,plotted measurement
+Fig1,C,animal,11A2,11A2,weight_gain_g,plotted measurement
+Fig1,C,animal,1A1,1A1,weight_gain_g,plotted measurement
+Fig1,C,animal,1A2,1A2,weight_gain_g,plotted measurement
+Fig1,C,animal,1B1,1B1,weight_gain_g,plotted measurement
+Fig1,C,animal,1B2,1B2,weight_gain_g,plotted measurement
+Fig1,C,animal,1B3,1B3,weight_gain_g,plotted measurement
+Fig1,C,animal,2A1,2A1,weight_gain_g,plotted measurement
+Fig1,C,animal,2A2,2A2,weight_gain_g,plotted measurement
+Fig1,C,animal,2B1,2B1,weight_gain_g,plotted measurement
+Fig1,C,animal,2B2,2B2,weight_gain_g,plotted measurement
+Fig1,C,animal,2B3,2B3,weight_gain_g,plotted measurement
+Fig1,C,animal,3A,3A,weight_gain_g,plotted measurement
+Fig1,C,animal,3B1,3B1,weight_gain_g,plotted measurement
+Fig1,C,animal,3B2,3B2,weight_gain_g,plotted measurement
+Fig1,C,animal,3B3,3B3,weight_gain_g,plotted measurement
+Fig1,C,animal,3C1,3C1,weight_gain_g,plotted measurement
+Fig1,C,animal,3C2,3C2,weight_gain_g,plotted measurement
+Fig1,C,animal,3C3,3C3,weight_gain_g,plotted measurement
+Fig1,C,animal,4A1,4A1,weight_gain_g,plotted measurement
+Fig1,C,animal,4A2,4A2,weight_gain_g,plotted measurement
+Fig1,C,animal,4A3,4A3,weight_gain_g,plotted measurement
+Fig1,C,animal,4B2,4B2,weight_gain_g,plotted measurement
+Fig1,C,animal,4B3,4B3,weight_gain_g,plotted measurement
+Fig1,C,animal,5A1,5A1,weight_gain_g,plotted measurement
+Fig1,C,animal,5A2,5A2,weight_gain_g,plotted measurement
+Fig1,C,animal,5B1,5B1,weight_gain_g,plotted measurement
+Fig1,C,animal,5B2,5B2,weight_gain_g,plotted measurement
+Fig1,C,animal,5B3,5B3,weight_gain_g,plotted measurement
+Fig1,C,animal,5B4,5B4,weight_gain_g,plotted measurement
+Fig1,C,animal,H1,H1,weight_gain_g,plotted measurement
+Fig1,C,animal,H2,H2,weight_gain_g,plotted measurement
+Fig1,C,animal,H3,H3,weight_gain_g,plotted measurement
+Fig1,C,animal,M1,M1,weight_gain_g,plotted measurement
+Fig1,C,animal,M2,M2,weight_gain_g,plotted measurement
+Fig1,C,animal,M3,M3,weight_gain_g,plotted measurement
+Fig1,D,animal,11A1,11A1,weight_gain_per_day_g,plotted measurement
+Fig1,D,animal,11A2,11A2,weight_gain_per_day_g,plotted measurement
+Fig1,D,animal,1A1,1A1,weight_gain_per_day_g,plotted measurement
+Fig1,D,animal,1A2,1A2,weight_gain_per_day_g,plotted measurement
+Fig1,D,animal,1B1,1B1,weight_gain_per_day_g,plotted measurement
+Fig1,D,animal,1B2,1B2,weight_gain_per_day_g,plotted measurement
+Fig1,D,animal,1B3,1B3,weight_gain_per_day_g,plotted measurement
+Fig1,D,animal,2A1,2A1,weight_gain_per_day_g,plotted measurement
+Fig1,D,animal,2A2,2A2,weight_gain_per_day_g,plotted measurement
+Fig1,D,animal,2B1,2B1,weight_gain_per_day_g,plotted measurement
+Fig1,D,animal,2B2,2B2,weight_gain_per_day_g,plotted measurement
+Fig1,D,animal,2B3,2B3,weight_gain_per_day_g,plotted measurement
+Fig1,D,animal,3A,3A,weight_gain_per_day_g,plotted measurement
+Fig1,D,animal,3B1,3B1,weight_gain_per_day_g,plotted measurement
+Fig1,D,animal,3B2,3B2,weight_gain_per_day_g,plotted measurement
+Fig1,D,animal,3B3,3B3,weight_gain_per_day_g,plotted measurement
+Fig1,D,animal,3C1,3C1,weight_gain_per_day_g,plotted measurement
+Fig1,D,animal,3C2,3C2,weight_gain_per_day_g,plotted measurement
+Fig1,D,animal,3C3,3C3,weight_gain_per_day_g,plotted measurement
+Fig1,D,animal,4A1,4A1,weight_gain_per_day_g,plotted measurement
+Fig1,D,animal,4A2,4A2,weight_gain_per_day_g,plotted measurement
+Fig1,D,animal,4A3,4A3,weight_gain_per_day_g,plotted measurement
+Fig1,D,animal,4B2,4B2,weight_gain_per_day_g,plotted measurement
+Fig1,D,animal,4B3,4B3,weight_gain_per_day_g,plotted measurement
+Fig1,D,animal,5A1,5A1,weight_gain_per_day_g,plotted measurement
+Fig1,D,animal,5A2,5A2,weight_gain_per_day_g,plotted measurement
+Fig1,D,animal,5B1,5B1,weight_gain_per_day_g,plotted measurement
+Fig1,D,animal,5B2,5B2,weight_gain_per_day_g,plotted measurement
+Fig1,D,animal,5B3,5B3,weight_gain_per_day_g,plotted measurement
+Fig1,D,animal,5B4,5B4,weight_gain_per_day_g,plotted measurement
+Fig1,D,animal,H1,H1,weight_gain_per_day_g,plotted measurement
+Fig1,D,animal,H2,H2,weight_gain_per_day_g,plotted measurement
+Fig1,D,animal,H3,H3,weight_gain_per_day_g,plotted measurement
+Fig1,D,animal,M1,M1,weight_gain_per_day_g,plotted measurement
+Fig1,D,animal,M2,M2,weight_gain_per_day_g,plotted measurement
+Fig1,D,animal,M3,M3,weight_gain_per_day_g,plotted measurement
+Fig1,E,animal,11A1,11A1,glycaemia_peak_mgdl,plotted measurement
+Fig1,E,animal,11A2,11A2,glycaemia_peak_mgdl,plotted measurement
+Fig1,E,animal,1A1,1A1,glycaemia_peak_mgdl,plotted measurement
+Fig1,E,animal,1A2,1A2,glycaemia_peak_mgdl,plotted measurement
+Fig1,E,animal,1B1,1B1,glycaemia_peak_mgdl,plotted measurement
+Fig1,E,animal,1B2,1B2,glycaemia_peak_mgdl,plotted measurement
+Fig1,E,animal,1B3,1B3,glycaemia_peak_mgdl,plotted measurement
+Fig1,E,animal,2A1,2A1,glycaemia_peak_mgdl,plotted measurement
+Fig1,E,animal,2A2,2A2,glycaemia_peak_mgdl,plotted measurement
+Fig1,E,animal,2B1,2B1,glycaemia_peak_mgdl,plotted measurement
+Fig1,E,animal,2B2,2B2,glycaemia_peak_mgdl,plotted measurement
+Fig1,E,animal,2B3,2B3,glycaemia_peak_mgdl,plotted measurement
+Fig1,E,animal,3A,3A,glycaemia_peak_mgdl,plotted measurement
+Fig1,E,animal,3B1,3B1,glycaemia_peak_mgdl,plotted measurement
+Fig1,E,animal,3B2,3B2,glycaemia_peak_mgdl,plotted measurement
+Fig1,E,animal,3B3,3B3,glycaemia_peak_mgdl,plotted measurement
+Fig1,E,animal,3C1,3C1,glycaemia_peak_mgdl,plotted measurement
+Fig1,E,animal,3C2,3C2,glycaemia_peak_mgdl,plotted measurement
+Fig1,E,animal,3C3,3C3,glycaemia_peak_mgdl,plotted measurement
+Fig1,E,animal,4A1,4A1,glycaemia_peak_mgdl,plotted measurement
+Fig1,E,animal,4A2,4A2,glycaemia_peak_mgdl,plotted measurement
+Fig1,E,animal,4A3,4A3,glycaemia_peak_mgdl,plotted measurement
+Fig1,E,animal,4B2,4B2,glycaemia_peak_mgdl,plotted measurement
+Fig1,E,animal,4B3,4B3,glycaemia_peak_mgdl,plotted measurement
+Fig1,E,animal,5A1,5A1,glycaemia_peak_mgdl,plotted measurement
+Fig1,E,animal,5A2,5A2,glycaemia_peak_mgdl,plotted measurement
+Fig1,E,animal,5B1,5B1,glycaemia_peak_mgdl,plotted measurement
+Fig1,E,animal,5B2,5B2,glycaemia_peak_mgdl,plotted measurement
+Fig1,E,animal,5B3,5B3,glycaemia_peak_mgdl,plotted measurement
+Fig1,E,animal,5B4,5B4,glycaemia_peak_mgdl,plotted measurement
+Fig1,E,animal,H1,H1,glycaemia_peak_mgdl,plotted measurement
+Fig1,E,animal,H2,H2,glycaemia_peak_mgdl,plotted measurement
+Fig1,E,animal,H3,H3,glycaemia_peak_mgdl,plotted measurement
+Fig1,E,animal,M1,M1,glycaemia_peak_mgdl,plotted measurement
+Fig1,E,animal,M2,M2,glycaemia_peak_mgdl,plotted measurement
+Fig1,E,animal,M3,M3,glycaemia_peak_mgdl,plotted measurement
+Fig1,H,animal,11A1,11A1,final_auc_0_60,plotted measurement
+Fig1,H,animal,11A2,11A2,final_auc_0_60,plotted measurement
+Fig1,H,animal,1A1,1A1,final_auc_0_60,plotted measurement
+Fig1,H,animal,1A2,1A2,final_auc_0_60,plotted measurement
+Fig1,H,animal,1B1,1B1,final_auc_0_60,plotted measurement
+Fig1,H,animal,1B2,1B2,final_auc_0_60,plotted measurement
+Fig1,H,animal,1B3,1B3,final_auc_0_60,plotted measurement
+Fig1,H,animal,2A1,2A1,final_auc_0_60,plotted measurement
+Fig1,H,animal,2A2,2A2,final_auc_0_60,plotted measurement
+Fig1,H,animal,2B1,2B1,final_auc_0_60,plotted measurement
+Fig1,H,animal,2B2,2B2,final_auc_0_60,plotted measurement
+Fig1,H,animal,2B3,2B3,final_auc_0_60,plotted measurement
+Fig1,H,animal,3A,3A,final_auc_0_60,plotted measurement
+Fig1,H,animal,3B1,3B1,final_auc_0_60,plotted measurement
+Fig1,H,animal,3B2,3B2,final_auc_0_60,plotted measurement
+Fig1,H,animal,3B3,3B3,final_auc_0_60,plotted measurement
+Fig1,H,animal,3C1,3C1,final_auc_0_60,plotted measurement
+Fig1,H,animal,3C2,3C2,final_auc_0_60,plotted measurement
+Fig1,H,animal,3C3,3C3,final_auc_0_60,plotted measurement
+Fig1,H,animal,4A1,4A1,final_auc_0_60,plotted measurement
+Fig1,H,animal,4A2,4A2,final_auc_0_60,plotted measurement
+Fig1,H,animal,4A3,4A3,final_auc_0_60,plotted measurement
+Fig1,H,animal,4B2,4B2,final_auc_0_60,plotted measurement
+Fig1,H,animal,4B3,4B3,final_auc_0_60,plotted measurement
+Fig1,H,animal,5A1,5A1,final_auc_0_60,plotted measurement
+Fig1,H,animal,5A2,5A2,final_auc_0_60,plotted measurement
+Fig1,H,animal,5B1,5B1,final_auc_0_60,plotted measurement
+Fig1,H,animal,5B2,5B2,final_auc_0_60,plotted measurement
+Fig1,H,animal,5B3,5B3,final_auc_0_60,plotted measurement
+Fig1,H,animal,5B4,5B4,final_auc_0_60,plotted measurement
+Fig1,H,animal,H1,H1,final_auc_0_60,plotted measurement
+Fig1,H,animal,H2,H2,final_auc_0_60,plotted measurement
+Fig1,H,animal,H3,H3,final_auc_0_60,plotted measurement
+Fig1,H,animal,M1,M1,final_auc_0_60,plotted measurement
+Fig1,H,animal,M2,M2,final_auc_0_60,plotted measurement
+Fig1,H,animal,M3,M3,final_auc_0_60,plotted measurement
+Fig1,F,animal,11A1,11A1,fasting glucose by round,plotted measurement
+Fig1,F,animal,11A2,11A2,fasting glucose by round,plotted measurement
+Fig1,F,animal,1A1,1A1,fasting glucose by round,plotted measurement
+Fig1,F,animal,1A2,1A2,fasting glucose by round,plotted measurement
+Fig1,F,animal,1B1,1B1,fasting glucose by round,plotted measurement
+Fig1,F,animal,1B2,1B2,fasting glucose by round,plotted measurement
+Fig1,F,animal,1B3,1B3,fasting glucose by round,plotted measurement
+Fig1,F,animal,2A1,2A1,fasting glucose by round,plotted measurement
+Fig1,F,animal,2A2,2A2,fasting glucose by round,plotted measurement
+Fig1,F,animal,2B1,2B1,fasting glucose by round,plotted measurement
+Fig1,F,animal,2B2,2B2,fasting glucose by round,plotted measurement
+Fig1,F,animal,2B3,2B3,fasting glucose by round,plotted measurement
+Fig1,F,animal,3A,3A,fasting glucose by round,plotted measurement
+Fig1,F,animal,3B1,3B1,fasting glucose by round,plotted measurement
+Fig1,F,animal,3B2,3B2,fasting glucose by round,plotted measurement
+Fig1,F,animal,3B3,3B3,fasting glucose by round,plotted measurement
+Fig1,F,animal,3C1,3C1,fasting glucose by round,plotted measurement
+Fig1,F,animal,3C2,3C2,fasting glucose by round,plotted measurement
+Fig1,F,animal,3C3,3C3,fasting glucose by round,plotted measurement
+Fig1,F,animal,4A1,4A1,fasting glucose by round,plotted measurement
+Fig1,F,animal,4A2,4A2,fasting glucose by round,plotted measurement
+Fig1,F,animal,4A3,4A3,fasting glucose by round,plotted measurement
+Fig1,F,animal,4B2,4B2,fasting glucose by round,plotted measurement
+Fig1,F,animal,4B3,4B3,fasting glucose by round,plotted measurement
+Fig1,F,animal,5A1,5A1,fasting glucose by round,plotted measurement
+Fig1,F,animal,5A2,5A2,fasting glucose by round,plotted measurement
+Fig1,F,animal,5B1,5B1,fasting glucose by round,plotted measurement
+Fig1,F,animal,5B2,5B2,fasting glucose by round,plotted measurement
+Fig1,F,animal,5B3,5B3,fasting glucose by round,plotted measurement
+Fig1,F,animal,5B4,5B4,fasting glucose by round,plotted measurement
+Fig1,F,animal,H1,H1,fasting glucose by round,plotted measurement
+Fig1,F,animal,H2,H2,fasting glucose by round,plotted measurement
+Fig1,F,animal,H3,H3,fasting glucose by round,plotted measurement
+Fig1,F,animal,M1,M1,fasting glucose by round,plotted measurement
+Fig1,F,animal,M2,M2,fasting glucose by round,plotted measurement
+Fig1,F,animal,M3,M3,fasting glucose by round,plotted measurement
+Fig1,G,animal,11A1,11A1,"IPGTT curves, 0–60 minutes",plotted measurement
+Fig1,G,animal,11A2,11A2,"IPGTT curves, 0–60 minutes",plotted measurement
+Fig1,G,animal,1A1,1A1,"IPGTT curves, 0–60 minutes",plotted measurement
+Fig1,G,animal,1A2,1A2,"IPGTT curves, 0–60 minutes",plotted measurement
+Fig1,G,animal,1B1,1B1,"IPGTT curves, 0–60 minutes",plotted measurement
+Fig1,G,animal,1B2,1B2,"IPGTT curves, 0–60 minutes",plotted measurement
+Fig1,G,animal,1B3,1B3,"IPGTT curves, 0–60 minutes",plotted measurement
+Fig1,G,animal,2A1,2A1,"IPGTT curves, 0–60 minutes",plotted measurement
+Fig1,G,animal,2A2,2A2,"IPGTT curves, 0–60 minutes",plotted measurement
+Fig1,G,animal,2B1,2B1,"IPGTT curves, 0–60 minutes",plotted measurement
+Fig1,G,animal,2B2,2B2,"IPGTT curves, 0–60 minutes",plotted measurement
+Fig1,G,animal,2B3,2B3,"IPGTT curves, 0–60 minutes",plotted measurement
+Fig1,G,animal,3A,3A,"IPGTT curves, 0–60 minutes",plotted measurement
+Fig1,G,animal,3B1,3B1,"IPGTT curves, 0–60 minutes",plotted measurement
+Fig1,G,animal,3B2,3B2,"IPGTT curves, 0–60 minutes",plotted measurement
+Fig1,G,animal,3B3,3B3,"IPGTT curves, 0–60 minutes",plotted measurement
+Fig1,G,animal,3C1,3C1,"IPGTT curves, 0–60 minutes",plotted measurement
+Fig1,G,animal,3C2,3C2,"IPGTT curves, 0–60 minutes",plotted measurement
+Fig1,G,animal,3C3,3C3,"IPGTT curves, 0–60 minutes",plotted measurement
+Fig1,G,animal,4A1,4A1,"IPGTT curves, 0–60 minutes",plotted measurement
+Fig1,G,animal,4A2,4A2,"IPGTT curves, 0–60 minutes",plotted measurement
+Fig1,G,animal,4A3,4A3,"IPGTT curves, 0–60 minutes",plotted measurement
+Fig1,G,animal,4B2,4B2,"IPGTT curves, 0–60 minutes",plotted measurement
+Fig1,G,animal,4B3,4B3,"IPGTT curves, 0–60 minutes",plotted measurement
+Fig1,G,animal,5A1,5A1,"IPGTT curves, 0–60 minutes",plotted measurement
+Fig1,G,animal,5A2,5A2,"IPGTT curves, 0–60 minutes",plotted measurement
+Fig1,G,animal,5B1,5B1,"IPGTT curves, 0–60 minutes",plotted measurement
+Fig1,G,animal,5B2,5B2,"IPGTT curves, 0–60 minutes",plotted measurement
+Fig1,G,animal,5B3,5B3,"IPGTT curves, 0–60 minutes",plotted measurement
+Fig1,G,animal,5B4,5B4,"IPGTT curves, 0–60 minutes",plotted measurement
+Fig1,G,animal,H1,H1,"IPGTT curves, 0–60 minutes",plotted measurement
+Fig1,G,animal,H2,H2,"IPGTT curves, 0–60 minutes",plotted measurement
+Fig1,G,animal,H3,H3,"IPGTT curves, 0–60 minutes",plotted measurement
+Fig1,G,animal,M1,M1,"IPGTT curves, 0–60 minutes",plotted measurement
+Fig1,G,animal,M2,M2,"IPGTT curves, 0–60 minutes",plotted measurement
+Fig1,G,animal,M3,M3,"IPGTT curves, 0–60 minutes",plotted measurement
+Fig1,I,animal,1B1,1B1,glucose criterion by sex,induction denominator
+Fig1,I,animal,1B2,1B2,glucose criterion by sex,induction denominator
+Fig1,I,animal,1B3,1B3,glucose criterion by sex,induction denominator
+Fig1,I,animal,2A1,2A1,glucose criterion by sex,induction denominator
+Fig1,I,animal,2A2,2A2,glucose criterion by sex,induction denominator
+Fig1,I,animal,2B4,2B4,glucose criterion by sex,induction denominator
+Fig1,I,animal,3B1,3B1,glucose criterion by sex,induction denominator
+Fig1,I,animal,3B2,3B2,glucose criterion by sex,induction denominator
+Fig1,I,animal,3B3,3B3,glucose criterion by sex,induction denominator
+Fig1,I,animal,3C3,3C3,glucose criterion by sex,induction denominator
+Fig1,I,animal,4A1,4A1,glucose criterion by sex,induction denominator
+Fig1,I,animal,4A2,4A2,glucose criterion by sex,induction denominator
+Fig1,I,animal,4A3,4A3,glucose criterion by sex,induction denominator
+Fig1,I,animal,4B1,4B1,glucose criterion by sex,induction denominator
+Fig1,I,animal,4B2,4B2,glucose criterion by sex,induction denominator
+Fig1,I,animal,4B3,4B3,glucose criterion by sex,induction denominator
+Fig1,I,animal,H1,H1,glucose criterion by sex,induction denominator
+Fig1,I,animal,H2,H2,glucose criterion by sex,induction denominator
+Fig1,I,animal,H3,H3,glucose criterion by sex,induction denominator
+Fig1,I,animal,M1,M1,glucose criterion by sex,induction denominator
+Fig1,I,animal,M2,M2,glucose criterion by sex,induction denominator
+Fig1,I,animal,M3,M3,glucose criterion by sex,induction denominator
+Fig1,A,animal,11A1,11A1,injection allocation counts,protocol counts
+Fig1,A,animal,11A2,11A2,injection allocation counts,protocol counts
+Fig1,A,animal,1A1,1A1,injection allocation counts,protocol counts
+Fig1,A,animal,1A2,1A2,injection allocation counts,protocol counts
+Fig1,A,animal,1B1,1B1,injection allocation counts,protocol counts
+Fig1,A,animal,1B2,1B2,injection allocation counts,protocol counts
+Fig1,A,animal,1B3,1B3,injection allocation counts,protocol counts
+Fig1,A,animal,2A1,2A1,injection allocation counts,protocol counts
+Fig1,A,animal,2A2,2A2,injection allocation counts,protocol counts
+Fig1,A,animal,2B1,2B1,injection allocation counts,protocol counts
+Fig1,A,animal,2B2,2B2,injection allocation counts,protocol counts
+Fig1,A,animal,2B3,2B3,injection allocation counts,protocol counts
+Fig1,A,animal,3A,3A,injection allocation counts,protocol counts
+Fig1,A,animal,3B1,3B1,injection allocation counts,protocol counts
+Fig1,A,animal,3B2,3B2,injection allocation counts,protocol counts
+Fig1,A,animal,3B3,3B3,injection allocation counts,protocol counts
+Fig1,A,animal,3C1,3C1,injection allocation counts,protocol counts
+Fig1,A,animal,3C2,3C2,injection allocation counts,protocol counts
+Fig1,A,animal,3C3,3C3,injection allocation counts,protocol counts
+Fig1,A,animal,4A1,4A1,injection allocation counts,protocol counts
+Fig1,A,animal,4A2,4A2,injection allocation counts,protocol counts
+Fig1,A,animal,4A3,4A3,injection allocation counts,protocol counts
+Fig1,A,animal,4B2,4B2,injection allocation counts,protocol counts
+Fig1,A,animal,4B3,4B3,injection allocation counts,protocol counts
+Fig1,A,animal,5A1,5A1,injection allocation counts,protocol counts
+Fig1,A,animal,5A2,5A2,injection allocation counts,protocol counts
+Fig1,A,animal,5B1,5B1,injection allocation counts,protocol counts
+Fig1,A,animal,5B2,5B2,injection allocation counts,protocol counts
+Fig1,A,animal,5B3,5B3,injection allocation counts,protocol counts
+Fig1,A,animal,5B4,5B4,injection allocation counts,protocol counts
+Fig1,A,animal,H1,H1,injection allocation counts,protocol counts
+Fig1,A,animal,H2,H2,injection allocation counts,protocol counts
+Fig1,A,animal,H3,H3,injection allocation counts,protocol counts
+Fig1,A,animal,M1,M1,injection allocation counts,protocol counts
+Fig1,A,animal,M2,M2,injection allocation counts,protocol counts
+Fig1,A,animal,M3,M3,injection allocation counts,protocol counts
+Fig2,B,animal,2A1,2A1,GCL–ONL thickness (µm),plotted measurement
+Fig2,B,animal,2A2,2A2,GCL–ONL thickness (µm),plotted measurement
+Fig2,B,animal,3C2,3C2,GCL–ONL thickness (µm),plotted measurement
+Fig2,B,animal,4A1,4A1,GCL–ONL thickness (µm),plotted measurement
+Fig2,B,animal,4A3,4A3,GCL–ONL thickness (µm),plotted measurement
+Fig2,B,animal,5B2,5B2,GCL–ONL thickness (µm),plotted measurement
+Fig2,C,animal,2A1,2A1,gfap laminar profile,plotted measurement
+Fig2,C,animal,2A2,2A2,gfap laminar profile,plotted measurement
+Fig2,C,animal,3C2,3C2,gfap laminar profile,plotted measurement
+Fig2,C,animal,4A1,4A1,gfap laminar profile,plotted measurement
+Fig2,C,animal,4A3,4A3,gfap laminar profile,plotted measurement
+Fig2,C,animal,5B2,5B2,gfap laminar profile,plotted measurement
+Fig2,D,animal,2A1,2A1,atpase laminar profile,plotted measurement
+Fig2,D,animal,2A2,2A2,atpase laminar profile,plotted measurement
+Fig2,D,animal,3C2,3C2,atpase laminar profile,plotted measurement
+Fig2,D,animal,4A1,4A1,atpase laminar profile,plotted measurement
+Fig2,D,animal,4A3,4A3,atpase laminar profile,plotted measurement
+Fig2,D,animal,5B2,5B2,atpase laminar profile,plotted measurement
+Fig2,E,animal,2A1,2A1,glut1 laminar profile,plotted measurement
+Fig2,E,animal,2A2,2A2,glut1 laminar profile,plotted measurement
+Fig2,E,animal,3C2,3C2,glut1 laminar profile,plotted measurement
+Fig2,E,animal,4A1,4A1,glut1 laminar profile,plotted measurement
+Fig2,E,animal,5B2,5B2,glut1 laminar profile,plotted measurement
+Fig2,F,animal,2A1,2A1,glut8 laminar profile,plotted measurement
+Fig2,F,animal,2A2,2A2,glut8 laminar profile,plotted measurement
+Fig2,F,animal,3C2,3C2,glut8 laminar profile,plotted measurement
+Fig2,F,animal,4A1,4A1,glut8 laminar profile,plotted measurement
+Fig2,F,animal,4A3,4A3,glut8 laminar profile,plotted measurement
+Fig2,A,animal,2A2,2A2,representative sections,representative microscopy
+Fig2,A,animal,3C2,3C2,representative sections,representative microscopy
+Fig2,A,animal,4A1,4A1,representative sections,representative microscopy
+FigS1,A,animal,11A1,11A1,cholesterol_mgdl,plotted measurement
+FigS1,A,animal,11A2,11A2,cholesterol_mgdl,plotted measurement
+FigS1,A,animal,1B1,1B1,cholesterol_mgdl,plotted measurement
+FigS1,A,animal,1B3,1B3,cholesterol_mgdl,plotted measurement
+FigS1,A,animal,2A1,2A1,cholesterol_mgdl,plotted measurement
+FigS1,A,animal,2A2,2A2,cholesterol_mgdl,plotted measurement
+FigS1,A,animal,2B2,2B2,cholesterol_mgdl,plotted measurement
+FigS1,A,animal,2B3,2B3,cholesterol_mgdl,plotted measurement
+FigS1,A,animal,3B1,3B1,cholesterol_mgdl,plotted measurement
+FigS1,A,animal,3B3,3B3,cholesterol_mgdl,plotted measurement
+FigS1,A,animal,3C2,3C2,cholesterol_mgdl,plotted measurement
+FigS1,A,animal,5A2,5A2,cholesterol_mgdl,plotted measurement
+FigS1,A,animal,5B2,5B2,cholesterol_mgdl,plotted measurement
+FigS1,A,animal,5B4,5B4,cholesterol_mgdl,plotted measurement
+FigS1,A,animal,CTRERM,CTRERM,cholesterol_mgdl,plotted measurement
+FigS1,A,animal,H1,H1,cholesterol_mgdl,plotted measurement
+FigS1,A,animal,H2,H2,cholesterol_mgdl,plotted measurement
+FigS1,A,animal,H3,H3,cholesterol_mgdl,plotted measurement
+FigS1,A,animal,M1,M1,cholesterol_mgdl,plotted measurement
+FigS1,A,animal,M2,M2,cholesterol_mgdl,plotted measurement
+FigS1,F,animal,11A1,11A1,cholesterol_mgdl,availability counts
+FigS1,F,animal,11A2,11A2,cholesterol_mgdl,availability counts
+FigS1,F,animal,1B1,1B1,cholesterol_mgdl,availability counts
+FigS1,F,animal,1B3,1B3,cholesterol_mgdl,availability counts
+FigS1,F,animal,2A1,2A1,cholesterol_mgdl,availability counts
+FigS1,F,animal,2A2,2A2,cholesterol_mgdl,availability counts
+FigS1,F,animal,2B2,2B2,cholesterol_mgdl,availability counts
+FigS1,F,animal,2B3,2B3,cholesterol_mgdl,availability counts
+FigS1,F,animal,3B1,3B1,cholesterol_mgdl,availability counts
+FigS1,F,animal,3B3,3B3,cholesterol_mgdl,availability counts
+FigS1,F,animal,3C2,3C2,cholesterol_mgdl,availability counts
+FigS1,F,animal,5A2,5A2,cholesterol_mgdl,availability counts
+FigS1,F,animal,5B2,5B2,cholesterol_mgdl,availability counts
+FigS1,F,animal,5B4,5B4,cholesterol_mgdl,availability counts
+FigS1,F,animal,CTRERM,CTRERM,cholesterol_mgdl,availability counts
+FigS1,F,animal,H1,H1,cholesterol_mgdl,availability counts
+FigS1,F,animal,H2,H2,cholesterol_mgdl,availability counts
+FigS1,F,animal,H3,H3,cholesterol_mgdl,availability counts
+FigS1,F,animal,M1,M1,cholesterol_mgdl,availability counts
+FigS1,F,animal,M2,M2,cholesterol_mgdl,availability counts
+FigS1,B,animal,11A1,11A1,triglycerides_mgdl,plotted measurement
+FigS1,B,animal,11A2,11A2,triglycerides_mgdl,plotted measurement
+FigS1,B,animal,1B1,1B1,triglycerides_mgdl,plotted measurement
+FigS1,B,animal,2A1,2A1,triglycerides_mgdl,plotted measurement
+FigS1,B,animal,2A2,2A2,triglycerides_mgdl,plotted measurement
+FigS1,B,animal,2B2,2B2,triglycerides_mgdl,plotted measurement
+FigS1,B,animal,3B1,3B1,triglycerides_mgdl,plotted measurement
+FigS1,B,animal,3B3,3B3,triglycerides_mgdl,plotted measurement
+FigS1,B,animal,3C2,3C2,triglycerides_mgdl,plotted measurement
+FigS1,B,animal,5A2,5A2,triglycerides_mgdl,plotted measurement
+FigS1,B,animal,CTRERM,CTRERM,triglycerides_mgdl,plotted measurement
+FigS1,B,animal,H1,H1,triglycerides_mgdl,plotted measurement
+FigS1,B,animal,H2,H2,triglycerides_mgdl,plotted measurement
+FigS1,B,animal,H3,H3,triglycerides_mgdl,plotted measurement
+FigS1,B,animal,M1,M1,triglycerides_mgdl,plotted measurement
+FigS1,B,animal,M2,M2,triglycerides_mgdl,plotted measurement
+FigS1,F,animal,11A1,11A1,triglycerides_mgdl,availability counts
+FigS1,F,animal,11A2,11A2,triglycerides_mgdl,availability counts
+FigS1,F,animal,1B1,1B1,triglycerides_mgdl,availability counts
+FigS1,F,animal,2A1,2A1,triglycerides_mgdl,availability counts
+FigS1,F,animal,2A2,2A2,triglycerides_mgdl,availability counts
+FigS1,F,animal,2B2,2B2,triglycerides_mgdl,availability counts
+FigS1,F,animal,3B1,3B1,triglycerides_mgdl,availability counts
+FigS1,F,animal,3B3,3B3,triglycerides_mgdl,availability counts
+FigS1,F,animal,3C2,3C2,triglycerides_mgdl,availability counts
+FigS1,F,animal,5A2,5A2,triglycerides_mgdl,availability counts
+FigS1,F,animal,CTRERM,CTRERM,triglycerides_mgdl,availability counts
+FigS1,F,animal,H1,H1,triglycerides_mgdl,availability counts
+FigS1,F,animal,H2,H2,triglycerides_mgdl,availability counts
+FigS1,F,animal,H3,H3,triglycerides_mgdl,availability counts
+FigS1,F,animal,M1,M1,triglycerides_mgdl,availability counts
+FigS1,F,animal,M2,M2,triglycerides_mgdl,availability counts
+FigS1,C,animal,11A1,11A1,ldl_mgdl,plotted measurement
+FigS1,C,animal,11A2,11A2,ldl_mgdl,plotted measurement
+FigS1,C,animal,1B1,1B1,ldl_mgdl,plotted measurement
+FigS1,C,animal,2A1,2A1,ldl_mgdl,plotted measurement
+FigS1,C,animal,2A2,2A2,ldl_mgdl,plotted measurement
+FigS1,C,animal,2B1,2B1,ldl_mgdl,plotted measurement
+FigS1,C,animal,2B2,2B2,ldl_mgdl,plotted measurement
+FigS1,C,animal,2B3,2B3,ldl_mgdl,plotted measurement
+FigS1,C,animal,3B1,3B1,ldl_mgdl,plotted measurement
+FigS1,C,animal,3B2,3B2,ldl_mgdl,plotted measurement
+FigS1,C,animal,3B3,3B3,ldl_mgdl,plotted measurement
+FigS1,C,animal,3C2,3C2,ldl_mgdl,plotted measurement
+FigS1,C,animal,5A2,5A2,ldl_mgdl,plotted measurement
+FigS1,C,animal,CTRERM,CTRERM,ldl_mgdl,plotted measurement
+FigS1,F,animal,11A1,11A1,ldl_mgdl,availability counts
+FigS1,F,animal,11A2,11A2,ldl_mgdl,availability counts
+FigS1,F,animal,1B1,1B1,ldl_mgdl,availability counts
+FigS1,F,animal,2A1,2A1,ldl_mgdl,availability counts
+FigS1,F,animal,2A2,2A2,ldl_mgdl,availability counts
+FigS1,F,animal,2B1,2B1,ldl_mgdl,availability counts
+FigS1,F,animal,2B2,2B2,ldl_mgdl,availability counts
+FigS1,F,animal,2B3,2B3,ldl_mgdl,availability counts
+FigS1,F,animal,3B1,3B1,ldl_mgdl,availability counts
+FigS1,F,animal,3B2,3B2,ldl_mgdl,availability counts
+FigS1,F,animal,3B3,3B3,ldl_mgdl,availability counts
+FigS1,F,animal,3C2,3C2,ldl_mgdl,availability counts
+FigS1,F,animal,5A2,5A2,ldl_mgdl,availability counts
+FigS1,F,animal,CTRERM,CTRERM,ldl_mgdl,availability counts
+FigS1,D,animal,11A1,11A1,hdl_mgdl,plotted measurement
+FigS1,D,animal,1B1,1B1,hdl_mgdl,plotted measurement
+FigS1,D,animal,1B2,1B2,hdl_mgdl,plotted measurement
+FigS1,D,animal,2A1,2A1,hdl_mgdl,plotted measurement
+FigS1,D,animal,2A2,2A2,hdl_mgdl,plotted measurement
+FigS1,D,animal,2B1,2B1,hdl_mgdl,plotted measurement
+FigS1,D,animal,2B2,2B2,hdl_mgdl,plotted measurement
+FigS1,D,animal,3B1,3B1,hdl_mgdl,plotted measurement
+FigS1,D,animal,3B3,3B3,hdl_mgdl,plotted measurement
+FigS1,D,animal,3C2,3C2,hdl_mgdl,plotted measurement
+FigS1,D,animal,5A2,5A2,hdl_mgdl,plotted measurement
+FigS1,D,animal,CTRERM,CTRERM,hdl_mgdl,plotted measurement
+FigS1,F,animal,11A1,11A1,hdl_mgdl,availability counts
+FigS1,F,animal,1B1,1B1,hdl_mgdl,availability counts
+FigS1,F,animal,1B2,1B2,hdl_mgdl,availability counts
+FigS1,F,animal,2A1,2A1,hdl_mgdl,availability counts
+FigS1,F,animal,2A2,2A2,hdl_mgdl,availability counts
+FigS1,F,animal,2B1,2B1,hdl_mgdl,availability counts
+FigS1,F,animal,2B2,2B2,hdl_mgdl,availability counts
+FigS1,F,animal,3B1,3B1,hdl_mgdl,availability counts
+FigS1,F,animal,3B3,3B3,hdl_mgdl,availability counts
+FigS1,F,animal,3C2,3C2,hdl_mgdl,availability counts
+FigS1,F,animal,5A2,5A2,hdl_mgdl,availability counts
+FigS1,F,animal,CTRERM,CTRERM,hdl_mgdl,availability counts
+FigS1,E,animal,11A1,11A1,glycosuria_mgdl,plotted measurement
+FigS1,E,animal,11A2,11A2,glycosuria_mgdl,plotted measurement
+FigS1,E,animal,1A1,1A1,glycosuria_mgdl,plotted measurement
+FigS1,E,animal,1A2,1A2,glycosuria_mgdl,plotted measurement
+FigS1,E,animal,1B1,1B1,glycosuria_mgdl,plotted measurement
+FigS1,E,animal,1B2,1B2,glycosuria_mgdl,plotted measurement
+FigS1,E,animal,1B3,1B3,glycosuria_mgdl,plotted measurement
+FigS1,E,animal,2B1,2B1,glycosuria_mgdl,plotted measurement
+FigS1,E,animal,2B2,2B2,glycosuria_mgdl,plotted measurement
+FigS1,E,animal,2B3,2B3,glycosuria_mgdl,plotted measurement
+FigS1,E,animal,3B1,3B1,glycosuria_mgdl,plotted measurement
+FigS1,E,animal,3B2,3B2,glycosuria_mgdl,plotted measurement
+FigS1,E,animal,3B3,3B3,glycosuria_mgdl,plotted measurement
+FigS1,E,animal,3C2,3C2,glycosuria_mgdl,plotted measurement
+FigS1,E,animal,CTRERF1,CTRERF1,glycosuria_mgdl,plotted measurement
+FigS1,E,animal,CTRERF2,CTRERF2,glycosuria_mgdl,plotted measurement
+FigS1,E,animal,H1,H1,glycosuria_mgdl,plotted measurement
+FigS1,E,animal,H2,H2,glycosuria_mgdl,plotted measurement
+FigS1,E,animal,H3,H3,glycosuria_mgdl,plotted measurement
+FigS1,E,animal,M1,M1,glycosuria_mgdl,plotted measurement
+FigS1,E,animal,M2,M2,glycosuria_mgdl,plotted measurement
+FigS1,F,animal,11A1,11A1,glycosuria_mgdl,availability counts
+FigS1,F,animal,11A2,11A2,glycosuria_mgdl,availability counts
+FigS1,F,animal,1A1,1A1,glycosuria_mgdl,availability counts
+FigS1,F,animal,1A2,1A2,glycosuria_mgdl,availability counts
+FigS1,F,animal,1B1,1B1,glycosuria_mgdl,availability counts
+FigS1,F,animal,1B2,1B2,glycosuria_mgdl,availability counts
+FigS1,F,animal,1B3,1B3,glycosuria_mgdl,availability counts
+FigS1,F,animal,2B1,2B1,glycosuria_mgdl,availability counts
+FigS1,F,animal,2B2,2B2,glycosuria_mgdl,availability counts
+FigS1,F,animal,2B3,2B3,glycosuria_mgdl,availability counts
+FigS1,F,animal,3B1,3B1,glycosuria_mgdl,availability counts
+FigS1,F,animal,3B2,3B2,glycosuria_mgdl,availability counts
+FigS1,F,animal,3B3,3B3,glycosuria_mgdl,availability counts
+FigS1,F,animal,3C2,3C2,glycosuria_mgdl,availability counts
+FigS1,F,animal,CTRERF1,CTRERF1,glycosuria_mgdl,availability counts
+FigS1,F,animal,CTRERF2,CTRERF2,glycosuria_mgdl,availability counts
+FigS1,F,animal,H1,H1,glycosuria_mgdl,availability counts
+FigS1,F,animal,H2,H2,glycosuria_mgdl,availability counts
+FigS1,F,animal,H3,H3,glycosuria_mgdl,availability counts
+FigS1,F,animal,M1,M1,glycosuria_mgdl,availability counts
+FigS1,F,animal,M2,M2,glycosuria_mgdl,availability counts
+FigS1,G,animal,11A1,11A1,adipose_mass_g,plotted measurement
+FigS1,G,animal,11A2,11A2,adipose_mass_g,plotted measurement
+FigS1,G,animal,2A1,2A1,adipose_mass_g,plotted measurement
+FigS1,G,animal,2A2,2A2,adipose_mass_g,plotted measurement
+FigS1,G,animal,2B3,2B3,adipose_mass_g,plotted measurement
+FigS1,G,animal,3B1,3B1,adipose_mass_g,plotted measurement
+FigS1,G,animal,3B2,3B2,adipose_mass_g,plotted measurement
+FigS1,G,animal,3B3,3B3,adipose_mass_g,plotted measurement
+FigS1,G,animal,3C1,3C1,adipose_mass_g,plotted measurement
+FigS1,G,animal,3C2,3C2,adipose_mass_g,plotted measurement
+FigS1,G,animal,3C3,3C3,adipose_mass_g,plotted measurement
+FigS1,G,animal,4B2,4B2,adipose_mass_g,plotted measurement
+FigS1,G,animal,4B3,4B3,adipose_mass_g,plotted measurement
+FigS1,G,animal,5A1,5A1,adipose_mass_g,plotted measurement
+FigS1,F,animal,11A1,11A1,adipose_mass_g,availability counts
+FigS1,F,animal,11A2,11A2,adipose_mass_g,availability counts
+FigS1,F,animal,2A1,2A1,adipose_mass_g,availability counts
+FigS1,F,animal,2A2,2A2,adipose_mass_g,availability counts
+FigS1,F,animal,2B3,2B3,adipose_mass_g,availability counts
+FigS1,F,animal,3B1,3B1,adipose_mass_g,availability counts
+FigS1,F,animal,3B2,3B2,adipose_mass_g,availability counts
+FigS1,F,animal,3B3,3B3,adipose_mass_g,availability counts
+FigS1,F,animal,3C1,3C1,adipose_mass_g,availability counts
+FigS1,F,animal,3C2,3C2,adipose_mass_g,availability counts
+FigS1,F,animal,3C3,3C3,adipose_mass_g,availability counts
+FigS1,F,animal,4B2,4B2,adipose_mass_g,availability counts
+FigS1,F,animal,4B3,4B3,adipose_mass_g,availability counts
+FigS1,F,animal,5A1,5A1,adipose_mass_g,availability counts
+FigS1,H,animal,11A1,11A1,insulin_ng_per_ml,plotted measurement
+FigS1,H,animal,1A2,1A2,insulin_ng_per_ml,plotted measurement
+FigS1,H,animal,1B1,1B1,insulin_ng_per_ml,plotted measurement
+FigS1,H,animal,1B2,1B2,insulin_ng_per_ml,plotted measurement
+FigS1,H,animal,1B3,1B3,insulin_ng_per_ml,plotted measurement
+FigS1,H,animal,2A1,2A1,insulin_ng_per_ml,plotted measurement
+FigS1,H,animal,2A2,2A2,insulin_ng_per_ml,plotted measurement
+FigS1,H,animal,2B1,2B1,insulin_ng_per_ml,plotted measurement
+FigS1,H,animal,2B2,2B2,insulin_ng_per_ml,plotted measurement
+FigS1,H,animal,2B3,2B3,insulin_ng_per_ml,plotted measurement
+FigS1,H,animal,3B1,3B1,insulin_ng_per_ml,plotted measurement
+FigS1,H,animal,3B2,3B2,insulin_ng_per_ml,plotted measurement
+FigS1,H,animal,3B3,3B3,insulin_ng_per_ml,plotted measurement
+FigS1,H,animal,3C1,3C1,insulin_ng_per_ml,plotted measurement
+FigS1,H,animal,3C2,3C2,insulin_ng_per_ml,plotted measurement
+FigS1,H,animal,3C3,3C3,insulin_ng_per_ml,plotted measurement
+FigS1,H,animal,4B2,4B2,insulin_ng_per_ml,plotted measurement
+FigS1,H,animal,4B3,4B3,insulin_ng_per_ml,plotted measurement
+FigS1,H,animal,5A1,5A1,insulin_ng_per_ml,plotted measurement
+FigS1,H,animal,5A2,5A2,insulin_ng_per_ml,plotted measurement
+FigS1,F,animal,11A1,11A1,insulin_ng_per_ml,availability counts
+FigS1,F,animal,1A2,1A2,insulin_ng_per_ml,availability counts
+FigS1,F,animal,1B1,1B1,insulin_ng_per_ml,availability counts
+FigS1,F,animal,1B2,1B2,insulin_ng_per_ml,availability counts
+FigS1,F,animal,1B3,1B3,insulin_ng_per_ml,availability counts
+FigS1,F,animal,2A1,2A1,insulin_ng_per_ml,availability counts
+FigS1,F,animal,2A2,2A2,insulin_ng_per_ml,availability counts
+FigS1,F,animal,2B1,2B1,insulin_ng_per_ml,availability counts
+FigS1,F,animal,2B2,2B2,insulin_ng_per_ml,availability counts
+FigS1,F,animal,2B3,2B3,insulin_ng_per_ml,availability counts
+FigS1,F,animal,3B1,3B1,insulin_ng_per_ml,availability counts
+FigS1,F,animal,3B2,3B2,insulin_ng_per_ml,availability counts
+FigS1,F,animal,3B3,3B3,insulin_ng_per_ml,availability counts
+FigS1,F,animal,3C1,3C1,insulin_ng_per_ml,availability counts
+FigS1,F,animal,3C2,3C2,insulin_ng_per_ml,availability counts
+FigS1,F,animal,3C3,3C3,insulin_ng_per_ml,availability counts
+FigS1,F,animal,4B2,4B2,insulin_ng_per_ml,availability counts
+FigS1,F,animal,4B3,4B3,insulin_ng_per_ml,availability counts
+FigS1,F,animal,5A1,5A1,insulin_ng_per_ml,availability counts
+FigS1,F,animal,5A2,5A2,insulin_ng_per_ml,availability counts
+Fig1,J,cage,1A,,food_mean,plotted cage measurement
+Fig1,K,cage,1A,,water_mean,plotted cage measurement
+Fig1,L,cage,1A,,relative intake,plotted cage measurement
+Fig1,J,cage,2B,,food_mean,plotted cage measurement
+Fig1,K,cage,2B,,water_mean,plotted cage measurement
+Fig1,L,cage,2B,,relative intake,plotted cage measurement
+Fig1,J,cage,3A,,food_mean,plotted cage measurement
+Fig1,K,cage,3A,,water_mean,plotted cage measurement
+Fig1,L,cage,3A,,relative intake,plotted cage measurement
+Fig1,J,cage,3C,,food_mean,plotted cage measurement
+Fig1,K,cage,3C,,water_mean,plotted cage measurement
+Fig1,L,cage,3C,,relative intake,plotted cage measurement
+Fig1,J,cage,5A,,food_mean,plotted cage measurement
+Fig1,K,cage,5A,,water_mean,plotted cage measurement
+Fig1,L,cage,5A,,relative intake,plotted cage measurement
+Fig1,J,cage,5B,,food_mean,plotted cage measurement
+Fig1,K,cage,5B,,water_mean,plotted cage measurement
+Fig1,L,cage,5B,,relative intake,plotted cage measurement
+Fig1,J,cage,1B,,food_mean,plotted cage measurement
+Fig1,K,cage,1B,,water_mean,plotted cage measurement
+Fig1,L,cage,1B,,relative intake,plotted cage measurement
+Fig1,J,cage,2A,,food_mean,plotted cage measurement
+Fig1,K,cage,2A,,water_mean,plotted cage measurement
+Fig1,L,cage,2A,,relative intake,plotted cage measurement
+Fig1,J,cage,3B,,food_mean,plotted cage measurement
+Fig1,K,cage,3B,,water_mean,plotted cage measurement
+Fig1,L,cage,3B,,relative intake,plotted cage measurement
+Fig1,J,cage,4B,,food_mean,plotted cage measurement
+Fig1,K,cage,4B,,water_mean,plotted cage measurement
+Fig1,L,cage,4B,,relative intake,plotted cage measurement
+Fig1,J,cage,6A,,food_mean,plotted cage measurement
+Fig1,K,cage,6A,,water_mean,plotted cage measurement
+Fig1,L,cage,6A,,relative intake,plotted cage measurement
+Fig1,J,cage,4A,,food_mean,plotted cage measurement
+Fig1,K,cage,4A,,water_mean,plotted cage measurement

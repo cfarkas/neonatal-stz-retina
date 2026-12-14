@@ -1,0 +1,8 @@
+animal_id,stage,strain,set_aside_reason,cholesterol_mgdl,triglycerides_mgdl,ldl_mgdl,hdl_mgdl,glycosuria_mgdl,adipose_mass_g,insulin_ng_per_ml
+2B4,DM,C57BL6,"excluded by the investigator, 2026-11-03; STZ without diabetes",104.04,31.41,130.93,46.88,,0.4,11.91
+4A3,DM1,C57BL6,one animal per analyte: cannot form a group,,18.85,75.72,75,,,20.57
+4B1,DM,C57BL6,"excluded by the investigator, 2026-11-03; female, STZ without diabetes",,,,,,0.2,25.72
+H4,STZ2m,C57BL6,"mixed type 2 model on a high-fat diet, not the same experiment",17.6,422.8,,,452,,
+H5,STZ2m,C57BL6,"mixed type 2 model on a high-fat diet, not the same experiment",29,71.9,,,458,,
+M3,DM1,C57BL6,one animal per analyte: cannot form a group,8.8,,,,12,,
+M5,STZ2m,C57BL6,"mixed type 2 model on a high-fat diet, not the same experiment",22.7,722.9,,,292,,

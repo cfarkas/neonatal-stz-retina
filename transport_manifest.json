@@ -1,0 +1,188 @@
+{
+  "record": 25198163,
+  "api": "https://zenodo.org/api/records/25198163",
+  "files": {
+    "README.txt": {
+      "bytes": 2413,
+      "sha256": "6b0834031bf62d1527a8651544d4b4b3fcd605b8475ea70d3bc6573ff70361c3"
+    },
+    "SHA256SUMS": {
+      "bytes": 2750,
+      "sha256": "8619c48b0a4f57d807c6223f8fa6007c764d46e6450cd65b003a3cf82d611eb8"
+    },
+    "microscopy_2A1_G1_OD.zip": {
+      "bytes": 1476453771,
+      "sha256": "8fa09b59dcef5a6b5229d74d89475be54b10c4891dd1f2823936a8637a8ebb18",
+      "unpacked_bytes": 3594817827,
+      "entries": 1
+    },
+    "microscopy_2A1_G1_OI.zip": {
+      "bytes": 695190966,
+      "sha256": "58a2ee4e6b4b51caac2ebe03c97aa9ced747538eff6a7d5236b01d1bdadc2fdb",
+      "unpacked_bytes": 1644180463,
+      "entries": 1
+    },
+    "microscopy_2A1_G8_OD.zip": {
+      "bytes": 673773197,
+      "sha256": "bdfb24456168b85474b63fe6c57835c47b64d98dcc1b67380d296d50d8ce3a9d",
+      "unpacked_bytes": 1938938727,
+      "entries": 1
+    },
+    "microscopy_2A1_G8_OI.zip": {
+      "bytes": 543196511,
+      "sha256": "ecb26a58db11419ab285e46a998a372cd0a1cede19c0d8d6f9ba75f5d4acdc71",
+      "unpacked_bytes": 1300087837,
+      "entries": 1
+    },
+    "microscopy_2A2_G1_OD.zip": {
+      "bytes": 270424486,
+      "sha256": "d0d792265ab3c3556cac2b61eec5b132c448ad7a1ae1a4cbc3e6cf481efa7920",
+      "unpacked_bytes": 671513647,
+      "entries": 1
+    },
+    "microscopy_2A2_G1_OI.zip": {
+      "bytes": 957049044,
+      "sha256": "6802ecda88f7f089b9a7343840d0c292f3904431b8d4f233a1196147f8d72d1c",
+      "unpacked_bytes": 2466945327,
+      "entries": 1
+    },
+    "microscopy_2A2_G8_OD_63X.zip": {
+      "bytes": 965267788,
+      "sha256": "d173afeedb25abcbdecdabf2f8906f54e941b7ea793617e4223f79812d5d3689",
+      "unpacked_bytes": 1849680509,
+      "entries": 1
+    },
+    "microscopy_2A2_G8_OI_63X.zip": {
+      "bytes": 831919613,
+      "sha256": "aea3924772f8c21862fae81bddc249f5ef1f4dbf9d048c0d52450727f4f62853",
+      "unpacked_bytes": 1856523045,
+      "entries": 1
+    },
+    "microscopy_3C2_G1_OD.zip": {
+      "bytes": 1066219590,
+      "sha256": "6e45be6caf02ca9ab37f909ef2a571c1c2e14c719adcc1d1a60a04a668af5027",
+      "unpacked_bytes": 2916469743,
+      "entries": 1
+    },
+    "microscopy_3C2_G1_OI.zip": {
+      "bytes": 1583451695,
+      "sha256": "fd3c092b9dc4718bf5abfb822e11b4601bb7cc7166f31c7b05d23b3308371051",
+      "unpacked_bytes": 3820211373,
+      "entries": 1
+    },
+    "microscopy_3C2_G8_OD_63X.zip": {
+      "bytes": 908881742,
+      "sha256": "583ee6e32724dba3b4a55fe46c21ba7a24fcea445a3253caebb6d1d4f9e50a65",
+      "unpacked_bytes": 1868282405,
+      "entries": 1
+    },
+    "microscopy_3C2_G8_OI_63X.zip": {
+      "bytes": 902704345,
+      "sha256": "70033cdec14458de9da590bd71c027d5af517e1b1a8b66d2a373340ba95fc935",
+      "unpacked_bytes": 1850882083,
+      "entries": 1
+    },
+    "microscopy_4A1_G1_OD.zip": {
+      "bytes": 662006945,
+      "sha256": "558054c9c5831e85575437026055664af250bcfba6789d299eff9ede70d7351c",
+      "unpacked_bytes": 1309956663,
+      "entries": 1
+    },
+    "microscopy_4A1_G1_OI.zip": {
+      "bytes": 572531170,
+      "sha256": "1609e226406abd05906d3753ee711d16014c57a20293d7aeac2a7b12bb6c98ae",
+      "unpacked_bytes": 1309006857,
+      "entries": 1
+    },
+    "microscopy_4A1_G8_OD_63X.zip": {
+      "bytes": 647888615,
+      "sha256": "15dd45fa808c0d3fd3c089849cbcdca9eceb5625b5473dc0707cc9043931bcb2",
+      "unpacked_bytes": 1868291345,
+      "entries": 1
+    },
+    "microscopy_4A1_G8_OI_63X.zip": {
+      "bytes": 773719121,
+      "sha256": "38c854e773a898eb66e3cb6c5b889205beeb0a16fece11d776018aede27ff6c0",
+      "unpacked_bytes": 1861417769,
+      "entries": 1
+    },
+    "microscopy_4A3_G1_OD.zip": {
+      "bytes": 792968458,
+      "sha256": "b1a1df52957a78412564875246dbfb416f8a6a520e2e928f58a1addfbaf611ec",
+      "unpacked_bytes": 2055816977,
+      "entries": 1
+    },
+    "microscopy_4A3_G1_OI.zip": {
+      "bytes": 334799830,
+      "sha256": "dcf99ce7c35673afb540da4b1c95a6dfc9db9a83cffc20912da13ac39cd9ba9f",
+      "unpacked_bytes": 1006819865,
+      "entries": 1
+    },
+    "microscopy_4A3_G8_OD_63X.zip": {
+      "bytes": 729331791,
+      "sha256": "fe60791d6b1a6208141f3c1a25e1ec59c9b3e10afe55f6d43951be2f2fb601a4",
+      "unpacked_bytes": 1867648829,
+      "entries": 1
+    },
+    "microscopy_4A3_G8_OI_63X.zip": {
+      "bytes": 429130022,
+      "sha256": "086e2d35c189f3fdbb572b7309b7bc163014a00b9d9b798c088cd6e0e11336c9",
+      "unpacked_bytes": 973072235,
+      "entries": 1
+    },
+    "microscopy_5B2_G1_OI.zip": {
+      "bytes": 191044631,
+      "sha256": "577132508b2faad421bcd4c3c418ed053a97474f501d9418b1d6661b0d00aac5",
+      "unpacked_bytes": 335720037,
+      "entries": 1
+    },
+    "microscopy_5B2_G8_OD_63X.zip": {
+      "bytes": 981228342,
+      "sha256": "c6c0469af31107a904bfe3fc4dba78c420700fd8f0f81e12ee9f7708ac283faa",
+      "unpacked_bytes": 1865790031,
+      "entries": 1
+    },
+    "microscopy_5B2_G8_OI_63X.zip": {
+      "bytes": 972996027,
+      "sha256": "97e0e7fe5de30af3a85ad85a0ebb823e158c8bfdaa3630ed5b363b718f5065e4",
+      "unpacked_bytes": 1860833797,
+      "entries": 1
+    },
+    "microscopy_DM1_G1_OD.zip": {
+      "bytes": 1680575773,
+      "sha256": "47257d3e683e258d91ffe0c0494ab187219ae75c7a32e2df0a1649b42048e769",
+      "unpacked_bytes": 3924685705,
+      "entries": 1
+    },
+    "microscopy_DM1_G1_OI.zip": {
+      "bytes": 886084564,
+      "sha256": "5de8d5ddabb5954a928650388c46e3def9f80755be88d931adfccf6fbc0933fd",
+      "unpacked_bytes": 2535753407,
+      "entries": 1
+    },
+    "microscopy_M3_G8_OD_63X.zip": {
+      "bytes": 974997961,
+      "sha256": "fe07fc1be7616ccf6972bfa26172710278bb6775d8477f3cfc7212e1deccd16d",
+      "unpacked_bytes": 1867049787,
+      "entries": 1
+    },
+    "microscopy_M3_G8_OI_63X.zip": {
+      "bytes": 830144561,
+      "sha256": "c9c4b2c1a8fca8629f5e34cb14d94953a9ad07e47816af25d9a38e143d7fe0bd",
+      "unpacked_bytes": 1861462589,
+      "entries": 1
+    },
+    "retina_analysis.zip": {
+      "bytes": 333536,
+      "sha256": "bf242228c265eeaf58b9c6fd33fe2a3ec4f4958e654e25662414b1fe77a9690f",
+      "unpacked_bytes": 1288540,
+      "entries": 76
+    },
+    "retina_inputs.zip": {
+      "bytes": 1017754,
+      "sha256": "09e2af4b02843745016afa65744ddb02945e77c173d17e3c17c385a52af8f59a",
+      "unpacked_bytes": 83149834,
+      "entries": 97
+    }
+  }
+}

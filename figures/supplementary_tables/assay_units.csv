@@ -1,0 +1,13 @@
+endpoint,displayed_unit,source_table,verification
+adipose_mass_g,g,ADIPOSE_TISSUE.csv,source header
+insulin_ng_per_ml,ng/mL,INSULIN1.csv,"confirmed against thesis ELISA methods, 2026-11-27. Raw header has no unit"
+catalase_activity,mU/mg protein,CATALASE.csv,confirmed by the investigator 2026-11-03; raw header has no unit
+tbars_nmol_per_mg,nmol/mg protein,TBARS.csv,source header
+cholesterol_mgdl,mg/dL,LIPID_PROFILE.csv,prior analysis label; header does not encode units
+triglycerides_mgdl,mg/dL,LIPID_PROFILE.csv,prior analysis label; header does not encode units
+ldl_mgdl,mg/dL,LIPID_PROFILE.csv,prior analysis label; header does not encode units
+hdl_mgdl,mg/dL,LIPID_PROFILE.csv,prior analysis label; header does not encode units
+glycosuria_mgdl,mg/dL,LIPID_PROFILE.csv,prior analysis label; header does not encode units
+glut8_area,fraction,Figure_2_laminar_sections.csv,computed GLUT8-positive area / section tissue area; unitless
+atpase_area,fraction,Figure_2_laminar_sections.csv,computed ATPase-positive area / section tissue area; unitless
+gfap_area,fraction,Figure_2_laminar_sections.csv,computed GFAP-positive area / section tissue area; unitless

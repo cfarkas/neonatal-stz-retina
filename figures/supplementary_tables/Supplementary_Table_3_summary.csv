@@ -1,0 +1,3 @@
+kind,unit,cages_with_any_record,cages_with_complete_baseline,control_cages_complete,stz_cages_complete,hfd_cells_filled,hfd_cells_possible,hfd_timepoints_complete,cages_with_hfd_data,control_cages_with_hfd_data,testable,reason
+food,g/mouse/day,16,10,5,5,26,112,0,6,1,False,the high-fat-diet window has too few control cages for any test
+water,mL/mouse/day,16,10,5,5,25,112,0,7,2,False,the high-fat-diet window has too few control cages for any test

@@ -1,0 +1,17 @@
+cage_id,MODEL,cage_animals,cage_stage_detail,cage_stage,cage_stage_source,food_mean,food_rounds,water_mean,water_rounds,age_first_days,age_last_days,stage_label,drawn,in_contrast,reason
+1A,CTR_H_1,1A1;1A2,CONTROL,CONTROL,DATA_BASE.csv: every animal in the cage,2.82375,16,3.88588,17,32,112,Control,True,True,
+2B,CTR_H_2,2B1;2B2;2B3;2B4,CONTROL;DM,CONTROL,"assigned by the investigator, 2026-11-03",2.53889,18,3.65579,19,32,122,Control,True,True,
+3A,CTR_H_3,3A,CONTROL,CONTROL,DATA_BASE.csv: every animal in the cage,3.46,11,4.78818,11,31,81,Control,True,True,
+3C,CTR_M_3,3C1;3C2;3C3,CONTROL;DM,CONTROL,"assigned by the investigator, 2026-11-03",3.60278,18,4.055,18,31,121,Control,True,True,
+5A,CTR_M_4,5A1;5A2,CONTROL,CONTROL,DATA_BASE.csv: every animal in the cage,3.29524,21,4.22762,21,32,132,Control,True,True,
+5B,CTR_H_4,5B1;5B2;5B3;5B4,CONTROL,CONTROL,DATA_BASE.csv: every animal in the cage,2.4695,20,3.3225,20,32,132,Control,True,True,
+1B,DM_M_11,1B1;1B2;1B3,DM,DM,DATA_BASE.csv: every animal in the cage,3.78933,15,5.99875,16,32,112,DM2,True,True,
+2A,DM_M_1,2A1;2A2,DM,DM,DATA_BASE.csv: every animal in the cage,4.04133,15,5.41375,16,32,107,DM2,True,True,
+3B,DM_M_2,3B1;3B2;3B3,DM,DM,DATA_BASE.csv: every animal in the cage,4.18467,15,9.712,15,31,101,DM2,True,True,
+4B,DM_H_1,4B1;4B2;4B3,DM,DM,DATA_BASE.csv: every animal in the cage,3.83438,16,5.465,18,32,122,DM2,True,True,
+6A,DM_H123,H1;H2;H3,DM,DM,DATA_BASE.csv: every animal in the cage,3.91875,8,13.8658,12,48,103,DM2,True,True,
+4A,DM_M_3,4A1;4A2;4A3,DM1,DM1,DATA_BASE.csv: every animal in the cage,6.43533,15,18.832,15,32,102,DM1,True,False,"the only DM1 cage: drawn, not tested"
+11A,CTR_H_11,11A1;11A2,CONTROL,CONTROL,DATA_BASE.csv: every animal in the cage,,0,,0,,,Control,False,False,no standard-chow round on the age axis
+6B,DM_M123,M1;M2;M3;M4,DM;DM1,MIXED,"assigned by the investigator, 2026-11-03",3.158,5,6.985,8,48,83,Mixed cage,False,False,holds DM2 and DM1 animals and was not assigned one stage
+7A,DM_H45,H4;H5,STZ2m,STZ2m,DATA_BASE.csv: every animal in the cage,3.9675,4,5.67,6,42,67,STZ2m,False,False,"STZ2m cage, a high-fat mixed type 2 model"
+7B,DM_M45,M5,STZ2m,STZ2m,DATA_BASE.csv: every animal in the cage,5.29222,9,9.295,10,42,87,STZ2m,False,False,"STZ2m cage, a high-fat mixed type 2 model"

@@ -1,0 +1,15 @@
+analyte,analyte_label,grouping,n_total,cells,smallest_cell,interpretable
+cholesterol_mgdl,Total cholesterol (mg/dL),"stage, Control vs DM2",20,CONTROL 9;DM 11,9,True
+cholesterol_mgdl,Total cholesterol (mg/dL),stage x sex,20,Control Female 6;Control Male 3;DM2 Female 3;DM2 Male 8,3,True
+triglycerides_mgdl,Triglycerides (mg/dL),"stage, Control vs DM2",16,CONTROL 6;DM 10,6,True
+triglycerides_mgdl,Triglycerides (mg/dL),stage x sex,16,Control Female 3;Control Male 3;DM2 Female 3;DM2 Male 7,3,True
+ldl_mgdl,LDL cholesterol (mg/dL),"stage, Control vs DM2",14,CONTROL 8;DM 6,6,True
+ldl_mgdl,LDL cholesterol (mg/dL),stage x sex,14,Control Female 5;Control Male 3;DM2 Female 0;DM2 Male 6,0,False
+hdl_mgdl,HDL cholesterol (mg/dL),"stage, Control vs DM2",12,CONTROL 6;DM 6,6,True
+hdl_mgdl,HDL cholesterol (mg/dL),stage x sex,12,Control Female 3;Control Male 3;DM2 Female 0;DM2 Male 6,0,False
+glycosuria_mgdl,Glycosuria (mg/dL),"stage, Control vs DM2",21,CONTROL 10;DM 11,10,True
+glycosuria_mgdl,Glycosuria (mg/dL),stage x sex,21,Control Female 9;Control Male 1;DM2 Female 3;DM2 Male 8,1,False
+adipose_mass_g,Visceral fat mass (g),"stage, Control vs DM2",14,CONTROL 6;DM 8,6,True
+adipose_mass_g,Visceral fat mass (g),stage x sex,14,Control Female 3;Control Male 3;DM2 Female 2;DM2 Male 6,2,False
+insulin_ng_per_ml,Serum insulin (ng/mL),"stage, Control vs DM2",20,CONTROL 9;DM 11,9,True
+insulin_ng_per_ml,Serum insulin (ng/mL),stage x sex,20,Control Female 5;Control Male 4;DM2 Female 2;DM2 Male 9,2,False

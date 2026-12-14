@@ -1,0 +1,5 @@
+reason,n_animals,animals,where_reported
+"assay-only control; no weight, fasting-glucose or IPGTT measurements",3,CTRERF1;CTRERF2;CTRERM,Excluded from primary comparisons. See Figure_1_cohort.csv for eligibility.
+"excluded by the investigator, 2026-10-30; STZ2m arm, no diabetes",3,H4;H5;M5,Excluded from primary comparisons. See Figure_1_cohort.csv for eligibility.
+"excluded by the investigator, 2026-11-03; STZ without diabetes",1,2B4,Included in Figure 1I and induction tests only. Cage averages retain all occupants.
+"excluded by the investigator, 2026-11-03; female, STZ without diabetes",1,4B1,Included in Figure 1I and induction tests only. Cage averages retain all occupants.

@@ -1,0 +1,57 @@
+kind,timepoint,day,window,cages_recorded,cages_possible,percent_recorded,complete
+food,T1,1,baseline,15,16,93.8,False
+food,T10,10,baseline,11,16,68.8,False
+food,T11,11,baseline,11,16,68.8,False
+food,T12,12,baseline,10,16,62.5,False
+food,T13,13,baseline,10,16,62.5,False
+food,T14,14,baseline,10,16,62.5,False
+food,T15,15,late standard chow,8,16,50,False
+food,T15HFD,15,high-fat diet,4,16,25,False
+food,T16,16,late standard chow,6,16,37.5,False
+food,T16HFD,16,high-fat diet,5,16,31.2,False
+food,T17,17,late standard chow,5,16,31.2,False
+food,T17HFD,17,high-fat diet,6,16,37.5,False
+food,T18,18,late standard chow,4,16,25,False
+food,T18HFD,18,high-fat diet,4,16,25,False
+food,T19,19,late standard chow,2,16,12.5,False
+food,T19HFD,19,high-fat diet,4,16,25,False
+food,T2,2,baseline,15,16,93.8,False
+food,T20,20,late standard chow,2,16,12.5,False
+food,T20HFD,20,high-fat diet,3,16,18.8,False
+food,T21,21,late standard chow,2,16,12.5,False
+food,T21HFD,21,high-fat diet,0,16,0,False
+food,T3,3,baseline,15,16,93.8,False
+food,T4,4,baseline,15,16,93.8,False
+food,T5,5,baseline,14,16,87.5,False
+food,T6,6,baseline,13,16,81.2,False
+food,T7,7,baseline,13,16,81.2,False
+food,T8,8,baseline,13,16,81.2,False
+food,T9,9,baseline,12,16,75,False
+water,T1,1,baseline,15,16,93.8,False
+water,T10,10,baseline,13,16,81.2,False
+water,T11,11,baseline,12,16,75,False
+water,T12,12,baseline,11,16,68.8,False
+water,T13,13,baseline,10,16,62.5,False
+water,T14,14,baseline,10,16,62.5,False
+water,T15,15,late standard chow,10,16,62.5,False
+water,T15HFD,15,high-fat diet,3,16,18.8,False
+water,T16,16,late standard chow,7,16,43.8,False
+water,T16HFD,16,high-fat diet,5,16,31.2,False
+water,T17,17,late standard chow,5,16,31.2,False
+water,T17HFD,17,high-fat diet,5,16,31.2,False
+water,T18,18,late standard chow,5,16,31.2,False
+water,T18HFD,18,high-fat diet,3,16,18.8,False
+water,T19,19,late standard chow,4,16,25,False
+water,T19HFD,19,high-fat diet,4,16,25,False
+water,T2,2,baseline,15,16,93.8,False
+water,T20,20,late standard chow,2,16,12.5,False
+water,T20HFD,20,high-fat diet,4,16,25,False
+water,T21,21,late standard chow,2,16,12.5,False
+water,T21HFD,21,high-fat diet,1,16,6.2,False
+water,T3,3,baseline,15,16,93.8,False
+water,T4,4,baseline,15,16,93.8,False
+water,T5,5,baseline,15,16,93.8,False
+water,T6,6,baseline,15,16,93.8,False
+water,T7,7,baseline,14,16,87.5,False
+water,T8,8,baseline,14,16,87.5,False
+water,T9,9,baseline,13,16,81.2,False

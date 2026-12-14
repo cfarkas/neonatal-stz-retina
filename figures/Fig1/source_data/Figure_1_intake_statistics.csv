@@ -1,0 +1,3 @@
+n1,n2,median1,median2,U,p,method,cliffs_delta,hedges_g,min_attainable_p,endpoint,stratum,group1,group2,test,p_holm,family,family_size,unit,cages,multiplicity_family,raw_p,adjusted_p,adjustment
+6,5,3.05949,3.91875,0,0.004329,exact,-1,-2.23117,0.004329,food_intake,"cage level, standard chow",CONTROL,DM,Mann-Whitney U (two-sided),0.00865801,intake by stage,2,g/mouse/day,"Control 1A,2B,3A,3C,5A,5B;DM2 1B,2A,3B,4B,6A",Holm across food and water,0.004329,0.00865801,p_holm
+6,5,3.97044,5.99875,0,0.004329,exact,-1,-1.50774,0.004329,water_intake,"cage level, standard chow",CONTROL,DM,Mann-Whitney U (two-sided),0.00865801,intake by stage,2,mL/mouse/day,"Control 1A,2B,3A,3C,5A,5B;DM2 1B,2A,3B,4B,6A",Holm across food and water,0.004329,0.00865801,p_holm

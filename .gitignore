@@ -1,0 +1,15 @@
+/Paper/
+/TableRun/
+/downloads/
+/logs/
+/.environment*/
+/.env*
+/.venv*/
+__pycache__/
+*.py[cod]
+*.log
+*.partial
+*.lif
+*.czi
+*.zip
+.DS_Store

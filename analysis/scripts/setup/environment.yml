@@ -1,0 +1,7 @@
+name: retina_dm_repro
+channels:
+  - conda-forge
+dependencies:
+  - python=3.10
+  - poppler
+  - pip

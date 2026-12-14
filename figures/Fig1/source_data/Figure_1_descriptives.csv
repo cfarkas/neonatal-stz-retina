@@ -1,0 +1,29 @@
+family,endpoint,endpoint_label,cohort,group_sex,n,mean,sd,median,q1,q3,minimum,maximum,sem
+mass,weight_gain_g,Total body-weight gain (g),as assigned,Control Female,12,3.05833,2.47624,3.35,1.925,4.4,-2,7.4,0.714828
+mass,weight_gain_g,Total body-weight gain (g),as assigned,Control Male,4,3.825,1.68795,3.5,2.6,4.725,2.3,6,0.843974
+mass,weight_gain_g,Total body-weight gain (g),as assigned,STZ Female,5,6.08,2.23316,6.2,4.6,7.3,3.3,9,0.998699
+mass,weight_gain_g,Total body-weight gain (g),as assigned,STZ Male,15,6.16,6.73984,3.3,2.05,7.05,-0.1,22.5,1.74022
+mass,growth_rate_g_per_day,Growth rate (g/day),as assigned,Control Female,11,0.0326629,0.0333269,0.0437318,0.0257609,0.0526101,-0.0442214,0.0644396,0.0100484
+mass,growth_rate_g_per_day,Growth rate (g/day),as assigned,Control Male,4,0.0526538,0.0175424,0.0462906,0.0418128,0.0571316,0.0398883,0.0781457,0.00877121
+mass,growth_rate_g_per_day,Growth rate (g/day),as assigned,STZ Female,5,0.0579753,0.0165741,0.0639612,0.0522103,0.0656696,0.0323474,0.0756882,0.00741217
+mass,growth_rate_g_per_day,Growth rate (g/day),as assigned,STZ Male,14,0.0741461,0.0586195,0.0597548,0.0383473,0.092627,-0.00268041,0.204815,0.0156667
+glycaemia,glycaemia_peak_mgdl,Peak fasting glucose (mg/dL),as assigned,Control Female,12,187,35.9064,178.5,171.75,195.25,136,254,10.3653
+glycaemia,glycaemia_peak_mgdl,Peak fasting glucose (mg/dL),as assigned,Control Male,4,176.75,14.5688,178.5,168,187.25,159,191,7.2844
+glycaemia,glycaemia_peak_mgdl,Peak fasting glucose (mg/dL),as assigned,STZ Female,5,464,66.1098,467,426,490,381,556,29.5652
+glycaemia,glycaemia_peak_mgdl,Peak fasting glucose (mg/dL),as assigned,STZ Male,15,451.6,115.797,462,351,553,276,600,29.8987
+glycaemia,final_auc_0_60,IPGTT AUC 0-60 min (mg/dL x min),as assigned,Control Female,12,10057.5,2096.81,9843.75,8300.62,11176.9,7800,14767.5,605.297
+glycaemia,final_auc_0_60,IPGTT AUC 0-60 min (mg/dL x min),as assigned,Control Male,4,15423.8,5173.27,13451.2,12995.6,15879.4,11707.5,23085,2586.63
+glycaemia,final_auc_0_60,IPGTT AUC 0-60 min (mg/dL x min),as assigned,STZ Female,5,31491,5266.39,33720,32085,34515,22267.5,34867.5,2355.2
+glycaemia,final_auc_0_60,IPGTT AUC 0-60 min (mg/dL x min),as assigned,STZ Male,15,28289.5,8481.45,33615,22882.5,34927.5,13237.5,36000,2189.9
+glycaemia,final_auci_0_60,IPGTT incremental AUC 0-60 min (mg/dL x min),as assigned,Control Female,12,2177.5,1743.59,1788.75,1014.38,2846.25,15,5235,503.332
+glycaemia,final_auci_0_60,IPGTT incremental AUC 0-60 min (mg/dL x min),as assigned,Control Male,4,5283.75,4490.59,3551.25,2900.62,5934.38,2107.5,11925,2245.3
+glycaemia,final_auci_0_60,IPGTT incremental AUC 0-60 min (mg/dL x min),as assigned,STZ Female,5,10803,8183.11,10395,7927.5,12367.5,360,22965,3659.6
+glycaemia,final_auci_0_60,IPGTT incremental AUC 0-60 min (mg/dL x min),as assigned,STZ Male,15,6477.5,4108.14,6772.5,3986.25,9453.75,-1260,12982.5,1060.72
+intake,food_baseline,,cage level,Control Female,4,2.87482,0.440551,2.77393,2.56053,3.08822,2.49143,3.46,0.220275
+intake,food_baseline,,cage level,Control Male,2,3.29571,0.180814,3.29571,3.23179,3.35964,3.16786,3.42357,0.127855
+intake,food_baseline,,cage level,STZ Female,3,3.94042,0.0248223,3.935,3.92687,3.95125,3.91875,3.9675,0.0143312
+intake,food_baseline,,cage level,STZ Male,6,4.54587,1.19714,4.185,3.94125,5.05827,3.158,6.53786,0.488732
+intake,water_baseline,,cage level,Control Female,4,3.97847,0.558303,3.77321,3.62429,4.1274,3.57929,4.78818,0.279151
+intake,water_baseline,,cage level,Control Male,2,4.17393,0.136875,4.17393,4.12553,4.22232,4.07714,4.27071,0.096785
+intake,water_baseline,,cage level,STZ Female,3,8.43003,4.7077,5.75429,5.71214,9.81005,5.67,13.8658,2.71799
+intake,water_baseline,,cage level,STZ Male,6,9.43988,5.09213,8.14,6.23286,9.59232,5.46071,19.225,2.07885

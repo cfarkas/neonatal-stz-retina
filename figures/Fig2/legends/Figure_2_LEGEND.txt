@@ -1,0 +1,10 @@
+Figure 2. Thickness and fluorescence profiles across five retinal layers.
+
+(A) Saline-treated left eyes (Control 3C2, DM1 4A1, DM2 2A2). DAPI with layer boundaries, GFAP, Na⁺/K⁺-ATPase and GLUT1 come from one section per eye. GLUT8 comes from a second section. The vitreous is at the top. Each column uses one display range. Scale bars represent 50 µm.
+(B) Thickness from the ganglion cell layer (GCL) to the outer edge of the outer nuclear layer (ONL). Each point represents one mouse. Mean ± SD in µm (Control 154.2 ± 25.8, DM1 127.4 ± 53.3, DM2 159.4 ± 1.6). Exact Kruskal–Wallis p = 0.933, minimum 0.067.
+(C–F) Each layer spans ten bins. We normalised each section’s profile before averaging within animal. Thin lines show mice and thick lines show group means. Percentages compare the fraction outside the GCL in pooled DM1 and DM2 mice with controls. GFAP location alone cannot identify the cell type. The GLUT8 section from 2A1 had a different laser setting and contributed to profiles but was omitted from A. The 4A3 GLUT1 map was incomplete and the reviewer excluded the 5B2 GLUT8 section.
+Exact two-sided Mann–Whitney tests. Counts give controls followed by pooled DM1 and DM2 mice. Holm adjustment includes DAPI. These comparisons are descriptive.
+(C) GFAP −43%, n = 2 vs 4, p = 0.53, Holm = 1.00.
+(D) Na⁺/K⁺-ATPase −6%, n = 2 vs 4, p = 0.13, Holm = 0.67.
+(E) GLUT1 −5%, n = 2 vs 3, p = 0.80, Holm = 1.00.
+(F) GLUT8 +2%, n = 1 vs 4, p = 0.80, Holm = 1.00.
