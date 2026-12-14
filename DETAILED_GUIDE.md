@@ -26,6 +26,18 @@ authorised owners testing a completed unpublished draft, using a private
 credential file outside the repository. Public runs need no credential.
 Never commit a token.
 
+For authors with access to the unpublished deposit, set
+`ZENODO_TOKEN_FILE` to the path of a private local token file, then run
+
+```bash
+python3 reproduce.py --draft --prepare-only
+python3 reproduce.py --draft --workers 2 --with-manuscript
+```
+
+The downloader checks the draft identifier and file list before requesting
+the archives. The credential is used only for authenticated requests to
+the Zenodo API. The draft remains unpublished.
+
 To use a pre-downloaded release and existing Python environment without
 network access, run
 

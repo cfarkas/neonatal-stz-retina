@@ -10,8 +10,10 @@ distribution of four fluorescent markers.
 statistics, redraws every figure and generates the source workbooks using
 the tables and six example projections in this repository. The raw-data
 build additionally reads 27 original Leica acquisitions and the physiology
-tables. The Zenodo record is a draft. The raw-data build currently requires
-a complete local copy of the release archives.
+tables. All 31 files were uploaded and verified in Zenodo draft 25198163
+on 14 December 2026. The record is unpublished for author review.
+For now the raw build requires a local copy of the release or
+[authorised access to the draft](DETAILED_GUIDE.md#download-and-verify).
 
 ## Rebuild all figures from the included measurements
 
@@ -66,6 +68,15 @@ download recovery and how to supply an existing Python environment.
 The raw build writes to `Paper/`. It checks the original images, processes
 the saved layer maps, recalculates all three figures and exports supplementary
 tables. Run logs and the file comparison report are in `logs/build-*/`.
+
+## Verification
+
+A clean build from the release archives matched all 41 reference tables.
+An anonymous clone reran the statistics and reproduced all 110 public
+figure, panel, legend and source files byte for byte. The public repository
+uses a generic reviewer label in one CSV. The numerical data are unchanged.
+[GitHub Actions](https://github.com/cfarkas/neonatal-stz-retina/actions/workflows/reproduce.yml)
+repeats the measurement-based build.
 
 ## What the data support
 
