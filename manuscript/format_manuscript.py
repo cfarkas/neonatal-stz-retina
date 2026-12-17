@@ -98,6 +98,14 @@ for p in doc.paragraphs:
         for run in p.runs:
             run.font.size = Pt(11)
 
+# Keep each author's given and family names together on the title page.
+byline = doc.paragraphs[1]
+byline.paragraph_format.keep_together = True
+for run in byline.runs:
+    run.text = run.text.replace(" ", "\u00a0").replace(",\u00a0", ", ").replace(
+        "\u00a0and\u00a0", " and "
+    )
+
 title = doc.paragraphs[0]
 title.paragraph_format.space_after = Pt(6)
 title.paragraph_format.space_before = Pt(0)

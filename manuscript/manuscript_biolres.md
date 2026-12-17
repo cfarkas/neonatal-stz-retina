@@ -6,7 +6,7 @@ Matías A. Carrillo-Muñoz¹, Roberto Elizondo-Vega², Antonia Recabal², Marcel
 
 ² Departamento de Biología Celular, Facultad de Ciencias Biológicas, Universidad de Concepción, Concepción 4030000, Chile
 
-³ Second affiliation for Rocío Belén Casas pending confirmation.
+³ Facultad de Medicina, Universidad de Concepción, Concepción 4030000, Chile (provisional)
 
 \* Correspondence to Carlos Farkas (<cfarkas@ucsc.cl>) and Lorena Mardones (<lmardones@ucsc.cl>).
 

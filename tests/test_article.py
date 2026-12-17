@@ -23,7 +23,7 @@ class ResearchArticle(unittest.TestCase):
         with ZipFile(ARTICLE / "Manuscript_BiolRes.docx") as z:
             doc = ET.fromstring(z.read("word/document.xml"))
             pars = ["".join(t.text or "" for t in p.iter(W + "t")) for p in doc.iter(W + "p")]
-        for byline in (source_byline, pars[1]):
+        for byline in (source_byline, pars[1].replace("\u00a0", " ")):
             indices = [byline.index(name) for name in authors]
             self.assertEqual(indices, sorted(indices))
             self.assertEqual(byline.count("*"), 2)
