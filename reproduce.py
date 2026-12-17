@@ -144,13 +144,18 @@ def reports(work):
             *sorted((TABLES / name / "legends").glob("*")),
             *sorted((TABLES / name / "source_data").glob("*.csv")),
         ]
-        match = 0
+        different = []
         for ref in outputs:
             generated = work / ref.relative_to(TABLES)
             if not generated.is_file():
                 raise ValueError(f"Missing output {generated}")
-            match += digest(ref) == digest(generated)
-        counts[name] = {"expected": len(outputs), "byte_identical": match}
+            if digest(ref) != digest(generated):
+                different.append(ref.relative_to(TABLES).as_posix())
+        counts[name] = {
+            "expected": len(outputs),
+            "byte_identical": len(outputs) - len(different),
+            "different_files": different,
+        }
     return counts
 
 
@@ -213,8 +218,10 @@ def main():
             "pdftotext", path=str(py.parent) + os.pathsep + os.environ["PATH"]
         ) and (py.exists() or not shutil.which("conda")):
             raise ValueError("Install Poppler (pdftotext). See SETUP.md")
-        if args.with_manuscript and not (shutil.which("pandoc") and shutil.which("libreoffice")):
-            raise ValueError("Install Pandoc and LibreOffice for the manuscript.")
+        if args.with_manuscript:
+            for tool in ("pandoc", "libreoffice", "pdfunite"):
+                if not shutil.which(tool):
+                    raise ValueError(f"Missing manuscript dependency {tool}. See SETUP.md")
         print(
             "Local prerequisites and reference inputs checked. Zenodo availability was not tested."
         )
@@ -279,7 +286,9 @@ def main():
             BASE / "manuscript",
             work / "manuscript",
             dirs_exist_ok=True,
-            ignore=shutil.ignore_patterns("*.docx.bak", "Manuscript_BiolRes.*"),
+            ignore=shutil.ignore_patterns(
+                "*.docx.bak", "Manuscript_BiolRes.*", "*.pdf", "*.zip", "__pycache__"
+            ),
         )
         run([work / "manuscript/build.sh"], logs / "manuscript.log", work)
     report = {

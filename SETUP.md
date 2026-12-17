@@ -48,7 +48,10 @@ python3 reproduce.py --from-tables --with-manuscript
 ```
 
 The editable source is [manuscript_biolres.md](manuscript/manuscript_biolres.md).
-The workflow formats this source as DOCX and PDF. It recalculates the
+The workflow formats this source as DOCX and PDF. It also produces
+`Biological_Research.zip` with the editable manuscript, two figure PDFs
+and the supplement, plus `Retina_complete.pdf` with all pages in reading
+order. The reading copy uses `pdfunite` from Poppler. It recalculates the
 reported quantities in [Manuscript_checks.csv](figures/supplementary_tables/Manuscript_checks.csv).
 Changing an analysis does not rewrite the scientific prose or the references.
 

@@ -4,7 +4,9 @@ Use the links below to open a master, individual panels, legends and numerical i
 
 ## Figure 1 · Glucose, growth and cage intake
 
-A shows the injection, eye drops, weaning, planned assessments and tissue collection by age. Each ochre strip starts at the first high-fat food record in one DM2 cage. B–D cover growth, E–I cover glucose and J–L cover food and water.
+A shows STZ exposure, eye drops, weaning, planned assessments and tissue collection by age. The eye assignments apply to the six mice in Figure 2. Each received saline in the left eye and 6% trehalose in the right. Each ochre strip starts at the first high-fat food record in one DM2 cage. B–D cover growth, E–I cover glucose and J–L cover food and water.
+
+J and K omit days 97 and 102 for cage 4A because its last recorded endpoint was day 96. This cage contributes only to the descriptive DM1 series. The control and DM2 medians are unchanged.
 
 [English PDF](figures/Fig1/Figure_1.pdf) · [PNG](figures/Fig1/Figure_1.png) · [Spanish PDF](figures/Fig1/Figure_1_spanish.pdf) · [PNG](figures/Fig1/Figure_1_spanish.png)
 
@@ -24,7 +26,7 @@ A shows the six example projections. B gives the GCL–ONL span. C–F show GFAP
 
 ## Figure S1 · Terminal assays
 
-A–E show lipid and urinary glucose results. F gives sample sizes. G and H show gonadal fat mass and insulin.
+A–E show lipid and urinary glucose results. F gives sample sizes. G and H show gonadal fat mass and insulin. Panels A, C and D show cholesterol measurements descriptively because several reported fractions exceed the total. P values in the other panels retain the Holm adjustment for all seven tests.
 
 [English PDF](figures/FigS1/Figure_S1.pdf) · [PNG](figures/FigS1/Figure_S1.png) · [Spanish PDF](figures/FigS1/Figure_S1_spanish.pdf) · [PNG](figures/FigS1/Figure_S1_spanish.png)
 

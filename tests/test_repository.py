@@ -89,6 +89,13 @@ class ReleaseTests(unittest.TestCase):
             self.assertEqual(
                 script.read_bytes(), (reproduce.ANALYSIS / "Fig1" / script.name).read_bytes()
             )
+            previous = b"previous published renderer"
+            script.write_bytes(previous)
+            with patch.dict(rt.PREVIOUS_RENDERERS, {
+                str(script.relative_to(work)): hashlib.sha256(previous).hexdigest()
+            }):
+                rt.unpack(archive, metadata, work)
+            self.assertEqual(script.read_bytes(), (reproduce.ANALYSIS / "Fig1" / script.name).read_bytes())
             script.write_bytes(b"unrelated local work")
             with self.assertRaises(ValueError):
                 rt.unpack(archive, metadata, work)

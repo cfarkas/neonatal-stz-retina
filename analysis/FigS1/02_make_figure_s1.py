@@ -30,6 +30,11 @@ ANALYTES = {
 }
 
 
+# Cross-assay inconsistencies preclude inference for the cholesterol values.
+# Preserve every measurement and the original seven-test Holm adjustment.
+CHOLESTEROL = {"cholesterol_mgdl", "ldl_mgdl", "hdl_mgdl"}
+
+
 def build(df, stats, availability):
     contrast = df[pc.as_bool(df["in_contrast"])]
 
@@ -41,7 +46,13 @@ def build(df, stats, availability):
             pc.grouped_points(ax, contrast, analyte, CONTRAST)
             ax.set_ylabel(unit.rsplit("(", 1)[-1].rstrip(")"))
             pc.heading(
-                ax, title, pc.p_label(r.p_holm, "Holm P") if r.interpretable else "Descriptive"
+                ax,
+                title,
+                (
+                    pc.p_label(r.p_holm, "Holm P")
+                    if r.interpretable and analyte not in CHOLESTEROL
+                    else "Descriptive"
+                ),
             )
 
         return draw
@@ -59,7 +70,9 @@ def build(df, stats, availability):
             ],
             dtype=float,
         )
-        labels = [c.replace("Control ", "Control\n").replace("DM2 ", "DM2\n") for c in cells]
+        labels = [
+            c.replace("Control ", "Control\n").replace("DM2 ", "DM2\n") for c in cells
+        ]
         cmap = LinearSegmentedColormap.from_list(
             "number", ["#fcfcfa", "#a6badb", "#6684bf", "#302a72"]
         )
@@ -113,15 +126,17 @@ def legend_text(stats, spanish=False) -> str:
             f"({letter}) {unit}, n={int(r.n1)} vs {int(r.n2)}, "
             f"median={r.median1:.4g} vs {r.median2:.4g}, "
         )
-        row += (
-            f"p={r.p:.4g}, Holm={r.p_holm:.4g}, BH q={r.p_bh_across_analytes:.4g}."
-            if r.interpretable
-            else "descriptive, fewer than three animals in a group."
-        )
+        if analyte in CHOLESTEROL:
+            row += "descriptive only."
+        elif r.interpretable:
+            row += f"p={r.p:.4g}, Holm={r.p_holm:.4g}."
+        else:
+            row += "descriptive, fewer than three animals in a group."
         rows.append(row)
     details = "\n".join(rows)
     if spanish:
         names = {
+            "descriptive only.": "solo descriptivo.",
             "Total cholesterol": "Colesterol total",
             "Triglycerides": "Triglicéridos",
             "LDL cholesterol": "Colesterol LDL",
@@ -143,8 +158,8 @@ def legend_text(stats, spanish=False) -> str:
             "Cada punto representa un animal. Las líneas negras indican la media ± DE. Los círculos representan hembras y los triángulos machos. "
             "(F) Número de animales con datos por grupo y sexo. Los tres controles con datos exclusivos de laboratorio contribuyen según la prueba disponible. "
             "Se excluyó la insulina de 11A2. Los resultados de DM1 se conservan en las tablas. "
-            "En algunas muestras el colesterol LDL superó el colesterol total. Los valores originales se conservan para verificación. "
-            f"Pruebas bilaterales exactas de Mann–Whitney con ajustes de Holm y Benjamini–Hochberg (BH) para {len(tested)} variables. Se presentan primero los controles.\n\n"
+            "El LDL superó el colesterol total en 4 de 12 ratones y la suma de LDL y HDL superó el total en 7 de 10. Los paneles A, C y D muestran solo los datos descriptivos. "
+            f"Pruebas bilaterales exactas de Mann–Whitney con ajuste de Holm para {len(tested)} variables. Se presentan primero los controles.\n\n"
         )
     else:
         intro = (
@@ -152,8 +167,8 @@ def legend_text(stats, spanish=False) -> str:
             "Each point represents one animal. Black lines show the mean ± SD. Circles indicate females and triangles indicate males. "
             "(F) Animals with observations by group and sex. Three assay-only controls contribute where measurements were available. "
             "The insulin analysis excludes 11A2. DM1 observations remain in the source tables. "
-            "LDL cholesterol exceeded total cholesterol in several samples. The original values are retained pending verification. "
-            f"Exact two-sided Mann–Whitney tests with Holm and Benjamini–Hochberg (BH) adjustments across {len(tested)} endpoints. Controls are listed first.\n\n"
+            "LDL exceeded total cholesterol in 4 of 12 mice and LDL plus HDL exceeded total cholesterol in 7 of 10. Panels A, C and D are descriptive. "
+            f"Exact two-sided Mann–Whitney tests with Holm adjustment across {len(tested)} endpoints. Controls are listed first.\n\n"
         )
     return intro + details + "\n"
 
@@ -198,7 +213,10 @@ def main() -> int:
     pc.plt.close(fig)
     written += pc.render_panels(builders, DIR / "panels", "Figure_S1", size_mm=(55, 43))
     pc.ensure(DIR / "legends")
-    for name, spanish in (("Figure_S1_LEGEND.txt", False), ("Figure_S1_LEGEND_spanish.txt", True)):
+    for name, spanish in (
+        ("Figure_S1_LEGEND.txt", False),
+        ("Figure_S1_LEGEND_spanish.txt", True),
+    ):
         path = DIR / "legends" / name
         path.write_text(legend_text(stats, spanish), encoding="utf-8")
         written.append(path)

@@ -68,3 +68,16 @@ with ZipFile(archive, "w", ZIP_DEFLATED, compresslevel=6) as z:
 with ZipFile(archive) as z:
     if z.testzip() is not None:
         raise ValueError("Invalid article archive")
+
+# Supply a reading copy without changing the journal's separate files.
+reading_copy = WORK / "Retina_complete.pdf"
+inputs_pdf = [WORK / "Manuscript_BiolRes.pdf", *inputs[1:]]
+subprocess.run(["pdfunite", *inputs_pdf, reading_copy], check=True)
+
+
+def page_count(path):
+    return subprocess.check_output(["pdftotext", str(path), "-"]).count(b"\f")
+
+
+if page_count(reading_copy) != sum(page_count(p) for p in inputs_pdf):
+    raise ValueError("Check page count of the complete reading copy")

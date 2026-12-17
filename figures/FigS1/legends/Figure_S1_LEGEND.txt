@@ -1,11 +1,11 @@
 Figure S1. Terminal measurements in control and DM2 mice.
 
-Each point represents one animal. Black lines show the mean ± SD. Circles indicate females and triangles indicate males. (F) Animals with observations by group and sex. Three assay-only controls contribute where measurements were available. The insulin analysis excludes 11A2. DM1 observations remain in the source tables. LDL cholesterol exceeded total cholesterol in several samples. The original values are retained pending verification. Exact two-sided Mann–Whitney tests with Holm and Benjamini–Hochberg (BH) adjustments across 7 endpoints. Controls are listed first.
+Each point represents one animal. Black lines show the mean ± SD. Circles indicate females and triangles indicate males. (F) Animals with observations by group and sex. Three assay-only controls contribute where measurements were available. The insulin analysis excludes 11A2. DM1 observations remain in the source tables. LDL exceeded total cholesterol in 4 of 12 mice and LDL plus HDL exceeded total cholesterol in 7 of 10. Panels A, C and D are descriptive. Exact two-sided Mann–Whitney tests with Holm adjustment across 7 endpoints. Controls are listed first.
 
-(A) Total cholesterol (mg/dL), n=9 vs 11, median=98.65 vs 92.38, p=0.7249, Holm=1, BH q=0.7424.
-(B) Triglycerides (mg/dL), n=6 vs 10, median=34.55 vs 116.2, p=0.000999, Holm=0.006993, BH q=0.003989.
-(C) LDL cholesterol (mg/dL), n=8 vs 6, median=68.52 vs 121.5, p=0.01132, Holm=0.05661, BH q=0.02642.
-(D) HDL cholesterol (mg/dL), n=6 vs 6, median=54.69 vs 50, p=0.7424, Holm=1, BH q=0.7424.
-(E) Glycosuria (mg/dL), n=10 vs 11, median=23.5 vs 536, p=0.00114, Holm=0.006993, BH q=0.003989.
-(G) Fat mass (g), n=6 vs 8, median=0.55 vs 0.75, p=0.1718, Holm=0.5155, BH q=0.2406.
-(H) Insulin (ng/mL), n=9 vs 11, median=4.2 vs 9.59, p=0.06744, Holm=0.2698, BH q=0.118.
+(A) Total cholesterol (mg/dL), n=9 vs 11, median=98.65 vs 92.38, descriptive only.
+(B) Triglycerides (mg/dL), n=6 vs 10, median=34.55 vs 116.2, p=0.000999, Holm=0.006993.
+(C) LDL cholesterol (mg/dL), n=8 vs 6, median=68.52 vs 121.5, descriptive only.
+(D) HDL cholesterol (mg/dL), n=6 vs 6, median=54.69 vs 50, descriptive only.
+(E) Glycosuria (mg/dL), n=10 vs 11, median=23.5 vs 536, p=0.00114, Holm=0.006993.
+(G) Fat mass (g), n=6 vs 8, median=0.55 vs 0.75, p=0.1718, Holm=0.5155.
+(H) Insulin (ng/mL), n=9 vs 11, median=4.2 vs 9.59, p=0.06744, Holm=0.2698.

@@ -94,7 +94,7 @@ for p in doc.paragraphs:
         fmt.keep_together = True
     if p.style.name == "Compact":
         fmt.keep_together = True
-    if p.text.startswith(("¹ ", "² ", "* Correspondence")):
+    if p.text.startswith(("¹ ", "² ", "³ ", "* Correspondence")):
         for run in p.runs:
             run.font.size = Pt(11)
 

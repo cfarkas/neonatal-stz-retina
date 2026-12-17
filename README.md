@@ -4,7 +4,7 @@ We followed fasting glucose, growth and glucose tolerance in C57BL/6 mice.
 In six mice we also measured the thickness of five retinal layers and the
 distribution of four fluorescent markers.
 
-[Read the research draft](manuscript/Manuscript_BiolRes.pdf) · [Browse all 26 panels](FIGURE_GUIDE.md) · [See the data inventory](DATA.md)
+[Read the draft with all figures](manuscript/Retina_complete.pdf) · [Word](manuscript/Manuscript_BiolRes.docx) · [Browse all 26 panels](FIGURE_GUIDE.md) · [See the data inventory](DATA.md)
 
 **[Download the raw dataset on Zenodo](https://zenodo.org/records/25198163)**
 ([DOI 10.5281/zenodo.25198163](https://doi.org/10.5281/zenodo.25198163)).
@@ -16,9 +16,11 @@ Use the included measurements to regenerate the statistics and plots
 without downloading the images. To repeat the image measurements as well,
 use the [raw-data workflow](#rebuild-from-raw-data).
 
-Both workflows in this guide use the revised Figure 1A timeline and place
-shared legends below the panels. Running the standalone scripts from
-Zenodo reproduces the original layout with the same measurements.
+Both workflows use the illustrated timeline and shared legends below the panels.
+They omit two intake dates after the last recorded endpoint in cage 4A
+and display the cholesterol results descriptively. See the [figure guide](FIGURE_GUIDE.md).
+The standalone Zenodo scripts reproduce the original figures. All recorded
+measurements remain in the source tables.
 
 ## Rebuild all figures from the included measurements
 
@@ -97,11 +99,13 @@ control has a complete GLUT8 profile. The [interpretation notes](DATA.md)
 describe differences in imaging settings, the use of both eyes for
 threshold estimation and unresolved serum assay checks.
 
-The [editable manuscript](manuscript/Manuscript_BiolRes.docx) is a research
-draft. The authors still need to verify the ethics documentation and
-complete the declarations before submission. Run
-`python3 manuscript/check_results.py` to recalculate the full-cohort glucose
-comparisons, normalised profiles and all six rows of manuscript Table 3.
+The [complete reading copy](manuscript/Retina_complete.pdf) includes the
+manuscript, Figures 1 and 2 and [Additional file 1](manuscript/Additional%20file%201.pdf).
+The [editable manuscript](manuscript/Manuscript_BiolRes.docx) is an author review draft.
+The authors still need to verify the ethics documentation and complete the
+declarations before submission. Run `python3 manuscript/check_results.py` to
+check glucose histories, the sensitivity analyses, serum assay discrepancies,
+normalised retinal profiles and all six rows of Table 3.
 
 ## Cite the dataset
 

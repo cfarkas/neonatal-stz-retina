@@ -13,6 +13,26 @@ DOI = "https://doi.org/10.5281/zenodo.25198163"
 
 
 class ResearchArticle(unittest.TestCase):
+    def test_authors_and_methods(self):
+        authors = [
+            "Matías A. Carrillo-Muñoz", "Roberto Elizondo-Vega", "Antonia Recabal",
+            "Marcelo Villagrán", "Francisca Espinoza Romero", "Rocío Belén Casas",
+            "Marisol Armijo", "Nancy Segura", "Carlos Farkas", "Lorena Mardones",
+        ]
+        source_byline = SOURCE.splitlines()[2]
+        with ZipFile(ARTICLE / "Manuscript_BiolRes.docx") as z:
+            doc = ET.fromstring(z.read("word/document.xml"))
+            pars = ["".join(t.text or "" for t in p.iter(W + "t")) for p in doc.iter(W + "p")]
+        for byline in (source_byline, pars[1]):
+            indices = [byline.index(name) for name in authors]
+            self.assertEqual(indices, sorted(indices))
+            self.assertEqual(byline.count("*"), 2)
+        for text in (SOURCE, " ".join(pars)):
+            for term in ("cfarkas@ucsc.cl", "lmardones@ucsc.cl", "Leica TCS SP8",
+                         "6% trehalose", "15 of 22", "4A1 and 4A2"):
+                self.assertIn(term, text, msg=term)
+            self.assertNotIn("Zeiss", text)
+
     def test_abstract(self):
         abstract = SOURCE.split("## Abstract\n")[1].split("**Keywords**")[0]
         self.assertLessEqual(len(abstract.split()), 350)

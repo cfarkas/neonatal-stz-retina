@@ -75,6 +75,9 @@ def load():
     }
     D["induction"] = D["induction"][D["induction"]["cohort"] == INDUCTION_COHORT]
     drawn = set(D["cohort"].loc[pc.as_bool(D["cohort"]["in_figure_1"]), "animal_id"])
+    # A round can have a nominal age beyond the last recorded endpoint.
+    # Check plotted cages against the full roster before selecting mice.
+    D["age_limits"] = cage_limits(D["animals"], D["intake_cages"])
     # Panels A and I count the two exposed mice below the threshold.
     D["induction_animals"] = D["animals"][
         D["animals"]["animal_id"].isin(drawn | pc.INDUCTION_FAILURES)
@@ -84,16 +87,30 @@ def load():
     return D
 
 
+def cage_limits(animals: pd.DataFrame, cages: pd.DataFrame) -> dict[str, float]:
+    """Last observed age among all listed occupants of a plotted cage."""
+    ages = animals.set_index("animal_id").age_at_end_days
+    result = {}
+    for cage in cages[pc.as_bool(cages.drawn)].itertuples():
+        ends = ages.reindex(cage.cage_animals.split(";"))
+        if ends.empty or ends.isna().any():
+            raise ValueError(f"Incomplete endpoint ages for cage {cage.cage_id}")
+        result[cage.cage_id] = float(ends.max())
+    return result
+
+
 def high_fat_cages(D) -> pd.DataFrame:
     """The cages the intake record puts on the high-fat diet, with the age at
     each one's first high-fat round, earliest first.
 
     Food decides, as the record of what a cage ate: 5B also has two high-fat
-    water rounds, at days 131 and 136, and no high-fat food round.
+    water rounds, at days 122 and 127, and no high-fat food round.
     """
     intake, cages = D["intake"], D["intake_cages"]
     food = intake[
-        (intake["kind"] == "food") & pc.as_bool(intake["is_hfd"]) & intake["value"].notna()
+        (intake["kind"] == "food")
+        & pc.as_bool(intake["is_hfd"])
+        & intake["value"].notna()
     ]
     first = food.groupby("cage_id")["age_days"].min().rename("from_day")
     out = cages.merge(first, left_on="cage_id", right_index=True)
@@ -104,14 +121,15 @@ def high_fat_cages(D) -> pd.DataFrame:
 TRANSLATIONS = {
     "Daily eye drops from eye opening (days 12–14)": "Gotas diarias desde la apertura ocular (días 12–14)",
     "STZ i.p.": "STZ i.p.",
+    "Planned day 120": "Día 120 previsto",
     "Day ": "Día ",
     "Eyes and\nblood": "Ojos y\nsangre",
     "Lactation": "Lactancia",
     "Postnatal day": "Día posnatal",
     "Weaning (day 21)": "Destete (día 21)",
-    "No injection": "Sin inyección",
+    "No STZ": "Sin STZ",
     "Left eye, saline": "Ojo izquierdo, solución salina",
-    "Right eye, test solution": "Ojo derecho, solución en estudio",
+    "Right eye, 6% trehalose": "Ojo derecho, trehalosa al 6%",
     "High-fat diet": "Dieta alta en grasa",
     "Days": "Días",
     "Body mass": "Peso corporal",
@@ -188,7 +206,15 @@ def draw_protocol(ax, data):
 
     def rect(x, y, w, h, fill, edge="none", lw=0.32, transform=None):
         ax.add_patch(
-            Rectangle((x, y), w, h, fc=fill, ec=edge, lw=lw, transform=transform or ax.transData)
+            Rectangle(
+                (x, y),
+                w,
+                h,
+                fc=fill,
+                ec=edge,
+                lw=lw,
+                transform=transform or ax.transData,
+            )
         )
 
     def path(start, *segments, fill="none", edge="none", lw=0.4):
@@ -280,7 +306,12 @@ def draw_protocol(ax, data):
         oval(19.18, 9.26, 0.36, 0.36, "white")
         oval(22.1, 10.98, 0.78, 0.67, skin, "#683d34", lw=0.18)
         for y in (10.25, 11.5, 12.8):
-            path((20.5, 11.37), (21.15, 11.2, 22.95, y, 23.67, y), edge="#5c5756", lw=0.23)
+            path(
+                (20.5, 11.37),
+                (21.15, 11.2, 22.95, y, 23.67, y),
+                edge="#5c5756",
+                lw=0.23,
+            )
 
     def syringe(x, y):
         # Local coordinates start at the needle tip.
@@ -322,7 +353,14 @@ def draw_protocol(ax, data):
         for dy in (-1, 1):
             path(
                 (x + 3.78, y - 0.05),
-                (x + 2.8, y + dy * 0.51, x + 3.1, y + dy * 2.1, x + 1.17, y + dy * 3.07),
+                (
+                    x + 2.8,
+                    y + dy * 0.51,
+                    x + 3.1,
+                    y + dy * 2.1,
+                    x + 1.17,
+                    y + dy * 3.07,
+                ),
                 edge="#b75554",
                 lw=0.3,
             )
@@ -358,9 +396,15 @@ def draw_protocol(ax, data):
     high = int(pc.as_bool(treated.confirmed_hyperglycaemic).sum())
     if high != counts["DM"] + counts["DM1"]:
         raise ValueError("Exposed group counts no longer support the split in panel A")
-    text(11.4, 2.0, f"C57BL/6 (n = {len(data['induction_animals'])})", size=6.65, bold=True)
+    text(
+        11.4,
+        2.0,
+        f"C57BL/6 (n = {len(data['induction_animals'])})",
+        size=6.65,
+        bold=True,
+    )
     mouse()
-    text(11.4, 19.2, f"No injection (n = {counts.CONTROL})", color="#26673d", bold=True)
+    text(11.4, 19.2, f"No STZ (n = {counts.CONTROL})", color="#26673d", bold=True)
     text(11.4, 23.1, f"STZ (n = {len(treated)})", bold=True)
     text(11.4, 26.6, f"{high}/{len(treated)} >250 mg/dL", size=5.95)
     line([11.4, 11.4], [28.3, 29.45], line_color, 0.42)
@@ -395,7 +439,7 @@ def draw_protocol(ax, data):
         size=6.65,
         color="#145e6a",
     )
-    for x, label in [(61.5, "Left eye, saline"), (96, "Right eye, test solution")]:
+    for x, label in [(61.5, "Left eye, saline"), (96, "Right eye, 6% trehalose")]:
         drop(x, 5.65)
         text(x + 2.2, 5.55, label, align="left")
     # A continuous standard-chow lane and four staggered starts in the DM2 cages.
@@ -406,7 +450,11 @@ def draw_protocol(ax, data):
     text(85.5, 20.2, "Standard chow", bold=True)
     line([wean, wean], [14.75, 17.25], ink, 0.52)
     text(wean - 1.9, 13.2, f"Weaning (day {WEANING_DAY})", size=5.8, bold=True)
-    hfd = high_fat_cages(data).query("drawn and cage_stage == 'DM'").sort_values("from_day")
+    hfd = (
+        high_fat_cages(data)
+        .query("drawn and cage_stage == 'DM'")
+        .sort_values("from_day")
+    )
     if len(hfd) != 4 or hfd.from_day.max() >= END_DAY:
         raise ValueError("Check the diet lanes against the current food records")
     for i, d in enumerate(hfd.from_day):
@@ -419,7 +467,9 @@ def draw_protocol(ax, data):
         ("o", "#825aa1", 10.95),
         ("^", "#2679aa", 16.0),
     ]
-    for (name, days), (marker, color, y) in zip(PROTOCOL_ROWS[:-1], symbols, strict=True):
+    for (name, days), (marker, color, y) in zip(
+        PROTOCOL_ROWS[:-1], symbols, strict=True
+    ):
         if name == "Visual acuity":
             # Offset by a fine leader so all four day-120 symbols can be read.
             line([finish, finish + 2.55], [15.75, 15.75], line_color, 0.35)
@@ -427,7 +477,14 @@ def draw_protocol(ax, data):
         else:
             xs = day(days)
         ax.scatter(
-            xs, np.full(len(days), y), s=13, marker=marker, fc=color, ec=ink, lw=0.27, zorder=3
+            xs,
+            np.full(len(days), y),
+            s=13,
+            marker=marker,
+            fc=color,
+            ec=ink,
+            lw=0.27,
+            zorder=3,
         )
     for t in range(0, END_DAY + 1, 10):
         x = day(t)
@@ -440,11 +497,18 @@ def draw_protocol(ax, data):
         ax.scatter([x], [33.1], marker=marker, s=14, fc=color, ec=ink, lw=0.25)
         text(x + 2, 33.1, name, align="left")
     rect(111.8, 31.07, 2.4, 1.2, "#b66621")
-    text(115.4, 31.64, f"High-fat diet ({len(hfd)} DM2 cages)", align="left", size=5.95, bold=True)
+    text(
+        115.4,
+        31.64,
+        f"High-fat diet ({len(hfd)} DM2 cages)",
+        align="left",
+        size=5.95,
+        bold=True,
+    )
     text(115.4, 35.0, f"Days {dates}", align="left", size=5.85)
 
     sample_label, (sample_day,) = PROTOCOL_ROWS[-1]
-    text(154.4, 2.0, f"Day {sample_day}", bold=True, size=6.25)
+    text(153.9, 2.0, f"Planned day {sample_day}", bold=True, size=5.65)
     specimens(153.3, 10)
     text(154.5, 29.3, sample_label, bold=True, size=5.85)
 
@@ -479,10 +543,15 @@ def build(D):
                 (table.kind == kind)
                 & pc.as_bool(table.in_age_curve)
                 & table.cage_id.isin(selected.cage_id)
+                & (table.age_days <= table.cage_id.map(D["age_limits"]))
             ].copy()
             data["stage"] = data.cage_id.map(selected.set_index("cage_id").cage_stage)
         for stage in STAGES:
-            d = data[data.stage == stage].dropna(subset=[value, "age_days"]).sort_values("age_days")
+            d = (
+                data[data.stage == stage]
+                .dropna(subset=[value, "age_days"])
+                .sort_values("age_days")
+            )
             c = STAGE_COLORS[stage]
             for _, a in d.groupby(unit):
                 ax.plot(
@@ -495,7 +564,12 @@ def build(D):
                 )
             # Give each animal or cage equal weight in each seven-day interval.
             bins = (d.age_days // AGE_BIN_DAYS + 0.5) * AGE_BIN_DAYS
-            means = d.groupby([unit, bins])[value].mean().groupby(level=1).agg(["mean", "count"])
+            means = (
+                d.groupby([unit, bins])[value]
+                .mean()
+                .groupby(level=1)
+                .agg(["mean", "count"])
+            )
             keep = means[means["count"] >= 2]
             ax.plot(
                 keep.index,
@@ -519,9 +593,13 @@ def build(D):
     def outcome(ax, field, title, unit):
         pc.grouped_points(ax, animals, field, STAGES)
         ax.set_ylabel(unit)
-        pc.heading(ax, title, pc.p_label(omnibus.loc[field, "p_bh_across_endpoints"], "BH P"))
+        pc.heading(
+            ax, title, pc.p_label(omnibus.loc[field, "p_bh_across_endpoints"], "BH P")
+        )
         if field == "glycaemia_peak_mgdl":
-            ax.axhline(pc.DIABETES_THRESHOLD_MGDL, ls="--", color=".2", lw=0.48, zorder=0)
+            ax.axhline(
+                pc.DIABETES_THRESHOLD_MGDL, ls="--", color=".2", lw=0.48, zorder=0
+            )
             ax.set(ylim=(0, 680), yticks=[0, 100, 250, 400, 500, 600])
         if field == "final_auc_0_60":
             ax.set_ylim(bottom=0)
@@ -573,7 +651,9 @@ def build(D):
                 capsize=1.6,
             )
         ax.set(
-            xticks=sorted(table.loc[table.time_min <= COMMON_WINDOW, "time_min"].unique()),
+            xticks=sorted(
+                table.loc[table.time_min <= COMMON_WINDOW, "time_min"].unique()
+            ),
             xlabel="Time (min)",
             ylabel="Glucose (mg/dL)",
             ylim=(0, None),
@@ -590,8 +670,15 @@ def build(D):
             ax.plot(i, height, marker=pc.MARKERS[sex], c="#303c47", ms=4.4)
             ax.text(i, height + 6, f"{k}/{n}", ha="center", va="bottom")
         ax.set_xticks([0, 1], ["Female", "Male"])
-        ax.set(xlim=(-0.5, 1.5), ylim=(0, 121), yticks=[0, 25, 50, 75, 100], ylabel="Mice (%)")
-        pc.heading(ax, "STZ, >250 mg/dL", pc.p_label(D["induction"].iloc[0].p, "Fisher P"))
+        ax.set(
+            xlim=(-0.5, 1.5),
+            ylim=(0, 121),
+            yticks=[0, 25, 50, 75, 100],
+            ylabel="Mice (%)",
+        )
+        pc.heading(
+            ax, "STZ, >250 mg/dL", pc.p_label(D["induction"].iloc[0].p, "Fisher P")
+        )
 
     def relative(ax):
         tested = cages[pc.as_bool(cages.in_contrast)]
@@ -599,7 +686,9 @@ def build(D):
         for i, field in enumerate(("food_mean", "water_mean")):
             control = tested.loc[tested.cage_stage == "CONTROL", field].mean()
             for stage, offset in [("CONTROL", -0.19), ("DM", 0.19)]:
-                values = tested.loc[tested.cage_stage == stage, field].dropna() / control
+                values = (
+                    tested.loc[tested.cage_stage == stage, field].dropna() / control
+                )
                 pc.dot_summary(ax, i + offset, values, stage, width=0.28)
         ax.set_xticks([0, 1], ["Food", "Water"])
         ax.set(ylabel="Relative to control", xlim=(-0.5, 1.5), ylim=(0, None))
@@ -609,13 +698,17 @@ def build(D):
         "A": lambda ax: draw_protocol(ax, D),
         "B": lambda ax: time_series(ax, "mass"),
         "C": lambda ax: outcome(ax, "weight_gain_g", "Total weight gain", "Gain (g)"),
-        "D": lambda ax: outcome(ax, "weight_gain_per_day_g", "Daily weight gain", "Gain (g/day)"),
+        "D": lambda ax: outcome(
+            ax, "weight_gain_per_day_g", "Daily weight gain", "Gain (g/day)"
+        ),
         "E": lambda ax: outcome(
             ax, "glycaemia_peak_mgdl", "Peak fasting glucose", "Glucose (mg/dL)"
         ),
         "F": rounds,
         "G": curves,
-        "H": lambda ax: outcome(ax, "final_auc_0_60", "Last IPGTT", "AUC (10³ mg·min/dL)"),
+        "H": lambda ax: outcome(
+            ax, "final_auc_0_60", "Last IPGTT", "AUC (10³ mg·min/dL)"
+        ),
         "I": induction,
         "J": lambda ax: time_series(ax, "food"),
         "K": lambda ax: time_series(ax, "water"),
@@ -627,18 +720,18 @@ def legend_text(D, spanish=False):
     if spanish:
         return """Figura 1. Glucemia, crecimiento y consumo tras la exposición neonatal a estreptozotocina (STZ).
 
-(A) Los símbolos indican las evaluaciones previstas. La STZ se administró por vía intraperitoneal (i.p.). Dos de los 22 ratones expuestos no superaron 250 mg/dL y sólo se incluyen en A e I. La asignación ocular corresponde a los seis ratones de la figura 2. Cada franja ocre comienza en el primer registro de dieta alta en grasa de una jaula DM2.
+(A) Los símbolos indican las evaluaciones previstas. La toma de muestras se programó para el día 120 y se realizó entre los días 83 y 133 en los seis ratones del análisis retiniano. La STZ se administró por vía intraperitoneal (i.p.). Dos de los 22 ratones expuestos no superaron 250 mg/dL. Contribuyen a A e I y al consumo de sus jaulas. La asignación ocular corresponde a los seis ratones de la figura 2. Cada franja ocre comienza en el primer registro de dieta alta en grasa de una jaula DM2.
 (B–E) Peso, ganancia total y diaria y glucemia máxima en ayunas. (F) Glucemia en cada ronda, con el número total de ratones. La línea discontinua en E y F indica 250 mg/dL. El glucómetro registró hasta 600 mg/dL.
-(G) Prueba de tolerancia a la glucosa intraperitoneal (IPGTT). Se promediaron las visitas por ratón. (H) Área bajo la curva (AUC) en los primeros 60 min de la última prueba válida. (I) Ratones expuestos con al menos una medición superior a 250 mg/dL, por sexo.
-(J, K) Consumo por jaula con dieta estándar. (L) Medias de seis jaulas control y cinco DM2 divididas por la media control. Las jaulas 2B y 3C se clasificaron como controles.
+(G) Prueba de tolerancia a la glucosa intraperitoneal (IPGTT). La media y la desviación estándar se calcularon después de promediar las visitas de cada ratón. En G los símbolos indican los grupos. (H) Área bajo la curva (AUC) en los primeros 60 min de la última prueba válida. (I) Ratones expuestos con al menos una medición superior a 250 mg/dL, por sexo.
+(J, K) Consumo por jaula con dieta estándar. (L) Medias de seis jaulas control y cinco DM2 divididas por la media control. Las jaulas 2B y 3C se clasificaron como controles. En la jaula 4A (DM1) se omitieron los días 97 y 102 porque la edad máxima registrada al término del seguimiento fue de 96 días. La jaula 4A se excluyó de las pruebas estadísticas.
 En B, J y K las líneas finas corresponden a ratones o jaulas y las gruesas a medias semanales de al menos dos unidades. En C–F y H cada punto es un ratón. Los símbolos indican el sexo en C–E y H. Las líneas negras indican la media ± desviación estándar (DE) con tres o más unidades. Se usaron pruebas de Kruskal–Wallis con ajuste de Benjamini–Hochberg (BH), prueba exacta de Fisher en I y pruebas de Mann–Whitney con ajuste de Holm en J y K.
 """
     return """Figure 1. Blood glucose, growth and intake after neonatal streptozotocin exposure.
 
-(A) Symbols mark planned visits. Mice received streptozotocin (STZ) by intraperitoneal (i.p.) injection. Two of 22 recipients never exceeded 250 mg/dL and appear only in A and I. Eye assignments refer to the six mice in Fig. 2. Each ochre strip starts at the first high-fat food record for one DM2 cage.
+(A) Symbols mark planned visits. Tissue collection was planned for day 120 and occurred on days 83–133 in the retinal comparison. Mice received streptozotocin (STZ) by intraperitoneal (i.p.) injection. Two of 22 recipients never exceeded 250 mg/dL. They contribute to A and I and to their cages’ intake. Eye assignments refer to the six mice in Fig. 2. Each ochre strip starts at the first high-fat food record for one DM2 cage.
 (B–E) Body mass, total and daily weight gain and peak fasting glucose. (F) Fasting glucose at successive visits, with the total number of mice per visit. Dashed lines in E and F mark 250 mg/dL. The meter recorded up to 600 mg/dL.
 (G) Intraperitoneal glucose tolerance tests (IPGTT). We averaged visits within each mouse before calculating group means and standard deviations (SD). (H) Area under the curve (AUC) over the first 60 min of the last valid test. (I) STZ recipients with at least one fasting value above 250 mg/dL, by sex.
-(J, K) Food and water intake on standard chow. (L) Means for six control and five DM2 cages divided by the control mean. We counted mixed cages 2B and 3C as controls. The single DM1 cage appears only in J and K.
+(J, K) Food and water intake recorded under the standard diet. (L) Means for six control and five DM2 cages divided by the control mean. We counted mixed cages 2B and 3C as controls. For cage 4A (DM1), we omitted days 97 and 102 from J and K because the last recorded endpoint was day 96. This cage did not enter the statistical comparisons.
 Thin lines in B, J and K track mice or cages. Heavy lines show weekly means for at least two units. Each point in C–F and H represents one mouse. Shapes indicate sex in C–E and H. Black lines show means ± SD for at least three units. P values are from Kruskal–Wallis tests with Benjamini–Hochberg (BH) adjustment, Fisher’s exact test (I) and Mann–Whitney tests with Holm adjustment across both intake measures (J, K).
 """
 
@@ -667,7 +760,10 @@ def main():
     )
 
     pc.ensure(DIR / "legends")
-    for name, spanish in (("Figure_1_LEGEND.txt", False), ("Figure_1_LEGEND_spanish.txt", True)):
+    for name, spanish in (
+        ("Figure_1_LEGEND.txt", False),
+        ("Figure_1_LEGEND_spanish.txt", True),
+    ):
         path = DIR / "legends" / name
         path.write_text(legend_text(D, spanish), encoding="utf-8")
         written.append(path)
@@ -688,7 +784,12 @@ def main():
         __file__,
         inputs={"source_data": str(SRC), "panel_A_schematic": protocol},
         outputs=written,
-        notes={"spanish_text_artists_changed": changed},
+        notes={
+            "spanish_text_artists_changed": changed,
+            "plotted_cage_last_age_days": D["age_limits"],
+            "intake_display": "Omit ages after the last recorded endpoint in each cage. "
+            "Only the descriptive DM1 cage is affected. Source entries remain available.",
+        },
     )
     print(f"wrote {len(written)} files; {changed} text artists translated")
     return 0

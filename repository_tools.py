@@ -29,6 +29,14 @@ RENDERERS = {
 }
 
 
+# Users may already have the two scripts from commit 64af973 in the
+# unpacked directory. Only these exact prior copies may be replaced.
+PREVIOUS_RENDERERS = {
+    "Fig1/02_make_figure_1.py": "a178ddebdb542ccca37799b99ebea7cf217d1a5d2016758d977f1abfab19bda2",
+    "FigS1/02_make_figure_s1.py": "ba14161099735fe43272fcc38b7f851e3991356da004ff04805b6347f01534eb",
+}
+
+
 def digest(path: Path):
     h = hashlib.sha256()
     with path.open("rb") as stream:
@@ -166,10 +174,14 @@ def unpack(path, info, work):
                 # plain extraction is safe to update, but preserve local edits.
                 current = (BASE / "analysis" / dest.relative_to(work)).read_bytes()
                 if dest.exists():
-                    if not dest.is_file() or dest.read_bytes() not in (current, z.read(m)):
+                    if not dest.is_file():
                         raise ValueError(f"Locally edited figure script: {dest}")
-                    if dest.read_bytes() == current:
+                    existing = dest.read_bytes()
+                    if existing == current:
                         continue
+                    known = PREVIOUS_RENDERERS.get(dest.relative_to(work).as_posix())
+                    if existing != z.read(m) and hashlib.sha256(existing).hexdigest() != known:
+                        raise ValueError(f"Locally edited figure script: {dest}")
                 dest.parent.mkdir(parents=True, exist_ok=True)
                 with tempfile.NamedTemporaryFile(dir=dest.parent, delete=False) as tmp:
                     tmp.write(current)

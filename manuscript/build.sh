@@ -13,4 +13,4 @@ libreoffice -env:UserInstallation="file://$work/office" --headless \
     --convert-to pdf --outdir "$work" "$work/$output.docx"
 test -s "$work/$output.pdf"
 python3 package.py "$work"
-mv "$work/$output.docx" "$work/$output.pdf" "$work/Additional file 1.pdf" "$work/Biological_Research.zip" .
+mv "$work/$output.docx" "$work/$output.pdf" "$work/Additional file 1.pdf" "$work/Biological_Research.zip" "$work/Retina_complete.pdf" .

@@ -38,11 +38,21 @@ are outside the scope of this paper.
 - The [membership table](figures/supplementary_tables/figure_membership.csv)
   maps panels to their contributing animals or cages. The [assay flags](figures/supplementary_tables/lipid_quality_flags.csv)
   include four plotted animals whose reported LDL exceeds total cholesterol.
-  Retain the recorded values pending verification against the assay sheets.
+  LDL plus HDL exceeds total cholesterol in seven of ten animals with
+  all three measurements. The original assay sheets are needed to resolve
+  the discrepancy. Figure S1 shows these three endpoints descriptively.
+- In 4A1 and 4A2, readings from baseline through 60 minutes on 6 August 2025
+  repeat those on 4 June. Omitting those two August visits leaves 15 of 22
+  exposed mice with repeated high fasting glucose values. The median final
+  60-minute AUC in all 22 stays at 32,850 mg·min/dL. In the four DM1 mice
+  the median changes from 34,943 to 35,794 mg·min/dL.
+- The raw and measurement workflows retain every intake record. Figure 1J–K
+  omits dates after the last recorded endpoint of any occupant in each cage.
+  This affects food and water for cage 4A on days 97 and 102.
 
 ## Image analysis
 
-The 27 acquisitions include fellow eyes, excluded sections and additional
+The 27 Leica TCS SP8 acquisitions from seven mice include fellow eyes, excluded sections and additional
 samples processed during quantification. Twelve sections come from saline
 eyes of the six mice in Figure 2. Ten maps include all five layers and nine
 give measurable GCL–ONL spans. Only the six mice count as independent units.
@@ -55,8 +65,11 @@ measurements. The normalised profiles assign ten depth bins to every layer.
 These bins have equal display width regardless of physical thickness.
 
 The 4A3 GLUT1 tile has a partial ONL map. The 5B2 GLUT8 section was excluded
-and the reason needs documentation. No nuclei were detected in the mapped
-5B2 GLUT1 ONL. The 4A1 GLUT1 map did not yield a full edge-safe span. The
+and the reason needs documentation. DAPI-positive pixels covered 1.54% of
+the mapped outer nuclear layer in the 5B2 GLUT1 section. No object that met
+the nuclear size criterion had its centre in that layer. In the 4A1 GLUT1
+section, no complete GCL–ONL span met the distance criterion at the frame
+edge. The
 2A1 GLUT8 image differs in laser setting and contributes to the quantitative
 profile, but it was omitted from the example images.
 
