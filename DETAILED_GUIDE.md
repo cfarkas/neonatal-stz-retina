@@ -19,24 +19,15 @@ outside the automated build.
 
 ## Download and verify
 
-The full workflow requests the Zenodo metadata once, checks the file list,
-and downloads any missing archives into `downloads/`. The public API will
-serve the record after publication. The separate `--draft` switch is for
-authorised owners testing a completed unpublished draft, using a private
-credential file outside the repository. Public runs need no credential.
-Never commit a token.
-
-For authors with access to the unpublished deposit, set
-`ZENODO_TOKEN_FILE` to the path of a private local token file, then run
+The full workflow checks the public [Zenodo record](https://zenodo.org/records/25198163)
+against the local manifest and downloads missing files to `downloads/`.
+No token is needed. To regenerate the paper from the original images and
+tables on Linux with the [required software](SETUP.md), run
 
 ```bash
-python3 reproduce.py --draft --prepare-only
-python3 reproduce.py --draft --workers 2 --with-manuscript
+python3 reproduce.py --check-only
+python3 reproduce.py --workers 2 --with-manuscript
 ```
-
-The downloader checks the draft identifier and file list before requesting
-the archives. The credential is used only for authenticated requests to
-the Zenodo API. The draft remains unpublished.
 
 To use a pre-downloaded release and existing Python environment without
 network access, run
@@ -64,7 +55,7 @@ The 41 reference CSVs are compared numerically. Log directories contain
 `verification.json`, which also reports how many individual files match
 byte for byte. Differences in graphics libraries can affect binary output.
 
-The full run adds the supplied registry (Table 1) and rebuilds Tables 2–4.
+The supplementary tables have their own numbering, separate from the three manuscript tables. The full run adds the supplied registry (Supplementary Table 1) and rebuilds Supplementary Tables 2–4.
 Table 5 in this portable workflow is the input inventory for this paper.
 Table 6 is a frozen conflict report from the wider research archive. The
 complete laboratory inventory and its historical audits require additional
@@ -77,7 +68,7 @@ consulted in [figures/supplementary_tables](figures/supplementary_tables/).
 ## Troubleshooting
 
 - If Zenodo reports an unavailable record or an incomplete file list, use
-  `--from-tables` while the data release is pending.
+  `--from-tables` to continue with the included measurements.
 - Check `logs/build-*/` for the failed command. The full analysis writes
   more detail in `Paper/.run/figures-*/`.
 - A checksum error identifies a specific file. Move that file aside, check

@@ -10,8 +10,10 @@ Ubuntu 22.04, these packages provide Python 3.10 and the required tools.
 
 ```bash
 sudo apt-get update
-sudo apt-get install git python3 python3-venv poppler-utils
+sudo apt-get install git python3 python3-venv poppler-utils fonts-liberation
 ```
+
+The figures use Liberation Sans. If it is unavailable, the renderer uses DejaVu Sans and text widths may change.
 
 On distributions whose default Python is newer, install Python 3.10 with
 venv alongside it, or install Conda. If Python 3.10 and Poppler are already
@@ -39,7 +41,7 @@ python3 reproduce.py --from-tables --offline --python .venv/bin/python
 The optional text export uses Pandoc, LibreOffice Writer and python-docx
 in the Python selected by the shell's `python3`. This is separate from
 the scientific environment. For Debian or Ubuntu using the system Python,
-the package names are `pandoc`, `libreoffice-writer` and `python3-docx`.
+install `pandoc`, `libreoffice-writer`, `python3-docx` and `poppler-utils`.
 
 ```bash
 python3 reproduce.py --from-tables --with-manuscript

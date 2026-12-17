@@ -1,6 +1,6 @@
-Supplementary Figure 1. Systemic measurements in controls and DM2 mice.
+Figure S1. Terminal measurements in control and DM2 mice.
 
-Each point represents one animal. Bars show mean ± SD. Circles indicate females and triangles indicate males. (F) Animals with observations by group and sex. Three assay-only controls contribute where measurements were available. The insulin analysis excludes 11A2. DM1 observations remain in the source tables. LDL cholesterol exceeded total cholesterol in several samples. The original values are retained pending verification. Exact two-sided Mann–Whitney tests with Holm and Benjamini–Hochberg (BH) adjustments across 7 endpoints. Controls are listed first.
+Each point represents one animal. Black lines show the mean ± SD. Circles indicate females and triangles indicate males. (F) Animals with observations by group and sex. Three assay-only controls contribute where measurements were available. The insulin analysis excludes 11A2. DM1 observations remain in the source tables. LDL cholesterol exceeded total cholesterol in several samples. The original values are retained pending verification. Exact two-sided Mann–Whitney tests with Holm and Benjamini–Hochberg (BH) adjustments across 7 endpoints. Controls are listed first.
 
 (A) Total cholesterol (mg/dL), n=9 vs 11, median=98.65 vs 92.38, p=0.7249, Holm=1, BH q=0.7424.
 (B) Triglycerides (mg/dL), n=6 vs 10, median=34.55 vs 116.2, p=0.000999, Holm=0.006993, BH q=0.003989.

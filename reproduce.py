@@ -174,9 +174,6 @@ def main():
     p.add_argument(
         "--offline", action="store_true", help="use installed software and local inputs only"
     )
-    p.add_argument(
-        "--draft", action="store_true", help="owner access via ZENODO_TOKEN_FILE before release"
-    )
     p.add_argument("--workers", type=int, default=1)
     p.add_argument("--python", help="existing scientific interpreter, left unmodified")
     p.add_argument(
@@ -187,8 +184,6 @@ def main():
     args = p.parse_args()
     if args.workers < 1:
         p.error("Use at least one worker")
-    if args.from_tables and args.draft:
-        p.error("Draft access is unnecessary for --from-tables")
     work = BASE / ("TableRun" if args.from_tables else "Paper")
     archives = args.archive_dir.expanduser().resolve()
     if args.check_only:
@@ -230,7 +225,7 @@ def main():
     if args.from_tables:
         prepare_tables(work)
     else:
-        prepare_raw(archives, work, args.offline, args.draft)
+        prepare_raw(archives, work, args.offline)
         # The raw build runs the frozen code. Refuse silent drift between Git and the archive.
         for file in sorted(ANALYSIS.rglob("*")):
             if (

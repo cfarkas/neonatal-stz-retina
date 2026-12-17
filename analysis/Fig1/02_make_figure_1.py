@@ -27,19 +27,6 @@ STAGE_COLORS = pc.STAGE_COLORS
 STAGE_TICKS = pc.STAGE_TICKS
 COMMON_WINDOW = 60
 AGE_BIN_DAYS = 7.0
-#: A group is drawn with a mean, a band or a test only when at least this
-#: many units contribute. One cage or one animal has no spread, so a bar over
-#: it states a precision the design does not have; those units are still
-#: plotted as raw traces and are named in the legend.
-MIN_UNITS = 3
-KIND_LABEL = {"food": "Food intake (g/mouse/day)", "water": "Water intake (mL/mouse/day)"}
-KIND_TITLE = {"food": "Food intake", "water": "Water intake"}
-#: Room above the intake traces for the key, as a multiple of the data range.
-INTAKE_HEADROOM = {"food": 1.28, "water": 1.10}
-
-
-#: The cohort every animal-level panel draws, as stage 01 names it, and the
-#: two that the legend reads beside it.
 COHORT = pc.PRIMARY_COHORT
 BEFORE_HIGH_FAT = "before the high-fat diet"
 INDUCTION_COHORT = "STZ stage arm"
@@ -60,36 +47,12 @@ END_DAY = 120
 #: The slide marks weighing weekly from day 63 and once at day 30, and the
 #: last IPGTT, weighing, fundus examination and visual acuity all at day 120.
 PROTOCOL_ROWS = [
-    ("Body weight", (30, 63, 70, 76, 85, 90, 95, 100, 110, 114, 120)),
+    ("Body mass", (30, 63, 70, 76, 85, 90, 95, 100, 110, 114, 120)),
     ("IPGTT", (30, 80, 120)),
     ("Fundus", (33, 45, 83, 120)),
     ("Visual acuity", (120,)),
-    ("Eyes, blood", (END_DAY,)),
+    ("Eyes and blood", (END_DAY,)),
 ]
-
-#: Spanish for panel A. It lives here rather than in the shared table because
-#: some of its labels must break onto two lines in Spanish to fit -- "Agudeza
-#: visual" the margin, "Apertura palpebral" the space left of the high-fat
-#: diet's label -- and "Body weight" is shortened to "Peso" for the same
-#: reason; the longer "Body weight (g)" of panel B still reaches the shared
-#: table first.
-PROTOCOL_SPANISH = {
-    "Study schedule": "Cronograma",
-    "Analysed": "Analizados",
-    "Food intake": "Consumo de alimento",
-    "Water intake": "Consumo de agua",
-    "C57BL/6 mice": "Ratones C57BL/6",
-    "Eye drops": "Instilación",
-    "Right eye: test solution": "Ojo derecho: solución en estudio",
-    "Left eye: saline": "Ojo izquierdo: suero fisiológico",
-    "Body weight": "Peso",
-    "Fundus": "Fondo de ojo",
-    "Visual acuity": "Agudeza\nvisual",
-    "Eyes, blood": "Ojos, sangre",
-    "Eyelid opening": "Apertura\npalpebral",
-    "Lactation": "Lactancia",
-    "Standard chow": "Dieta estándar",
-}
 
 
 def load():
@@ -106,20 +69,12 @@ def load():
         "ipgtt": pd.read_csv(SRC / "Figure_1_ipgtt_long.csv"),
         "intake": pd.read_csv(SRC / "Figure_1_intake_long.csv"),
         "intake_cages": pd.read_csv(SRC / "Figure_1_intake_cages.csv"),
-        "stage_stats": pd.read_csv(SRC / "Figure_1_stage_statistics.csv"),
         "stage_omnibus": pd.read_csv(SRC / "Figure_1_stage_omnibus.csv"),
-        "rounds_stage": pd.read_csv(SRC / "Figure_1_baseline_by_round_stage.csv"),
         "intake_stats": pd.read_csv(SRC / "Figure_1_intake_statistics.csv"),
         "induction": pd.read_csv(SRC / "Figure_1_induction_tests.csv"),
-        "before": pd.read_csv(SRC / "Figure_1_before_high_fat.csv"),
     }
-    # The panels print the tests on every measurement; the repeat on the
-    # measurements taken before the high-fat diet is read only by the legend.
-    D["rounds_stage_all"], D["induction_all"] = D["rounds_stage"], D["induction"]
-    D["rounds_stage"] = D["rounds_stage"][D["rounds_stage"]["cohort"] == COHORT]
     D["induction"] = D["induction"][D["induction"]["cohort"] == INDUCTION_COHORT]
     drawn = set(D["cohort"].loc[pc.as_bool(D["cohort"]["in_figure_1"]), "animal_id"])
-    D["all_animals"] = D["animals"][D["animals"]["animal_id"].isin(drawn)]
     # Panel I alone also counts the two STZ animals excluded as failed inductions.
     D["induction_animals"] = D["animals"][
         D["animals"]["animal_id"].isin(drawn | pc.INDUCTION_FAILURES)
@@ -146,868 +101,331 @@ def high_fat_cages(D) -> pd.DataFrame:
     return out.sort_values(["from_day", "cage_id"])
 
 
-def high_fat_label(D) -> dict[str, str]:
-    """Panel A's name for the high-fat diet, in English and Spanish: how many
-    cages of each stage drawn moved onto it."""
-    counts = high_fat_cages(D).query("drawn")["cage_stage"].value_counts()
-    groups = [(int(counts[s]), STAGE_TICKS[s]) for s in STAGES if s in counts]
-    total = sum(n for n, _ in groups)
-    en = " and ".join(f"{n} {tick}" for n, tick in groups)
-    es = " y ".join(f"{n} jaula{'s' if n != 1 else ''} {tick}" for n, tick in groups)
-    return {
-        "en": f"High-fat diet:\n{en} cage{'s' if total != 1 else ''}",
-        "es": f"Dieta alta en grasa:\n{es}",
-    }
-
-
-def pair_text(stage_stats, endpoint, g1, g2, cohort=COHORT):
-    """The nominal p and its Holm partner for one stage contrast."""
-    row = stage_stats[
-        (stage_stats["endpoint"] == endpoint)
-        & (stage_stats["group1"] == g1)
-        & (stage_stats["group2"] == g2)
-        & (stage_stats["cohort"] == cohort)
-    ]
-    if row.empty:
-        return "NA"
-    r = row.iloc[0]
-    return f"{pc.fmt_p(r['p'])}\nHolm {r['p_holm']:.3g}"
-
-
-def omnibus_text(stage_omnibus, endpoint):
-    row = stage_omnibus[
-        (stage_omnibus["endpoint"] == endpoint) & (stage_omnibus["cohort"] == COHORT)
-    ]
-    if row.empty:
-        return ""
-    r = row.iloc[0]
-    return f"Kruskal-Wallis {pc.fmt_p(r['p'])} · q = {r['p_bh_across_endpoints']:.2g}"
-
-
-def stage_bars(
-    ax,
-    animals,
-    column,
-    title,
-    ylabel,
-    stage_stats,
-    stage_omnibus,
-    *,
-    baseline_zero=False,
-    headroom=1.95,
-):
-    """One bar per stage with every animal on it, and the three contrasts."""
-    data = animals[animals["stage"].isin(STAGES)]
-    summary = pc.bar_with_points(
-        ax, data, column, "stage", STAGES, colors=STAGE_COLORS, marker_by="sex", show_n=False
-    )
-    ax.set_xticklabels([f"{STAGE_TICKS[s]}\nn = {summary.get(s, {}).get('n', 0)}" for s in STAGES])
-    ax.set_ylabel(ylabel)
-    pc.titled(ax, title, omnibus_text(stage_omnibus, column), size=5.8, base_pad=10.0)
-    values = data[column].dropna()
-    if values.empty:
-        return
-    top = float(values.max())
-    floor = min(0.0, float(values.min())) if baseline_zero else float(values.min())
-    span = max(top - floor, 1e-9)
-    if baseline_zero:
-        ax.axhline(0, color=pc.COLORS["ink"], linewidth=0.6, zorder=1)
-    for k, (i, j) in enumerate(((0, 1), (1, 2), (0, 2))):
-        pc.bracket(
-            ax,
-            i,
-            j,
-            top + span * (0.10 + 0.28 * k),
-            pair_text(stage_stats, column, STAGES[i], STAGES[j]),
-        )
-    ax.set_ylim(floor - 0.06 * span, floor + span * headroom)
-    ax.tick_params(axis="x", labelsize=5.8)
+TRANSLATIONS = {
+    "Study groups": "Grupos del estudio",
+    "Planned assessments": "Evaluaciones previstas",
+    "Postnatal day": "Día posnatal",
+    "Day 2": "Día 2",
+    "Days 12–14": "Días 12–14",
+    "Day 21": "Día 21",
+    "STZ exposure": "Exposición a STZ",
+    "No injection": "Sin inyección",
+    "Eye drops from eye opening": "Gotas desde la apertura ocular",
+    "Left eye, saline": "Ojo izquierdo, solución salina",
+    "Right eye, test solution": "Ojo derecho, solución en estudio",
+    "Diet and eye drops": "Dieta y gotas oftálmicas",
+    "Weaning": "Destete",
+    "High-fat diet": "Dieta alta en grasa",
+    "Days": "Días",
+    "Body mass": "Peso corporal",
+    "Fundus": "Fondo de ojo",
+    "Visual acuity": "Agudeza visual",
+    "Eyes and blood": "Ojos y sangre",
+    "Age (days)": "Edad (días)",
+    "Mass (g)": "Peso (g)",
+    "Total weight gain": "Ganancia de peso",
+    "Gain (g)": "Ganancia (g)",
+    "Daily weight gain": "Ganancia diaria",
+    "Gain (g/day)": "Ganancia (g/día)",
+    "Peak fasting glucose": "Glucemia máxima",
+    "Fasting glucose": "Glucemia en ayunas",
+    "Glucose (mg/dL)": "Glucosa (mg/dL)",
+    "Assessment round": "Ronda de evaluación",
+    "Time (min)": "Tiempo (min)",
+    "Glucose tolerance": "Tolerancia a la glucosa",
+    "Last IPGTT": "Última PTGIP",
+    "STZ, >250 mg/dL": "STZ, >250 mg/dL",
+    "Mice (%)": "Ratones (%)",
+    "Food intake": "Consumo de alimento",
+    "Water intake": "Consumo de agua",
+    "Cage means": "Medias por jaula",
+    "Food": "Alimento",
+    "Water": "Agua",
+    "Relative to control": "Respecto al control",
+    "Mean ± SD": "Media ± DE",
+    "g/mouse/day": "g/ratón/día",
+    "mL/mouse/day": "mL/ratón/día",
+    "Standard chow": "Dieta estándar",
+    "Control mean": "Media control",
+}
 
 
 def build(D):
-    animals, mass = D["animals"], D["mass"]
-    baseline, ipgtt, intake = D["baseline"], D["ipgtt"], D["intake"]
-    induction, intake_cages = D["induction"], D["intake_cages"]
-    stage_stats, stage_omnibus = D["stage_stats"], D["stage_omnibus"]
-    rounds_stage, intake_stats = D["rounds_stage"], D["intake_stats"]
+    animals = D["animals"]
+    cages = D["intake_cages"]
+    selected = cages[pc.as_bool(cages["drawn"])]
+    treated = D["induction_animals"].query("group=='STZ'")
+    omnibus = D["stage_omnibus"].query("cohort==@COHORT").set_index("endpoint")
+    intake_stats = D["intake_stats"].set_index("endpoint")
 
-    def panel_protocol(ax):
-        """The protocol: one row per procedure on an axis of days of life.
+    def protocol(ax):
+        """Separate the intended visit schedule from observed diet change dates."""
+        ax.set(xlim=(0, 160), ylim=(0, 32))
+        ax.axis("off")
 
-        The analysed cohort excludes the two unsuccessful inductions,
-        which panel I includes in the denominator.
-        """
-        everyone = D["all_animals"]
-        arm = everyone[everyone["stage"].isin(STAGES)]
-        n_stz = int((arm["group"] == "STZ").sum())
-        n_control = int((arm["group"] == "Control").sum())
-        ink = pc.COLORS["ink"]
-        y_diet, y_events, step = 1.0, 1.95, 0.85
-        rows = {
-            label: y_events + step * (len(PROTOCOL_ROWS) - i)
-            for i, (label, _) in enumerate(PROTOCOL_ROWS)
-        }
-        y_drops = max(rows.values()) + 1.175
-        for label, days in PROTOCOL_ROWS:
-            y = rows[label]
-            ax.plot([0, END_DAY], [y, y], color=pc.COLORS["grid"], linewidth=0.45, zorder=1)
-            ax.plot(
-                days,
-                [y] * len(days),
-                linestyle="none",
-                marker="v",
-                markersize=3.3,
-                color=ink,
-                markeredgewidth=0,
-                zorder=3,
-            )
-        # The two bars illustrate the allocation for the retinal subset.
-        for dy, agent, text in (
-            (0.275, "TRE", "Right eye: test solution"),
-            (-0.275, "SF", "Left eye: saline"),
-        ):
-            ax.barh(
-                y_drops + dy,
-                END_DAY - EYELID_OPENING_DAY,
-                left=EYELID_OPENING_DAY,
-                height=0.46,
-                color=pc.THERAPY_COLORS[agent],
-                linewidth=0,
-                zorder=2,
-            )
+        def text(x, y, label, **kw):
             ax.text(
-                (EYELID_OPENING_DAY + END_DAY) / 2,
-                y_drops + dy,
-                text,
-                fontsize=5.0,
-                color="white",
-                fontweight="semibold",
-                ha="center",
-                va="center_baseline",
-                zorder=4,
+                x, y, label, va="center", ha=kw.pop("ha", "center"), fontsize=kw.pop("fs", 6), **kw
             )
-        # The diet bar, with the injection, the opening of the eyelids and the
-        # first move to the high-fat diet pointed onto it. Only some cages
-        # moved (high_fat_cages), so from that day the bar splits: the
-        # high-fat diet above, standard chow going on below.
-        high_fat = high_fat_cages(D).query("drawn")
-        high_fat_from = float(high_fat["from_day"].min()) if len(high_fat) else END_DAY
-        for start, stop, fill, text, centre in (
-            (0, WEANING_DAY, "#F2F4F4", "Lactation", WEANING_DAY / 2),
-            (WEANING_DAY, END_DAY, "#D7DBDD", "Standard chow", (WEANING_DAY + high_fat_from) / 2),
-        ):
-            ax.barh(
-                y_diet,
-                stop - start,
-                left=start,
-                height=0.78,
-                color=fill,
-                edgecolor=ink,
-                linewidth=0.6,
-                zorder=2,
-            )
-            ax.text(
-                centre,
-                y_diet,
-                text,
-                fontsize=4.4 if start == 0 else 5.0,
-                color=ink,
-                ha="center",
-                va="center",
-                linespacing=0.95,
-                zorder=4,
-            )
-        arrows = [
-            (STZ_DAY, pc.COLORS["STZ"], "STZ i.p.", "left"),
-            (EYELID_OPENING_DAY, ink, "Eyelid opening", "right"),
-        ]
-        if len(high_fat):
-            ax.barh(
-                y_diet + 0.195,
-                END_DAY - high_fat_from,
-                left=high_fat_from,
-                height=0.39,
-                color="#B2BABB",
-                edgecolor=ink,
-                linewidth=0.6,
-                zorder=3,
-            )
-            arrows.append((high_fat_from, ink, high_fat_label(D)["en"], "left"))
-        bar_top = y_diet + 0.41
-        for day, colour, text, side in arrows:
-            ax.annotate(
-                "",
-                xy=(day, bar_top),
-                xytext=(day, y_events + 0.4),
-                arrowprops=dict(
-                    arrowstyle="-|>", color=colour, lw=0.9, mutation_scale=5.5, shrinkA=0, shrinkB=0
-                ),
-                zorder=5,
-            )
-            ax.text(
-                day - 1.4 if side == "left" else day + 1.4,
-                y_events,
-                text,
-                fontsize=5.0,
-                color=ink,
-                ha="right" if side == "left" else "left",
-                va="center",
-                linespacing=0.95,
-            )
-        # The diet bar names its own segments, so its row is not labelled.
-        ax.set_yticks([rows[label] for label, _ in PROTOCOL_ROWS][::-1] + [y_drops])
-        ax.set_yticklabels([label for label, _ in PROTOCOL_ROWS][::-1] + ["Eye drops"])
-        ax.tick_params(axis="y", length=0, labelsize=5.2, pad=1.5)
-        ax.set_ylim(y_diet - 0.58, y_drops + 0.75)
-        ax.set_xlim(-1.5, END_DAY + 2.5)
-        ax.set_xticks(range(0, END_DAY + 1, 20))
-        ax.set_xlabel("Age (days)")
-        pc.tidy(ax, grid_axis=None)
-        ax.spines["left"].set_visible(False)
-        ax.spines["bottom"].set_bounds(0, END_DAY)
-        pc.titled(
-            ax,
-            "Study schedule",
-            f"Analysed: {n_stz} STZ, {n_control} control",
-            size=5.6,
-            base_pad=10.0,
-        )
 
-    def panel_mass(ax):
-        """Body mass against days of life. The axis is the animal's own age, so
-        animals that entered the study months apart are superposed correctly."""
-        for stage in STAGES:
-            sub = mass[mass["stage"] == stage]
-            if sub.empty:
-                continue
-            colour = STAGE_COLORS[stage]
-            for _, trace in sub.groupby("animal_id"):
-                trace = trace.sort_values("age_days")
-                ax.plot(
-                    trace["age_days"],
-                    trace["body_weight_g"],
-                    color=colour,
-                    linewidth=0.4,
-                    alpha=0.33,
-                    zorder=2,
-                )
-            binned = sub.assign(
-                bin=(sub["age_days"] // AGE_BIN_DAYS) * AGE_BIN_DAYS + AGE_BIN_DAYS / 2
-            )
-            per_animal = binned.groupby(["animal_id", "bin"])["body_weight_g"].mean().reset_index()
-            agg = (
-                per_animal.groupby("bin")["body_weight_g"]
-                .agg(["mean", "std", "count"])
-                .reset_index()
-            )
-            agg = agg[agg["count"] >= 2]
-            ax.plot(
-                agg["bin"],
-                agg["mean"],
-                color=colour,
-                linewidth=1.6,
-                zorder=4,
-                label=f"{STAGE_TICKS[stage]} ({sub['animal_id'].nunique()})",
-            )
-            ax.fill_between(
-                agg["bin"],
-                agg["mean"] - agg["std"],
-                agg["mean"] + agg["std"],
-                color=colour,
-                alpha=0.17,
-                linewidth=0,
-                zorder=3,
-            )
-        ax.set_xlabel("Age (days)")
-        ax.set_ylabel("Body weight (g)")
-        ax.set_title("Body mass")
-        # Young animals are light, so the upper left is the one empty corner.
-        ax.legend(loc="upper left", ncol=1, fontsize=5.3)
-        pc.tidy(ax)
-
-    def panel_gain(ax):
-        stage_bars(
-            ax,
-            animals,
-            "weight_gain_g",
-            "Body-weight gain",
-            "Weight gain (g)",
-            stage_stats,
-            stage_omnibus,
-            baseline_zero=True,
-            headroom=2.05,
+        for a, b, title in [
+            (0, 35, "Study groups"),
+            (39, 109, "Planned assessments"),
+            (113, 160, "Diet and eye drops"),
+        ]:
+            text((a + b) / 2, 30, title, weight="bold", fs=6.7)
+            ax.hlines([27.5, 0.5], a, b, color=["#26313b", "#909ba8"], lw=0.42)
+        ax.vlines([37, 111], 2, 26, colors="#909ba8", lw=0.4)
+        text(17.5, 24, "Day 2", weight="bold")
+        counts = animals.stage.value_counts()
+        text(17.5, 19, f"No injection (n = {counts.CONTROL})")
+        text(17.5, 14, f"STZ exposure (n = {len(treated)})")
+        text(
+            17.5,
+            9.7,
+            f"{pc.as_bool(treated.confirmed_hyperglycaemic).sum()}/{len(treated)} >250 mg/dL",
         )
-
-    def panel_gain_rate(ax):
-        stage_bars(
-            ax,
-            animals,
-            "weight_gain_per_day_g",
-            "Weight-gain rate",
-            "Weight gain (g/day)",
-            stage_stats,
-            stage_omnibus,
-            baseline_zero=True,
-            headroom=2.05,
-        )
-
-    def panel_criterion(ax):
-        """Every animal the figure draws, against the criterion, ordered within
-        its stage. The animals on the wrong side of the line are not here:
-        they are listed, with the reason, in Figure_1_cohort.csv."""
-        d = animals[animals["stage"].isin(STAGES)].copy()
-        d["_k"] = d["stage"].map({s: i for i, s in enumerate(STAGES)})
-        d = d.sort_values(["_k", "glycaemia_peak_mgdl"]).reset_index(drop=True)
-        for i, r in d.iterrows():
-            colour = STAGE_COLORS[r["stage"]]
-            ax.scatter(
-                i,
-                r["glycaemia_peak_mgdl"],
-                s=9,
-                marker=pc.MARKERS[r["sex"]],
-                facecolor="white",
-                edgecolor=colour,
-                linewidth=0.8,
-                zorder=4,
-                clip_on=False,
-            )
-        ax.axhline(
-            pc.DIABETES_THRESHOLD_MGDL,
-            color=pc.COLORS["threshold"],
-            linestyle="--",
-            linewidth=0.9,
-            zorder=2,
-        )
-        ax.text(
-            len(d) * 0.99,
-            pc.DIABETES_THRESHOLD_MGDL,
-            "250 mg/dL ",
-            fontsize=5.3,
-            color=pc.COLORS["threshold"],
-            va="top",
-            ha="right",
-        )
-        for stage in STAGES:
-            ax.scatter(
-                np.nan,
-                np.nan,
-                s=9,
-                facecolor="white",
-                edgecolor=STAGE_COLORS[stage],
-                linewidth=0.8,
-                label=f"{STAGE_TICKS[stage]} ({int((d['stage'] == stage).sum())})",
-            )
-        lo, hi = ax.get_ylim()
-        ax.set_ylim(lo, hi + 0.12 * (hi - lo))
-        ax.set_xticks([])
-        ax.set_xlabel("Animals, ordered within stage")
-        ax.set_ylabel("Peak fasting glucose (mg/dL)")
-        ax.set_title("Peak fasting glycaemia")
-        ax.legend(loc="upper left", ncol=1, fontsize=5.1)
-        pc.tidy(ax)
-
-    def panel_rounds(ax):
-        """Fasting glycaemia per round. A bar and an SD need three animals; a
-        stage with fewer at a round is drawn as its points alone."""
-        levels = sorted(baseline["round_label"].unique())
-        width = 0.26
-        for gi, stage in enumerate(STAGES):
-            offs = (gi - 1) * width * 1.04
-            for ri, rnd in enumerate(levels):
-                v = baseline[(baseline["stage"] == stage) & (baseline["round_label"] == rnd)][
-                    "glucose_mgdl"
-                ].dropna()
-                if v.empty:
-                    continue
-                x = ri + offs
-                colour = STAGE_COLORS[stage]
-                if v.size >= MIN_UNITS:
-                    ax.bar(
-                        x,
-                        v.mean(),
-                        width=width,
-                        color=colour,
-                        alpha=0.62,
-                        edgecolor=colour,
-                        linewidth=1.0,
-                        zorder=2,
-                    )
-                    ax.errorbar(
-                        x,
-                        v.mean(),
-                        yerr=v.std(ddof=1),
-                        color=colour,
-                        linewidth=1.0,
-                        capsize=1.5,
-                        zorder=4,
-                    )
-                rng = np.random.default_rng(ri * 10 + gi)
-                ax.scatter(
-                    x + rng.uniform(-0.07, 0.07, v.size),
-                    v,
-                    s=3.2,
-                    facecolor="white",
-                    edgecolor=colour,
-                    linewidth=0.5,
-                    zorder=5,
-                    clip_on=False,
-                )
-            ax.bar(
-                np.nan,
-                np.nan,
+        for x, stage in [(8.6, "DM"), (26.3, "DM1")]:
+            text(
+                x,
+                4.7,
+                f"{STAGE_TICKS[stage]} (n = {counts[stage]})",
                 color=STAGE_COLORS[stage],
-                alpha=0.62,
-                edgecolor=STAGE_COLORS[stage],
-                label=STAGE_TICKS[stage],
+                weight="bold",
             )
-        ax.axhline(
-            pc.DIABETES_THRESHOLD_MGDL,
-            color=pc.COLORS["threshold"],
-            linestyle="--",
-            linewidth=0.8,
-            zorder=1,
-        )
-        ax.set_xticks(range(len(levels)))
-        ax.set_xticklabels(
-            [
-                f"{r}\nn = {baseline[baseline['round_label'] == r]['animal_id'].nunique()}"
-                for r in levels
-            ]
-        )
-        parts = []
-        for rnd in levels:
-            row = rounds_stage[
-                (rounds_stage["stratum"] == rnd)
-                & (rounds_stage["group1"] == "CONTROL")
-                & (rounds_stage["group2"] == "DM")
-            ]
-            if not row.empty:
-                parts.append(f"{rnd} {row.iloc[0]['p_holm']:.0e}".replace("e-0", "e-"))
-        pc.titled(
-            ax,
-            "Fasting glycaemia",
-            f"Control vs {STAGE_TICKS['DM']}, Holm\n" + " · ".join(parts) if parts else "",
-            size=5.4,
-        )
-        ax.set_ylim(0, baseline["glucose_mgdl"].max() * 1.30)
-        ax.set_xlabel("Assessment round")
-        ax.set_ylabel("Fasting glucose (mg/dL)")
-        ax.legend(loc="upper left", ncol=3, fontsize=5.2)
-        pc.tidy(ax)
+        for i, (name, days) in enumerate(PROTOCOL_ROWS):
+            y = 24.5 - 3.6 * i
+            text(39.5, y, name, ha="left", fs=5.8)
+            ax.hlines(y, 57, 108, color="#a7b0ba", lw=0.35)
+            ax.scatter(
+                57 + (np.array(days) - 30) * 51 / 90,
+                np.full(len(days), y),
+                marker="s",
+                s=5.5,
+                color="#1c2934",
+                lw=0,
+            )
+        for day in (30, 45, 60, 75, 90, 105, 120):
+            text(57 + (day - 30) * 51 / 90, 6.4, str(day), fs=5.7)
+        text(82.5, 2.7, "Postnatal day")
+        hfd = high_fat_cages(D).query("drawn")
+        dates = ", ".join(str(int(i)) for i in hfd.from_day)
+        text(136, 24, "Days 12–14", weight="bold")
+        text(136, 20.2, "Left eye, saline")
+        text(136, 16.8, "Right eye, test solution")
+        ax.hlines(14, 116, 157, color="#a7b0ba", lw=0.35)
+        text(136, 11, "Day 21   Weaning", weight="bold")
+        text(136, 7.1, f"High-fat diet ({len(hfd)} cages)")
+        text(136, 3.6, f"Days {dates}")
 
-    def panel_curves(ax):
-        for stage in STAGES:
-            sub = ipgtt[ipgtt["stage"] == stage]
-            if sub.empty:
-                continue
-            agg = (
-                sub.groupby(["animal_id", "time_min"])["glucose_mgdl"]
-                .mean()
-                .reset_index()
-                .groupby("time_min")["glucose_mgdl"]
-                .agg(["mean", "std", "count"])
-                .reset_index()
+    def time_series(ax, kind):
+        mass = kind == "mass"
+        if mass:
+            data, unit, value, unit_label, title = (
+                D["mass"],
+                "animal_id",
+                "body_weight_g",
+                "Mass (g)",
+                "Body mass",
             )
-            agg = agg[(agg["count"] >= 2) & (agg["time_min"] <= COMMON_WINDOW)]
-            colour = STAGE_COLORS[stage]
-            ax.plot(
-                agg["time_min"],
-                agg["mean"],
-                color=colour,
-                marker="o",
-                markersize=2.6,
-                linewidth=1.4,
-                markerfacecolor="white",
-                markeredgewidth=0.7,
-                zorder=4,
-                label=f"{STAGE_TICKS[stage]} ({sub['animal_id'].nunique()})",
+        else:
+            unit, value = "cage_id", "value"
+            unit_label, title = (
+                ("g/mouse/day", "Food intake")
+                if kind == "food"
+                else ("mL/mouse/day", "Water intake")
             )
-            ax.fill_between(
-                agg["time_min"],
-                agg["mean"] - agg["std"],
-                agg["mean"] + agg["std"],
-                color=colour,
-                alpha=0.15,
-                linewidth=0,
-                zorder=3,
-            )
-        # From zero, which leaves the bottom of the panel empty for the key:
-        # the DM1 curve fills the top of it from the first sample.
-        ax.set_ylim(0, ax.get_ylim()[1])
-        ax.set_xlabel("Time after glucose load (min)")
-        ax.set_ylabel("Blood glucose (mg/dL)")
-        ax.set_title("IPGTT")
-        # Two columns fill column by column, so the third stage is moved to
-        # second place to make the key read in stage order across the rows.
-        handles, labels = ax.get_legend_handles_labels()
-        order = [0, 2, 1] if len(handles) == 3 else list(range(len(handles)))
-        ax.legend(
-            [handles[i] for i in order],
-            [labels[i] for i in order],
-            loc="lower right",
-            ncol=2,
-            fontsize=5.2,
-        )
-        pc.tidy(ax)
-
-    def panel_auc(ax):
-        stage_bars(
-            ax,
-            animals,
-            "final_auc_0_60",
-            "IPGTT AUC",
-            "AUC (mg/dL x min)",
-            stage_stats,
-            stage_omnibus,
-            baseline_zero=True,
-            headroom=2.05,
-        )
-
-    def panel_induction(ax):
-        """Induction success by sex. This is the one claim in the figure that
-        is about the injection rather than the stage, so it keeps the
-        induction grouping, and it is the one panel that counts the animals
-        the criterion removes, because they are its failures. It is restricted
-        to neonatal exposure. STZ2m used a separate protocol."""
-        sexes = ["Female", "Male"]
-        everyone = D["induction_animals"]
-        stz = everyone[
-            (everyone["group"] == "STZ")
-            & everyone["stage"].isin(STAGES)
-            & (
-                ~everyone["animal_id"].isin(pc.ANIMAL_EXCLUSIONS)
-                | everyone["animal_id"].isin(pc.INDUCTION_FAILURES)
-            )
-        ]
-        conf = [
-            int(((stz["sex"] == s) & pc.as_bool(stz["confirmed_hyperglycaemic"])).sum())
-            for s in sexes
-        ]
-        fail = [
-            int(((stz["sex"] == s) & ~pc.as_bool(stz["confirmed_hyperglycaemic"])).sum())
-            for s in sexes
-        ]
-        x = np.arange(len(sexes))
-        ax.bar(
-            x,
-            conf,
-            width=0.55,
-            color=pc.COLORS["STZ"],
-            alpha=0.85,
-            edgecolor=pc.COLORS["STZ"],
-            linewidth=1.1,
-            label="Above glucose criterion",
-        )
-        ax.bar(
-            x,
-            fail,
-            width=0.55,
-            bottom=conf,
-            color="#9AA5A8",
-            alpha=0.9,
-            edgecolor="#5D6D7E",
-            linewidth=1.1,
-            label="Below glucose criterion",
-        )
-        for i, (c, f) in enumerate(zip(conf, fail)):
-            ax.text(
-                i,
-                c / 2,
-                f"{c}",
-                ha="center",
-                va="center",
-                fontsize=6.6,
-                color="white",
-                fontweight="bold",
-            )
-            if f:
-                ax.text(
-                    i,
-                    c + f / 2,
-                    f"{f}",
-                    ha="center",
-                    va="center",
-                    fontsize=6.6,
-                    color=pc.COLORS["ink"],
-                )
-            ax.text(
-                i,
-                c + f + 0.25,
-                f"{100 * c / (c + f):.0f}%",
-                ha="center",
-                va="bottom",
-                fontsize=5.9,
-                color=pc.COLORS["annot"],
-            )
-        r = induction.iloc[0]
-        # With no failure in one sex the odds ratio is infinite, and printing
-        # "OR = inf" would read as an effect size; the legend says why it is
-        # absent.
-        odds = f" · OR = {r['odds_ratio']:.1f}" if np.isfinite(r["odds_ratio"]) else ""
-        pc.titled(
-            ax,
-            "Glucose criterion",
-            f"Fisher exact {pc.fmt_p(r['p'])}{odds}",
-            size=pc.STAT_SIZE,
-            base_pad=10.0,
-        )
-        ax.set_xticks(x)
-        ax.set_xticklabels(sexes)
-        ax.set_ylabel("STZ animals")
-        ax.set_ylim(0, max(np.array(conf) + np.array(fail)) * 1.52)
-        ax.legend(loc="upper left", ncol=1, fontsize=5.3)
-        pc.tidy(ax)
-
-    def panel_intake(kind):
-        def draw(ax):
-            """One thin line per cage, coloured by the cage's stage, under the
-            mean and band of every stage with at least three cages. A stage
-            with fewer is its cages alone, dashed, and is not tested."""
-            drawn = intake_cages[pc.as_bool(intake_cages["drawn"])]
-            stage_of = drawn.set_index("cage_id")["cage_stage"]
-            sub = intake[
-                (intake["kind"] == kind)
-                & pc.as_bool(intake["in_age_curve"])
-                & intake["cage_id"].isin(stage_of.index)
+            table = D["intake"]
+            data = table[
+                (table.kind == kind)
+                & pc.as_bool(table.in_age_curve)
+                & table.cage_id.isin(selected.cage_id)
             ].copy()
-            sub["stage"] = sub["cage_id"].map(stage_of)
-            n_cages = sub.groupby("stage")["cage_id"].nunique()
-            for cage_id, cage in sub.groupby("cage_id"):
-                stage = cage["stage"].iloc[0]
-                cage = cage.sort_values("age_days")
-                few = n_cages.get(stage, 0) < MIN_UNITS
+            data["stage"] = data.cage_id.map(selected.set_index("cage_id").cage_stage)
+        for stage in STAGES:
+            d = data[data.stage == stage].dropna(subset=[value, "age_days"]).sort_values("age_days")
+            c = STAGE_COLORS[stage]
+            for _, a in d.groupby(unit):
                 ax.plot(
-                    cage["age_days"],
-                    cage["value"],
-                    color=STAGE_COLORS[stage],
-                    linewidth=1.0 if few else 0.6,
-                    alpha=0.9 if few else 0.45,
-                    linestyle=(0, (3, 1.6)) if few else "-",
-                    zorder=2,
+                    a.age_days,
+                    a[value],
+                    lw=0.36 if stage != "DM1" or mass else 0.82,
+                    color=c,
+                    alpha=0.48 if stage != "DM1" or mass else 1,
+                    marker="." if len(a) == 1 else None,
                 )
-            for stage in STAGES:
-                g = sub[sub["stage"] == stage]
-                n = int(n_cages.get(stage, 0))
-                if n == 0:
-                    continue
-                colour = STAGE_COLORS[stage]
-                if n < MIN_UNITS:
-                    ax.plot(
-                        [],
-                        [],
-                        color=colour,
-                        linewidth=1.0,
-                        linestyle=(0, (3, 1.6)),
-                        label=f"{STAGE_TICKS[stage]} ({n} cage{'s' if n > 1 else ''})",
-                    )
-                    continue
-                binned = g.assign(
-                    bin=(g["age_days"] // AGE_BIN_DAYS) * AGE_BIN_DAYS + AGE_BIN_DAYS / 2
-                )
-                per_cage = binned.groupby(["cage_id", "bin"])["value"].mean().reset_index()
-                agg = per_cage.groupby("bin")["value"].agg(["mean", "std", "count"]).reset_index()
-                keep = agg[agg["count"] >= 2]
-                ax.plot(
-                    keep["bin"],
-                    keep["mean"],
-                    color=colour,
-                    linewidth=1.9,
-                    zorder=4,
-                    label=f"{STAGE_TICKS[stage]} ({n} cages)",
-                )
-                ax.fill_between(
-                    keep["bin"],
-                    keep["mean"] - keep["std"],
-                    keep["mean"] + keep["std"],
-                    color=colour,
-                    alpha=0.16,
-                    linewidth=0,
-                    zorder=3,
-                )
-            row = intake_stats[intake_stats["endpoint"] == f"{kind}_intake"]
-            note = (
-                pc.p_text(row.iloc[0]["raw_p"], row.iloc[0]["adjusted_p"]) if not row.empty else ""
+            # Give each animal or cage equal weight in each seven-day interval.
+            bins = (d.age_days // AGE_BIN_DAYS + 0.5) * AGE_BIN_DAYS
+            means = d.groupby([unit, bins])[value].mean().groupby(level=1).agg(["mean", "count"])
+            keep = means[means["count"] >= 2]
+            ax.plot(
+                keep.index,
+                keep["mean"],
+                lw=1.05,
+                marker="o",
+                ms=2.1,
+                mec="white",
+                mew=0.19,
+                color=c,
             )
-            pc.titled(ax, KIND_TITLE[kind], note, size=5.8, base_pad=10.0)
-            lo, hi = ax.get_ylim()
-            ax.set_ylim(0, hi * INTAKE_HEADROOM[kind])
-            ax.set_xlabel("Age (days)")
-            ax.set_ylabel(KIND_LABEL[kind])
-            ax.legend(loc="upper right", ncol=1, fontsize=5.1)
-            pc.tidy(ax)
+        ax.set(xlabel="Age (days)", ylabel=unit_label)
+        ax.xaxis.set_major_locator(pc.matplotlib.ticker.MaxNLocator(5, integer=True))
+        note = (
+            f"n = {data.animal_id.nunique()}"
+            if mass
+            else pc.p_label(intake_stats.loc[kind + "_intake", "p_holm"], "Holm P")
+        )
+        pc.heading(ax, title, note)
 
-        return draw
+    def outcome(ax, field, title, unit):
+        pc.grouped_points(ax, animals, field, STAGES)
+        ax.set_ylabel(unit)
+        pc.heading(ax, title, pc.p_label(omnibus.loc[field, "p_bh_across_endpoints"], "BH P"))
+        if field == "glycaemia_peak_mgdl":
+            ax.axhline(pc.DIABETES_THRESHOLD_MGDL, ls="--", color=".2", lw=0.48, zorder=0)
+            ax.set(ylim=(0, 680), yticks=[0, 100, 250, 400, 500, 600])
+        if field == "final_auc_0_60":
+            ax.set_ylim(bottom=0)
+            ax.yaxis.set_major_formatter(
+                pc.matplotlib.ticker.FuncFormatter(lambda y, _: f"{y/1000:g}")
+            )
 
-    def panel_intake_stage(ax):
-        """Mean intake per cage by stage, as a fold of the control cages.
+    def rounds(ax):
+        base = D["baseline"]
+        names = sorted(base.round_label.unique())
+        ticks = []
+        for i, name in enumerate(names):
+            frame = base[base.round_label == name]
+            ticks.append(f"{name}\n(n = {frame.animal_id.nunique()})")
+            for j, stage in enumerate(STAGES):
+                v = frame.loc[frame.stage == stage, "glucose_mgdl"].dropna()
+                pc.dot_summary(ax, i + (j - 1) * 0.285, v, stage, width=0.23, size=5)
+        ax.axhline(pc.DIABETES_THRESHOLD_MGDL, ls="--", color=".2", lw=0.48, zorder=0)
+        ax.set_xticks(range(len(names)), ticks)
+        ax.set(
+            xlim=(-0.5, len(names) - 0.5),
+            ylim=(0, 710),
+            yticks=[0, 100, 250, 400, 500, 600],
+            ylabel="Glucose (mg/dL)",
+        )
+        pc.heading(ax, "Fasting glucose", "Assessment round")
 
-        Food and water have different units and cannot share an axis, so both
-        are divided by the mean of the control cages. The cages and the
-        per-cage values are exactly those J and K draw and test."""
-        tested = intake_cages[pc.as_bool(intake_cages["in_contrast"])]
-        shown = [s for s in STAGES if (tested["cage_stage"] == s).any()]
-        width = 0.26
-        for ki, kind in enumerate(("food", "water")):
-            reference = tested.loc[tested["cage_stage"] == "CONTROL", f"{kind}_mean"].mean()
-            if not np.isfinite(reference) or reference == 0:
-                continue
-            for si, stage in enumerate(shown):
-                v = (
-                    tested.loc[tested["cage_stage"] == stage, f"{kind}_mean"].dropna().to_numpy()
-                    / reference
-                )
-                if v.size < MIN_UNITS:
-                    continue
-                x = ki + (si - (len(shown) - 1) / 2) * width * 1.05
-                colour = STAGE_COLORS[stage]
-                ax.bar(
-                    x,
-                    v.mean(),
-                    width=width,
-                    color=colour,
-                    alpha=0.62,
-                    edgecolor=colour,
-                    linewidth=1.0,
-                    zorder=2,
-                )
-                ax.errorbar(
-                    x,
-                    v.mean(),
-                    yerr=v.std(ddof=1),
-                    color=colour,
-                    linewidth=1.0,
-                    capsize=1.5,
-                    zorder=4,
-                )
-                rng = np.random.default_rng(ki * 7 + si)
-                ax.scatter(
-                    x + rng.uniform(-0.07, 0.07, v.size),
-                    v,
-                    s=5.0,
-                    facecolor="white",
-                    edgecolor=colour,
-                    linewidth=0.7,
-                    zorder=5,
-                    clip_on=False,
-                )
-        for stage in shown:
-            ax.bar(
-                np.nan,
-                np.nan,
+    def curves(ax):
+        table = D["ipgtt"]
+        for j, stage in enumerate(STAGES):
+            d = table[(table.stage == stage) & (table.time_min <= COMMON_WINDOW)]
+            a = (
+                d.groupby(["animal_id", "time_min"])
+                .glucose_mgdl.mean()
+                .groupby(level=1)
+                .agg(["mean", "std", "count"])
+            )
+            a = a[a["count"] >= 2]
+            ax.errorbar(
+                a.index,
+                a["mean"],
+                yerr=a["std"],
+                marker=("o", "s", "^")[j],
+                lw=0.85,
+                ms=3.2,
+                elinewidth=0.45,
                 color=STAGE_COLORS[stage],
-                alpha=0.62,
-                edgecolor=STAGE_COLORS[stage],
-                label=STAGE_TICKS[stage],
+                mew=0.4,
+                capsize=1.6,
             )
-        ax.axhline(1.0, color=pc.COLORS["ink"], linewidth=0.7, zorder=1)
-        lines = []
-        for kind in ("food", "water"):
-            row = intake_stats[intake_stats["endpoint"] == f"{kind}_intake"]
-            if not row.empty:
-                lines.append(
-                    f"{kind.capitalize()} "
-                    + pc.p_text(row.iloc[0]["raw_p"], row.iloc[0]["adjusted_p"])
-                )
-        pc.titled(ax, "Intake by stage", "\n".join(lines), size=5.5)
-        ax.set_xticks([0, 1])
-        ax.set_xticklabels(["Food", "Water"])
-        ax.set_ylabel("Fold of control cages")
-        ax.set_xlim(-0.55, 1.55)
-        lo, hi = ax.get_ylim()
-        ax.set_ylim(0, hi * 1.30)
-        ax.legend(loc="upper left", ncol=3, fontsize=5.2)
-        pc.tidy(ax)
+        ax.set(
+            xticks=sorted(table.loc[table.time_min <= COMMON_WINDOW, "time_min"].unique()),
+            xlabel="Time (min)",
+            ylabel="Glucose (mg/dL)",
+            ylim=(0, None),
+        )
+        pc.heading(ax, "Glucose tolerance", "IPGTT")
+
+    def induction(ax):
+        for i, sex in enumerate(["Female", "Male"]):
+            frame = treated[treated.sex == sex]
+            n = len(frame)
+            k = pc.as_bool(frame.confirmed_hyperglycaemic).sum()
+            height = 100 * k / n
+            ax.vlines(i, 0, height, color="#323d47", lw=0.7)
+            ax.plot(i, height, marker=pc.MARKERS[sex], c="#303c47", ms=4.4)
+            ax.text(i, height + 6, f"{k}/{n}", ha="center", va="bottom")
+        ax.set_xticks([0, 1], ["Female", "Male"])
+        ax.set(xlim=(-0.5, 1.5), ylim=(0, 121), yticks=[0, 25, 50, 75, 100], ylabel="Mice (%)")
+        pc.heading(ax, "STZ, >250 mg/dL", pc.p_label(D["induction"].iloc[0].p, "Fisher P"))
+
+    def relative(ax):
+        tested = cages[pc.as_bool(cages.in_contrast)]
+        ax.axhline(1, ls="--", c=".2", lw=0.45, zorder=0)
+        for i, field in enumerate(("food_mean", "water_mean")):
+            control = tested.loc[tested.cage_stage == "CONTROL", field].mean()
+            for stage, offset in [("CONTROL", -0.19), ("DM", 0.19)]:
+                values = tested.loc[tested.cage_stage == stage, field].dropna() / control
+                pc.dot_summary(ax, i + offset, values, stage, width=0.28)
+        ax.set_xticks([0, 1], ["Food", "Water"])
+        ax.set(ylabel="Relative to control", xlim=(-0.5, 1.5), ylim=(0, None))
+        pc.heading(ax, "Cage means", f"{tested.cage_id.nunique()} cages")
 
     return {
-        "A": panel_protocol,
-        "B": panel_mass,
-        "C": panel_gain,
-        "D": panel_gain_rate,
-        "E": panel_criterion,
-        "F": panel_rounds,
-        "G": panel_curves,
-        "H": panel_auc,
-        "I": panel_induction,
-        "J": panel_intake("food"),
-        "K": panel_intake("water"),
-        "L": panel_intake_stage,
+        "A": protocol,
+        "B": lambda ax: time_series(ax, "mass"),
+        "C": lambda ax: outcome(ax, "weight_gain_g", "Total weight gain", "Gain (g)"),
+        "D": lambda ax: outcome(ax, "weight_gain_per_day_g", "Daily weight gain", "Gain (g/day)"),
+        "E": lambda ax: outcome(
+            ax, "glycaemia_peak_mgdl", "Peak fasting glucose", "Glucose (mg/dL)"
+        ),
+        "F": rounds,
+        "G": curves,
+        "H": lambda ax: outcome(ax, "final_auc_0_60", "Last IPGTT", "AUC (10³ mg·min/dL)"),
+        "I": induction,
+        "J": lambda ax: time_series(ax, "food"),
+        "K": lambda ax: time_series(ax, "water"),
+        "L": relative,
     }
 
 
-def legend_text(D, spanish=False) -> str:
-    """Use the same denominators and comparison families as the panels."""
-    counts = D["animals"].groupby("stage").size()
-    cohort = ", ".join(f"{STAGE_TICKS[k]} {counts[k]}" for k in STAGES)
-    fisher = D["induction"].iloc[0]
-    treated = D["induction_animals"].query("group == 'STZ'")
-    success = f"{pc.as_bool(treated.confirmed_hyperglycaemic).sum()}/{len(treated)}"
-    cages = D["intake_stats"].set_index("endpoint")
-    food, water = (cages.loc[f"{k}_intake"] for k in ("food", "water"))
-    switch = high_fat_cages(D).query("drawn")
-    days = ", ".join(str(int(x)) for x in switch.from_day)
+def legend_text(D, spanish=False):
     if spanish:
-        return (
-            f"Figura 1. Glucemia, crecimiento y consumo tras la exposición neonatal a estreptozotocina (STZ).\n\n"
-            f"(A) Cronograma esquemático. Cohorte analizada ({cohort}). Los grupos DM1 y DM2 son categorías del estudio. "
-            f"El destete se indica el día 21. Las gotas se iniciaron al abrirse los párpados (días 12–14). Se muestra la asignación ocular de los seis animales de la Figura 2. "
-            f"Las cuatro jaulas DM2 indicadas comenzaron la dieta alta en grasa a los {days} días. Las edades reales al final del seguimiento variaron.\n"
-            "(B) Peso por edad. Las líneas finas representan animales y las bandas indican una desviación estándar (DE) en intervalos de siete días. "
-            "(C, D) Aumento de peso total y por día. (E) Glucemia máxima en ayunas. (F) Glucemia por ronda de evaluación de cada animal. "
-            "(G) Curvas de tolerancia a la glucosa tras inyección intraperitoneal (IPGTT), promediadas por animal y luego por grupo. "
-            "(H) Área bajo la curva de la última prueba válida entre 0 y 60 min. El límite del glucómetro fue 600 mg/dL.\n"
-            f"(I) {success} animales tratados con STZ superaron 250 mg/dL. Se incluyen 2B4 y 4B1 en el denominador. Prueba exacta de Fisher por sexo, p = {fisher.p:.3g}.\n"
-            f"(J, K) Consumo diario por jaula con dieta estándar. Se compararon {int(food.n1)} jaulas control y {int(food.n2)} DM2. Las jaulas mixtas 2B y 3C se asignaron a control. "
-            "La jaula DM1 se muestra sólo como referencia. (L) Promedios por jaula relativos a la media de las jaulas control.\n"
-            "Los círculos representan hembras y los triángulos machos en C–E y H. Las barras en C, D, F, H y L indican la media ± DE con tres o más unidades. Prueba de Kruskal–Wallis con aproximación de chi cuadrado y ajuste de Benjamini–Hochberg entre variables. "
-            "Pruebas bilaterales exactas de Mann–Whitney con ajuste de Holm dentro de cada variable o ronda y entre los dos consumos.\n"
-        )
-    return (
-        "Figure 1. Glucose, growth and intake after neonatal streptozotocin (STZ) exposure.\n\n"
-        f"(A) Schematic schedule for the analysed cohort ({cohort}). DM1 and DM2 are study labels. "
-        "Weaning is shown at day 21. Drops began at eye opening (days 12–14). The eye assignments illustrate the six mice in Figure 2. "
-        f"The four DM2 cages shown switched to a high-fat diet at ages {days} days. Actual follow-up varied.\n"
-        "(B) Body mass by age. Thin lines show mice. Bands show one standard deviation (SD) in seven-day bins. "
-        "(C, D) Total and daily weight gain. (E) Peak fasting glucose. (F) Fasting glucose by each animal’s assessment round. "
-        "(G) Intraperitoneal glucose tolerance test (IPGTT) curves averaged within mouse and then across mice. "
-        "(H) Area under the last valid 0–60 min curve. The meter capped readings at 600 mg/dL.\n"
-        f"(I) Fasting glucose exceeded 250 mg/dL in {success} exposed mice. The denominator includes 2B4 and 4B1. Fisher’s exact test by sex gave p = {fisher.p:.3g}.\n"
-        f"(J, K) Daily food and water intake during standard feeding. We compared {int(food.n1)} control and {int(food.n2)} DM2 cages. "
-        "Mixed cages 2B and 3C counted as controls. The single DM1 cage is shown for context. "
-        f"(L) Cage means relative to the control mean. Holm-adjusted p = {food.p_holm:.4f} for food and {water.p_holm:.4f} for water.\n"
-        "Circles indicate females and triangles indicate males in C–E and H. Bars in C, D, F, H and L show mean ± SD where at least three units contribute. Kruskal–Wallis tests used the chi-square approximation and Benjamini–Hochberg adjustment across endpoints. "
-        "Exact two-sided Mann–Whitney tests used Holm adjustment within each endpoint or round and across the two intake measures.\n"
-    )
+        return """Figura 1. Glucemia, crecimiento y consumo tras la exposición neonatal a estreptozotocina (STZ).
+
+(A) Calendario previsto. Dos de los 22 ratones expuestos no superaron 250 mg/dL y sólo contribuyen a I. La asignación ocular se refiere a los seis ratones de la figura 2. Las fechas de inicio de la dieta rica en grasa corresponden al primer registro por jaula.
+(B–E) Peso, ganancia total y diaria y glucemia máxima en ayunas. (F) Glucemia en cada ronda, con el número total de ratones. La línea discontinua en E y F indica 250 mg/dL. El glucómetro registró hasta 600 mg/dL.
+(G) Prueba de tolerancia a la glucosa intraperitoneal (IPGTT). Se promediaron las visitas por ratón. (H) Área bajo la curva (AUC) en los primeros 60 min de la última prueba válida. (I) Ratones expuestos con al menos una medición superior a 250 mg/dL, por sexo.
+(J, K) Consumo por jaula con dieta estándar. (L) Medias de seis jaulas control y cinco DM2 divididas por la media control. Las jaulas 2B y 3C se clasificaron como controles.
+En B, J y K las líneas finas corresponden a ratones o jaulas y las gruesas a medias semanales de al menos dos unidades. En C–F y H cada punto es un ratón. Los símbolos indican el sexo en C–E y H. Las líneas negras indican la media ± desviación estándar (DE) con tres o más unidades. Se usaron pruebas de Kruskal–Wallis con ajuste de Benjamini–Hochberg (BH), prueba exacta de Fisher en I y pruebas de Mann–Whitney con ajuste de Holm en J y K.
+"""
+    return """Figure 1. Blood glucose, growth and intake after neonatal streptozotocin exposure.
+
+(A) Planned assessments. Two of 22 streptozotocin (STZ) recipients never exceeded 250 mg/dL and contribute only to I. Eye assignments refer to the six mice in Fig. 2. Diet dates mark the first record of high-fat food in each of four cages.
+(B–E) Body mass, total and daily weight gain and peak fasting glucose. (F) Fasting glucose at successive visits, with the total number of mice per visit. Dashed lines in E and F mark 250 mg/dL. The meter recorded up to 600 mg/dL.
+(G) Intraperitoneal glucose tolerance tests (IPGTT). We averaged visits within each mouse before calculating group means and standard deviations (SD). (H) Area under the curve (AUC) over the first 60 min of the last valid test. (I) STZ recipients with at least one fasting value above 250 mg/dL, by sex.
+(J, K) Food and water intake on standard chow. (L) Means for six control and five DM2 cages divided by the control mean. We counted mixed cages 2B and 3C as controls. The single DM1 cage appears only in J and K.
+Thin lines in B, J and K track mice or cages. Heavy lines show weekly means for at least two units. Each point in C–F and H represents one mouse. Shapes indicate sex in C–E and H. Black lines show means ± SD for at least three units. P values are from Kruskal–Wallis tests with Benjamini–Hochberg (BH) adjustment, Fisher’s exact test (I) and Mann–Whitney tests with Holm adjustment across both intake measures (J, K).
+"""
 
 
-def main() -> int:
+def main():
     pc.use_paper_style()
     D = load()
     builders = build(D)
-    order = list(builders)
-
-    # The grid and the margins are those of the twelve-panel figure, so every
-    # panel keeps its size; the protocol fills the cell the former
-    # age-at-termination panel left.
-    fig, axes = pc.plt.subplots(4, 3, figsize=(pc.PAGE_WIDTH_MM * pc.MM, 236 * pc.MM))
-    for letter, ax in zip(order, axes.ravel()):
-        builders[letter](ax)
-        pc.panel_label(ax, letter)
-    for ax in axes.ravel()[len(order) :]:
-        ax.remove()
-    fig.subplots_adjust(left=0.072, right=0.99, top=0.965, bottom=0.042, wspace=0.36, hspace=0.50)
-
-    pc.clear_panel_labels(fig)
-    written = pc.save_figure(fig, DIR / "Figure_1")
-    # The protocol's rows need the height its cell has in the figure; at the
-    # common panel size the text overruns the bars.
-    written += pc.render_panels(
-        builders, DIR / "panels", "Figure_1", size_mm=(54.0, 42.0), sizes={"A": (57.0, 51.5)}
-    )
-    label = high_fat_label(D)
-    changed = sp.translate_figure(fig, extra={**PROTOCOL_SPANISH, label["en"]: label["es"]})
-    pc.clear_panel_labels(fig)
-    written += pc.save_figure(fig, DIR / "Figure_1_spanish")
+    fig = pc.sheet(168)
+    top = pc.add_axes_mm(fig, 7, 1, 161, 32)
+    builders["A"](top)
+    pc.panel_label(top, "A", dx=-0.032, dy=0.88)
+    pc.plot_key(pc.add_axes_mm(fig, 4, 33.5, 162, 6))
+    for letters, y in [("BCDE", 49), ("FGHI", 91), ("JKL", 133)]:
+        stride = 168 / len(letters)
+        for i, letter in enumerate(letters):
+            ax = pc.add_axes_mm(fig, 12.7 + i * stride, y, stride - 14, 25)
+            builders[letter](ax)
+            pc.panel_label(ax, letter, dx=-10.9 / (stride - 14), dy=1.105)
+    written = pc.save_figure(fig, DIR / "Figure_1", master=True)
+    changed = sp.translate_figure(fig, extra=TRANSLATIONS, decimals=True)
+    written += pc.save_figure(fig, DIR / "Figure_1_spanish", master=True)
     pc.plt.close(fig)
+    written += pc.render_panels(
+        builders, DIR / "panels", "Figure_1", size_mm=(50, 39), sizes={"A": (204, 42)}
+    )
 
     pc.ensure(DIR / "legends")
     for name, spanish in (("Figure_1_LEGEND.txt", False), ("Figure_1_LEGEND_spanish.txt", True)):

@@ -25,7 +25,7 @@ ANALYTES = {
     "ldl_mgdl": ("C", "LDL cholesterol (mg/dL)", "LDL cholesterol"),
     "hdl_mgdl": ("D", "HDL cholesterol (mg/dL)", "HDL cholesterol"),
     "glycosuria_mgdl": ("E", "Glycosuria (mg/dL)", "Glycosuria"),
-    "adipose_mass_g": ("G", "Fat mass (g)", "Visceral fat mass"),
+    "adipose_mass_g": ("G", "Fat mass (g)", "Gonadal fat mass"),
     "insulin_ng_per_ml": ("H", "Insulin (ng/mL)", "Serum insulin"),
 }
 
@@ -34,68 +34,22 @@ def build(df, stats, availability):
     contrast = df[pc.as_bool(df["in_contrast"])]
 
     def analyte_panel(analyte):
-        ylabel, title = ANALYTES[analyte][1], ANALYTES[analyte][2]
+        unit, title = ANALYTES[analyte][1:]
 
         def draw(ax):
-            sub = contrast.dropna(subset=[analyte])
-            # A bar and an SD need three animals; a smaller group is drawn as
-            # its points alone, in the same place and the same style.
-            counts = sub.groupby("stage")[analyte].count()
-            big = [s for s in CONTRAST if counts.get(s, 0) >= 3]
-            pc.bar_with_points(
-                ax,
-                sub[sub["stage"].isin(big)],
-                analyte,
-                "stage",
-                CONTRAST,
-                colors=pc.STAGE_COLORS,
-                marker_by="sex",
-                show_n=False,
+            r = stats[(stats.analyte == analyte) & (stats.cohort == PRIMARY)].iloc[0]
+            pc.grouped_points(ax, contrast, analyte, CONTRAST)
+            ax.set_ylabel(unit.rsplit("(", 1)[-1].rstrip(")"))
+            pc.heading(
+                ax, title, pc.p_label(r.p_holm, "Holm P") if r.interpretable else "Descriptive"
             )
-            rng = np.random.default_rng(1)
-            for i, level in enumerate(CONTRAST):
-                if level in big:
-                    continue
-                for sex, part in sub[sub["stage"] == level].groupby("sex"):
-                    v = part[analyte].dropna().to_numpy(dtype=float)
-                    ax.scatter(
-                        i + rng.uniform(-0.14, 0.14, v.size),
-                        v,
-                        s=7.0,
-                        marker=pc.MARKERS.get(sex, "o"),
-                        facecolor="white",
-                        edgecolor=pc.STAGE_COLORS[level],
-                        linewidth=0.8,
-                        zorder=5,
-                        clip_on=False,
-                    )
-            ticks = [f"{pc.STAGE_TICKS[s]}\nn = {int(counts.get(s, 0))}" for s in CONTRAST]
-            ax.set_xticks(range(len(CONTRAST)))
-            ax.set_xticklabels(ticks)
-            ax.set_xlim(-0.6, len(CONTRAST) - 0.4)
-            ax.set_ylabel(ylabel)
-            # The two groups are named on the axis, so the statistic carries
-            # only its two numbers and stays inside the width of the panel.
-            note = ""
-            row = stats[(stats["analyte"] == analyte) & (stats["cohort"] == PRIMARY)]
-            if not row.empty:
-                r = row.iloc[0]
-                note = (
-                    pc.p_text(r["raw_p"], r["adjusted_p"], adjusted_label="Holm")
-                    if bool(r["interpretable"])
-                    else f"not tested · smallest group {int(r['smaller_group'])}"
-                )
-            pc.titled(ax, title, note, size=5.7, base_pad=10.0)
-            values = sub[analyte].dropna()
-            top = float(values.max()) if len(values) else 1.0
-            floor = min(0.0, float(values.min())) if len(values) else 0.0
-            ax.set_ylim(floor - 0.05 * (top - floor), top * 1.10)
-            ax.tick_params(axis="x", labelsize=5.5)
 
         return draw
 
     def panel_availability(ax):
-        """Why the sex split was abandoned, as counts per cell."""
+        """The counts are printed, so the intensity scale needs no colour bar."""
+        from matplotlib.colors import LinearSegmentedColormap
+
         rows = availability[availability["grouping"] == "stage x sex"]
         cells = [c.rsplit(" ", 1)[0] for c in rows.iloc[0]["cells"].split(";")]
         matrix = np.array(
@@ -106,7 +60,17 @@ def build(df, stats, availability):
             dtype=float,
         )
         labels = [c.replace("Control ", "Control\n").replace("DM2 ", "DM2\n") for c in cells]
-        image = ax.imshow(matrix, cmap="YlOrBr", aspect="auto", vmin=0, vmax=max(matrix.max(), 1))
+        cmap = LinearSegmentedColormap.from_list(
+            "number", ["#fcfcfa", "#a6badb", "#6684bf", "#302a72"]
+        )
+        ax.imshow(matrix, cmap=cmap, aspect="auto", vmin=0, vmax=max(matrix.max(), 1))
+        ax.set_xticks(np.arange(0.5, len(labels) - 1), minor=True)
+        ax.set_yticks(np.arange(0.5, len(rows) - 1), minor=True)
+        ax.set_axisbelow(False)
+        ax.grid(which="minor", color="white", lw=0.65)
+        ax.tick_params(which="both", length=0)
+        for spine in ax.spines.values():
+            spine.set_visible(False)
         for i in range(matrix.shape[0]):
             for j in range(matrix.shape[1]):
                 value = int(matrix[i, j])
@@ -117,8 +81,7 @@ def build(df, stats, availability):
                     ha="center",
                     va="center",
                     fontsize=6.4,
-                    color="white" if value > matrix.max() * 0.6 else pc.COLORS["ink"],
-                    fontweight="bold" if value < 3 else "normal",
+                    color="white" if value > matrix.max() * 0.6 else "black",
                 )
         ax.set_xticks(range(len(labels)))
         ax.set_xticklabels(labels, fontsize=5.4)
@@ -133,11 +96,7 @@ def build(df, stats, availability):
             "insulin_ng_per_ml": "Insulin",
         }
         ax.set_yticklabels([short[a] for a in rows["analyte"]], fontsize=5.7)
-        ax.set_title("Sample sizes by sex", pad=9.0)
-        pc.stat_text(ax, 0.5, 1.015, "animals per cell", va="bottom", size=5.2)
-        ax.grid(False)
-        bar = ax.figure.colorbar(image, ax=ax, fraction=0.045, pad=0.03)
-        bar.ax.tick_params(labelsize=5.2)
+        pc.heading(ax, "Sample sizes by sex", "Mice with measurements")
 
     builders = {letter: analyte_panel(a) for a, (letter, _, _) in ANALYTES.items()}
     builders["F"] = panel_availability
@@ -157,7 +116,7 @@ def legend_text(stats, spanish=False) -> str:
         row += (
             f"p={r.p:.4g}, Holm={r.p_holm:.4g}, BH q={r.p_bh_across_analytes:.4g}."
             if r.interpretable
-            else "descriptive; fewer than three animals in a group."
+            else "descriptive, fewer than three animals in a group."
         )
         rows.append(row)
     details = "\n".join(rows)
@@ -168,7 +127,7 @@ def legend_text(stats, spanish=False) -> str:
             "LDL cholesterol": "Colesterol LDL",
             "HDL cholesterol": "Colesterol HDL",
             "Glycosuria": "Glucosuria",
-            "Visceral fat mass": "Masa grasa visceral",
+            "Gonadal fat mass": "Masa de grasa gonadal",
             "Serum insulin": "Insulina sérica",
             "Fat mass": "Masa grasa",
             "Insulin": "Insulina",
@@ -176,12 +135,12 @@ def legend_text(stats, spanish=False) -> str:
         for en, es in names.items():
             details = details.replace(en, es)
         details = details.replace("median=", "mediana=").replace(
-            "descriptive; fewer than three animals in a group.",
-            "descriptivo; menos de tres animales en un grupo.",
+            "descriptive, fewer than three animals in a group.",
+            "descriptivo, menos de tres animales en un grupo.",
         )
         intro = (
             "Figura S1. Mediciones sistémicas en controles y DM2.\n\n"
-            "Cada punto representa un animal. Las barras indican la media ± DE. Los círculos representan hembras y los triángulos machos. "
+            "Cada punto representa un animal. Las líneas negras indican la media ± DE. Los círculos representan hembras y los triángulos machos. "
             "(F) Número de animales con datos por grupo y sexo. Los tres controles con datos exclusivos de laboratorio contribuyen según la prueba disponible. "
             "Se excluyó la insulina de 11A2. Los resultados de DM1 se conservan en las tablas. "
             "En algunas muestras el colesterol LDL superó el colesterol total. Los valores originales se conservan para verificación. "
@@ -189,8 +148,8 @@ def legend_text(stats, spanish=False) -> str:
         )
     else:
         intro = (
-            "Supplementary Figure 1. Systemic measurements in controls and DM2 mice.\n\n"
-            "Each point represents one animal. Bars show mean ± SD. Circles indicate females and triangles indicate males. "
+            "Figure S1. Terminal measurements in control and DM2 mice.\n\n"
+            "Each point represents one animal. Black lines show the mean ± SD. Circles indicate females and triangles indicate males. "
             "(F) Animals with observations by group and sex. Three assay-only controls contribute where measurements were available. "
             "The insulin analysis excludes 11A2. DM1 observations remain in the source tables. "
             "LDL cholesterol exceeded total cholesterol in several samples. The original values are retained pending verification. "
@@ -207,34 +166,33 @@ def main() -> int:
     builders = build(df, stats, availability)
     order = list("ABCDEFGH")
 
-    fig, axes = pc.plt.subplots(3, 3, figsize=(pc.PAGE_WIDTH_MM * pc.MM, 183 * pc.MM))
-    key = axes.ravel()[-1]
-    key.set_axis_off()
-    for label in ("Female", "Male"):
-        key.plot(
-            [],
-            [],
-            linestyle="none",
-            marker=pc.MARKERS[label],
-            markerfacecolor="white",
-            markeredgecolor=pc.COLORS["ink"],
-            markersize=4,
-            label=label,
-        )
-    key.legend(loc="center", frameon=False, fontsize=7)
-    for letter, ax in zip(order, axes.ravel()):
+    fig = pc.sheet(142)
+    for j, letter in enumerate(order):
+        row, col = divmod(j, 3)
+        inset = 6 if letter == "F" else 0
+        ax = pc.add_axes_mm(fig, 14 + col * 56 + inset, 10 + row * 47, 39 - inset, 29)
         builders[letter](ax)
-        pc.panel_label(ax, letter)
-    fig.subplots_adjust(left=0.078, right=0.975, top=0.935, bottom=0.085, wspace=0.40, hspace=0.58)
-
-    pc.clear_panel_labels(fig)
-    written = pc.save_figure(fig, DIR / "Figure_S1")
-    written += pc.render_panels(builders, DIR / "panels", "Figure_S1", size_mm=(58.0, 48.0))
-    changed = sp.translate_figure(fig)
-    pc.clear_panel_labels(fig)
-    written += pc.save_figure(fig, DIR / "Figure_S1_spanish")
+        pc.panel_label(ax, letter, dx=-(12 + inset) / (39 - inset), dy=1.10)
+    key = pc.add_axes_mm(fig, 123, 102, 40, 31)
+    pc.plot_key(key, stages=(), columns=1)
+    key.hlines([0.05, 0.95], 0.15, 0.85, lw=0.44, colors="#909ba8", transform=key.transAxes)
+    written = pc.save_figure(fig, DIR / "Figure_S1", master=True)
+    changed = sp.translate_figure(
+        fig,
+        extra={
+            "Mean ± SD": "Media ± DE",
+            "Fat mass": "Masa grasa",
+            "Insulin": "Insulina",
+            "Gonadal fat mass": "Masa de grasa gonadal",
+            "Mice with measurements": "Ratones con datos",
+            "Descriptive": "Descriptivo",
+            "Sample sizes by sex": "Tamaño muestral por sexo",
+        },
+        decimals=True,
+    )
+    written += pc.save_figure(fig, DIR / "Figure_S1_spanish", master=True)
     pc.plt.close(fig)
-
+    written += pc.render_panels(builders, DIR / "panels", "Figure_S1", size_mm=(55, 43))
     pc.ensure(DIR / "legends")
     for name, spanish in (("Figure_S1_LEGEND.txt", False), ("Figure_S1_LEGEND_spanish.txt", True)):
         path = DIR / "legends" / name

@@ -1,179 +1,216 @@
-# Glycaemia, growth and retinal layer measurements in C57BL/6 mice after neonatal streptozotocin exposure
+# Fasting hyperglycaemia and retinal layer measurements after neonatal streptozotocin exposure in C57BL/6 mice
 
-*Unpublished research draft. Authorship, declarations and laboratory records remain under review. The results below are provisional.*
+Matías A. Carrillo-Muñoz¹, Roberto Elizondo-Vega², Antonia Recabal², Marcelo Villagrán¹, Francisca Espinoza Romero¹, Carlos Farkas¹\* and Lorena Mardones¹\*
+
+¹ Laboratorio de Investigación en Ciencias Biomédicas, Departamento de Ciencias Básicas y Morfología, Facultad de Medicina, Universidad Católica de la Santísima Concepción, Concepción 4030000, Chile
+
+² Departamento de Biología Celular, Facultad de Ciencias Biológicas, Universidad de Concepción, Concepción 4030000, Chile
+
+\* Correspondence to Carlos Farkas (<cfarkas@ucsc.cl>) and Lorena Mardones (<lmardones@ucsc.cl>).
 
 ## Abstract
 
-**Background**  
-Neonatal streptozotocin exposure can alter glucose regulation into adulthood. We examined how often fasting glucose exceeded 250 mg/dL in a cohort of C57BL/6 mice and assessed how retinal thickness and fluorescence varied across five retinal layers in a subset of these animals.
+**Background**\
+The duration of hyperglycaemia is difficult to estimate from intermittent measurements of fasting glucose. We asked how often fasting glucose exceeded 250 mg/dL on separate visits after neonatal streptozotocin exposure. We followed 22 C57BL/6 mice exposed to streptozotocin on postnatal day 2 and 16 uninjected controls. In six mice we measured the distance from the ganglion cell layer to the outer edge of the outer nuclear layer and mapped the distribution of four fluorescent markers.
 
-**Methods**  
-We compared 22 mice exposed to streptozotocin on postnatal day 2 with 16 uninjected controls. Growth and glucose tolerance were evaluated in 36 mice. Some animals received a high-fat diet late in follow-up. We repeated selected analyses using measurements before the dietary change. In six mice we examined retinal sections from the saline-treated left eye. We measured the distance from the ganglion cell layer to the outer edge of the outer nuclear layer and summarised the distribution of four markers by retinal depth.
+**Results**\
+Fasting glucose exceeded 250 mg/dL at least once in 20 of 22 exposed mice and 2 of 16 controls. Fifteen exposed mice and no controls exceeded this threshold on two or more visits. The median area under the glucose tolerance curve over 60 min was 32 850 mg·min/dL in exposed mice and 10 699 mg·min/dL in controls. Eighteen exposed mice exceeded the fasting threshold while on standard chow. In the four exposed mice examined by microscopy, the first high reading preceded tissue collection by 1, 51, 54 and 64 days. Retinal thickness across the five layers ranged from 89.7 to 165.1 µm in these four mice and measured 136.0 and 172.5 µm in the two controls. The mean fraction of the glial fibrillary acidic protein profile outside the ganglion cell layer was 27.0% in exposed mice and 47.4% in controls.
 
-**Results**  
-Fasting glucose exceeded 250 mg/dL at least once in 20 of 22 exposed mice (90.9%, exact 95% confidence interval 70.8–98.9%) and 2 of 16 controls (12.5%, 1.6–38.3%). Fifteen exposed mice and no controls exceeded the threshold on more than one visit. Median glucose area under the curve in the two exposed groups was 2.85 and 3.27 times the control median. The difference in weight gain between the larger exposed group and controls diminished when we considered only measurements made before the dietary change. Retinal thickness across the five mapped layers ranged from 89.7 to 172.5 µm. With two mice per group, the smallest possible exact three-group *p* value for thickness was 0.067.
+**Conclusions**\
+Repeated fasting hyperglycaemia was common after neonatal streptozotocin exposure. The intervals between visits left its duration uncertain. The six eyes examined were too few to determine whether hyperglycaemia altered retinal structure.
 
-**Conclusions**  
-Most exposed mice developed high fasting glucose during follow-up. The timing of the diet change and differences in follow-up complicate the interpretation of growth. The retinal measurements illustrate a method for comparing layers, but the sample was too small to establish whether the groups differed.
+**Keywords**\
+Streptozotocin, fasting glucose, glucose tolerance, retina, immunofluorescence, C57BL/6 mice
 
-**Keywords**  
-Streptozotocin, C57BL/6 mice, fasting glucose, glucose tolerance, retinal layers, immunofluorescence
+## Background
 
-## Introduction
+In rodent models of diabetes, the interval between the onset of hyperglycaemia and the first detectable retinal changes depends on the model and the outcome measured [1, 2]. Estimating that interval requires knowing when blood glucose rose and whether it remained high. A single measurement above a glucose threshold gives little information about either.
 
-The interval between the onset of hyperglycaemia and the appearance of retinal abnormalities varies across experimental models [1, 2]. Interpreting retinal measurements therefore requires a description of the metabolic course of the animals examined. A single high glucose measurement gives little information about the duration of exposure.
+Streptozotocin (STZ) damages pancreatic β cells [3]. The metabolic response to neonatal exposure varies with the age at treatment and the dose [4, 5]. In female mice given STZ on postnatal day 7, non-fasting blood glucose returned to control levels within 150 days, although glucose tolerance remained impaired at 220 days [6]. Repeated fasting measurements and the response to a glucose challenge can therefore give different accounts of glucose regulation in the same animal.
 
-Streptozotocin (STZ) is widely used to study diabetes in rodents [3]. In neonatal rats, metabolic outcomes depend in part on the timing of exposure [4, 5]. In mice, Kataoka and colleagues observed recovery of non-fasting glucose concentrations after neonatal STZ exposure despite persistent impairment of glucose tolerance [6]. These observations make repeated fasting measurements and glucose tolerance tests complementary ways to characterise an exposed cohort.
+Retinal outcomes also differ in their time course. In STZ-treated C57BL/6J mice, Feit-Leichman and colleagues observed a transient increase in glial fibrillary acidic protein (GFAP) early in diabetes and detected capillary lesions from six months onwards [7]. In another model, microglial morphology and retinal electrical responses changed without detectable loss of retinal neurons [8]. Interpreting a retinal section collected at a single time point therefore requires a record of the animal’s preceding glucose measurements.
 
-Retinal outcomes also depend on the tissue compartment examined. In STZ-treated C57BL/6J mice, Feit-Leichman and colleagues observed a transient increase in glial fibrillary acidic protein (GFAP) and subsequently detected vascular lesions [7]. In another mouse model, changes in microglia occurred without detectable neuronal cell death [8]. A measurement of thickness or fluorescence in a retinal section addresses only part of this spectrum.
+We studied C57BL/6 mice exposed to STZ on postnatal day 2. We compared the proportions of exposed mice and uninjected controls with single and repeated high fasting glucose readings. We examined glucose tolerance, growth and food and water intake. Because some mice later received a high-fat diet, we repeated the metabolic comparisons for the period on standard chow. In six of these mice, we measured the span of five retinal layers and the distribution of GFAP, Na⁺/K⁺-ATPase and the glucose transporters GLUT1 and GLUT8.
 
-We estimated the proportion of STZ-exposed mice and controls whose fasting glucose exceeded 250 mg/dL. We also examined growth, glucose tolerance, cage-level intake and terminal assays. Because some animals changed diet late in follow-up, we assessed how restricting observations to the preceding period affected the comparisons. Finally, we examined how GFAP, Na⁺/K⁺-ATPase and glucose transporters 1 and 8 (GLUT1 and GLUT8) were distributed across five retinal layers in six mice from the cohort.
+## Methods
 
-## Materials and methods
+### Animals and ethical review
 
-### Animals and study groups
+The study records cite the Comité de Bioseguridad and the Comité Ético Científico of the Universidad Católica de la Santísima Concepción, Chile. The dates and scope of the approvals for neonatal procedures remain to be verified against the original certificates.
 
-C57BL/6 mice were bred in-house and housed in ventilated racks under controlled temperature and humidity with a 12 h light–dark cycle. Food and water were available ad libitum except during fasting. On postnatal day 2, mice in the exposed group received a single intraperitoneal injection of STZ (90 mg/kg in 10 mM sodium citrate, pH 4.5). Controls received no injection. The study protocol specifies weaning on day 21 onto a standard diet (Research Diets D12450H, 10% of energy from fat).
+C57BL/6 mice were bred in the university animal facility. We housed the mice in ventilated racks under controlled temperature and humidity with a 12 h light–dark cycle. Food and water were available ad libitum except during fasting. On postnatal day 2, exposed mice received one intraperitoneal injection of STZ (90 mg/kg in 10 mmol/L sodium citrate, pH 4.5). Controls received no injection. The protocol specified weaning on day 21 onto a standard diet providing 10% of energy from fat (Research Diets D12450H, Table 1).
 
-The threshold analysis included 22 STZ-exposed mice and 16 controls with fasting glucose measurements. A mouse met the glucose criterion if it had at least one fasting measurement above 250 mg/dL. We separately counted mice with readings above this threshold on at least two visits. Three mice from a separate exposure protocol (H4, H5 and M5) were outside the study population.
+### Cohort and study groups
 
-The investigator excluded two exposed mice that never exceeded the threshold (2B4 and 4B1) from the main group comparisons. Both contribute to the threshold analysis. Two uninjected mice whose glucose exceeded the threshold (11A1 and 11A2) remained controls. The main analyses therefore included 16 controls, 16 exposed mice labelled DM2 and four exposed mice labelled DM1. The control group included 12 females and four males, DM2 included five females and 11 males, and all four DM1 mice were male. These labels identify study groups. They do not establish diabetes type or isolate the effects of diet.
+We included 22 STZ-exposed mice and 16 controls with fasting glucose measurements (Fig. 1A). Three mice received a different induction regimen and were outside this cohort. We counted mice with fasting glucose above 250 mg/dL on at least one visit and on at least two separate visits. To assess the effect of selecting mice by their glucose response, we also calculated median peak fasting glucose and glucose tolerance for all 38 mice, grouped by exposure alone.
 
-The DM1 group comprised animals that reached an early welfare endpoint and remained on the standard diet. Monitoring included glucose tolerance, excessive drinking and urination, weight loss and signs of deteriorating condition such as tremor, piloerection or reduced muscle tone. The DM2 group included mice that subsequently received a high-fat diet and three that continued on the standard diet (1B1–1B3). Group membership was related to the animals’ clinical course. The two exposed groups cannot be interpreted as randomly assigned comparisons.
+The investigators retained all 16 controls for the group comparisons, including the two that exceeded 250 mg/dL. They excluded two exposed mice whose fasting glucose never exceeded the threshold (2B4 and 4B1). The remaining 20 exposed mice comprised two groups designated DM2 and DM1 in the study. These labels describe the clinical course and feeding history of the mice. We did not determine the type of diabetes.
+
+All four DM1 mice reached an early welfare endpoint and remained on standard chow. Monitoring included glucose tolerance, excessive drinking and urination, weight loss, tremor, piloerection and reduced muscle tone. Of the 16 DM2 mice, 13 later received a high-fat diet and three continued on standard chow. The control group comprised 12 females and four males, the DM2 group five females and 11 males, and the DM1 group four males. The records do not describe how pups were allocated, how sample size was determined or whether investigators knew the group assignments during data collection.
 
 ### Diet and follow-up
 
-The high-fat diet provided 45% of energy from fat (Research Diets D12451, Table 1). Among cages included in the intake comparison, the first high-fat food records for DM2 cages 2A, 3B, 4B and 6A occurred on days 102, 106, 112 and 118, respectively. Individual allocations also differed within cages. Mouse 3C3 followed the schedule of cage 3B. In cage 6B, M1 and M2 received the high-fat diet and M3 and M4 remained on the standard diet. Two controls, 11A1 and 11A2, received the high-fat diet.
+The high-fat diet provided 45% of energy from fat (Research Diets D12451, Table 1). Mice in cages 2A, 3B, 4B and 6A were 102, 106, 112 and 118 days old, respectively, when high-fat food first appeared in their feeding records (Fig. 1A). We used individual feeding records where these differed from the cage schedule. Mouse 3C3 followed the schedule of cage 3B. In cage 6B, M1 and M2 received the high-fat diet and M3 and M4 remained on standard chow. Two controls, 11A1 and 11A2, also received the high-fat diet.
 
-For the sensitivity analysis we retained observations through the last recorded standard-diet round preceding each change, with the individual exceptions documented in the allocation table. Animals without a change retained their full records. We then recalculated weight gain, peak fasting glucose and glucose tolerance. Truncating the record changes the observation period as well as the diet represented.
+We repeated the analyses of weight gain, fasting glucose and glucose tolerance using observations up to the last recorded standard-diet round before each change. For mice that remained on standard chow, we used the full observation period.
 
 ### Growth, glucose tolerance and intake
 
-We calculated weight gain as the difference between the last and first measured body mass, and daily gain by dividing that difference by the number of days between measurements. Animals entered the weighing series at different ages. We plotted weight against age and numbered glucose assessments in chronological order within each mouse.
+We calculated weight gain as the difference between the last and first recorded body mass. Daily gain was this difference divided by the number of days between the first and last weighings. Because mice entered follow-up at different ages, we plotted body mass against age and numbered fasting assessments in chronological order for each mouse.
 
-Morning glucose assessments followed a 4 h fast and were scheduled approximately six weeks apart. For the intraperitoneal glucose tolerance test (IPGTT), mice received 2 g/kg glucose. Tail blood glucose was measured at baseline and at 15, 30, 45 and 60 min, with additional measurements at 90 and 120 min when available. The Accu-Chek meter (Roche) recorded values up to 600 mg/dL. Peaks and areas under the curve (AUCs) that include a reading at the upper limit are lower bounds.
+Morning glucose measurements followed a 4 h fast. Assessments were scheduled approximately six weeks apart. For the intraperitoneal glucose tolerance test (IPGTT), mice received 2 g/kg glucose. We measured tail blood glucose at baseline and at 15, 30, 45 and 60 min, with additional readings at 90 and 120 min when available. The Accu-Chek meter (Roche) recorded values up to 600 mg/dL. We used 600 mg/dL for readings at the upper limit, so the corresponding peaks and areas under the curve (AUCs) are lower bounds.
 
-We averaged glucose at each time point across tests within each mouse before calculating group curves. For the AUC comparison, we integrated the last usable test for each animal over the common 0–60 min window by the trapezoidal rule. The plotted mean curve and the AUC therefore summarise different sets of observations.
+For the group curves, we averaged readings at each time point across visits within each mouse and then across mice. For the AUC, we used the last test with at least five time points including baseline and 60 min. We integrated glucose over the first 60 min by the trapezoidal rule.
 
-The intake records give daily food and water consumption per mouse averaged within a cage. We calculated one mean per cage and measure using standard-diet rounds with age information. The investigator assigned two mixed cages (2B and 3C) to the control group. Cage averages include all occupants, including animals excluded from the individual comparisons. Cage 6B was excluded from the intake comparison because it contained both exposed groups. The single DM1 cage was plotted descriptively.
+Intake records gave the daily amount of food and water consumed per mouse in each cage. We averaged rounds with recorded ages during standard feeding to obtain one value per cage for each measure. The investigators classified mixed cages 2B and 3C as controls. Their averages include all occupants, even mice excluded from individual comparisons. We omitted cage 6B, which housed both exposed groups. We plotted the single DM1 cage but restricted statistical comparisons to control and DM2 cages.
 
 ### Ocular procedures
 
-The study included a separate comparison of topical treatments. The six mice in the retinal analysis received 2 µL of a test solution in the right eye and 2 µL of 0.9% saline in the left eye daily from eyelid opening (postnatal days 12–14) until euthanasia. Of the 36 mice in the main metabolic analysis, 30 had this allocation, four received the test solution in both eyes and two received saline in both eyes. The test solution and the between-eye comparison are reserved for separate reporting. All retinal outcomes presented here refer to the saline-treated left eye. We describe the contribution of the fellow eye to image processing below.
-
-Fundus examinations and an optokinetic assessment of visual acuity [9] were also conducted as part of the ocular study. Those outcomes are outside the present analysis.
+The study also compared two topical solutions. From eyelid opening on days 12–14 until euthanasia, 30 of the 36 mice received 2 µL of a test solution in the right eye and 2 µL of 0.9% saline in the left eye daily. Four received the test solution in both eyes and two received saline in both eyes. All six mice in the retinal analysis received saline in the left eye and the test solution in the right. We report retinal measurements from the left eye only. Images of the right eye contributed to the fluorescence thresholds described below. The topical treatment comparison, fundus examinations and optokinetic assessments of visual acuity [9] were separate study outcomes.
 
 ### Terminal measurements
 
-Eyes were collected under isoflurane anaesthesia at the terminal procedure. Blood was obtained from the inferior vena cava and urine from the bladder. Gonadal adipose tissue was weighed. Serum was separated by centrifugation at 1,000 rpm for 10 min and stored at −20 °C.
+We collected eyes under isoflurane anaesthesia, drew blood from the inferior vena cava, collected urine from the bladder and weighed gonadal adipose tissue. We centrifuged blood at 1000 rpm for 10 min and stored serum at −20 °C.
 
-We measured triglycerides and total cholesterol using Labtest Liquiform kits at 505 and 500 nm, respectively. High-density and low-density lipoprotein cholesterol (HDL and LDL) were measured using Liquicolor assays at 590 nm. Urinary glucose was measured with a glucose oxidase–peroxidase assay (Glucose Liquicolor, Human Diagnostics, REF 10260) at 500 nm. Serum insulin was estimated from a standard curve using a rat/mouse sandwich enzyme-linked immunosorbent assay (EMD Millipore) read at 450 nm.
+We assayed serum triglycerides and total cholesterol with Labtest Liquiform kits at 505 and 500 nm, respectively. We measured high-density and low-density lipoprotein cholesterol (HDL and LDL) with Liquicolor assays at 590 nm and urinary glucose with a glucose oxidase–peroxidase assay at 500 nm (Glucose Liquicolor, Human Diagnostics, REF 10260). We estimated serum insulin from a standard curve using a rat/mouse sandwich enzyme-linked immunosorbent assay (EMD Millipore) at 450 nm.
 
-The systemic comparison included controls and DM2 mice with available measurements. Three additional controls contributed only terminal assays. One had lipid measurements and two had urinary glucose measurements. For fat and insulin, the source identifiers 1A3 and 1A4 correspond to 11A1 and 11A2, respectively. The investigator excluded insulin results for 11A2 and 4A1. The latter was in the DM1 group, which was outside this comparison. Missing values were left unfilled.
+We compared controls and DM2 mice with measurements for each assay. Three additional controls contributed only terminal measurements, one for lipids and two for urinary glucose. In the fat and insulin records, identifiers 1A3 and 1A4 correspond to 11A1 and 11A2. The investigators excluded insulin results for 11A2 and 4A1. Mouse 4A1 belonged to DM1 and was already outside this comparison. We did not impute missing values.
 
 ### Retinal tissue and immunofluorescence
 
-Eyes were fixed in 4% paraformaldehyde, cryoprotected successively in 10%, 20% and 30% sucrose in phosphate-buffered saline and embedded in optimal cutting temperature compound (Tissue-Tek). The medial rectus served as an orientation landmark. Transverse sections approximately 15 µm thick were cut at −15 °C on a Leica CM1100 cryostat and stored at −20 °C.
+We fixed eyes in 4% paraformaldehyde, cryoprotected them in successive solutions of 10%, 20% and 30% sucrose in phosphate-buffered saline and embedded them in optimal cutting temperature compound (Tissue-Tek). We used the medial rectus to orient each globe. We cut transverse sections approximately 15 µm thick at −15 °C on a Leica CM1100 cryostat and stored them at −20 °C.
 
-Sections were permeabilised and blocked for 1 h at room temperature, incubated with primary antibodies overnight at 4 °C, washed three times and incubated with secondary antibodies for 4 h. The GLUT1 and GLUT8 protocols included antigen retrieval. Table 2 lists the antibodies and blocking conditions recorded in the study. Both staining panels included GFAP, Na⁺/K⁺-ATPase and the nuclear counterstain 4′,6-diamidino-2-phenylindole (DAPI). One panel included GLUT1 and the other GLUT8. Sections were mounted in Fluoromount-G.
+After permeabilisation and blocking for 1 h at room temperature, we incubated sections with primary antibodies overnight at 4 °C, washed them three times and incubated them with secondary antibodies for 4 h. Both transporter protocols included antigen retrieval. Each staining panel included GFAP, Na⁺/K⁺-ATPase and the nuclear counterstain 4′,6-diamidino-2-phenylindole (DAPI). One panel included GLUT1 and the other GLUT8 (Table 2). We mounted sections in Fluoromount-G.
 
-### Image acquisition and layer boundaries
+### Confocal imaging and delineation of retinal layers
 
-The available records do not specify how the six mice were selected for imaging. The original Leica image files identify a TCS SP8 microscope and an HC PL APO CS2 63×/1.40 oil objective. The lateral sampling interval was 0.1804 µm per pixel and the axial interval was 0.2968 µm. The stacks contained 20 or 30 planes, with line and frame averaging set to one. We used maximum-intensity projections of the largest merged scan where available. For an unmerged tile scan, the analysis used the first tile.
+The records do not specify how the six mice were selected for imaging or whether the sections were matched for distance from the optic disc. The original image files identify a Leica TCS SP8 microscope with an HC PL APO CS2 63×/1.40 oil objective. Images had a lateral sampling interval of 0.1804 µm and an axial interval of 0.2968 µm. Each stack contained 20 or 30 planes, with line and frame averaging set to one. We used maximum-intensity projections of the largest merged scan or the first tile when the scan was unmerged.
 
-The GLUT1 sections used for the retinal comparisons were imaged on 14 August 2026. Most GLUT8 sections were imaged on 21 August. The GLUT8 section of mouse 2A1 was imaged on 14 August with the 638 nm laser at approximately 0.5% power, compared with 5% in the later session. It contributed to the profiles and was excluded from the illustrative micrographs. DAPI settings also varied. A common display scale within a channel facilitates visual comparison but cannot correct these acquisition differences.
+All GLUT1 sections used in this analysis were imaged on 14 August 2026. Most GLUT8 sections were imaged on 21 August. The GLUT8 section from 2A1 was imaged on 14 August at approximately 0.5% power for the 638 nm laser, compared with 5% in the later session. We included its normalised profile but omitted it from the example images. DAPI settings also varied.
 
-A reviewer traced boundaries on projections of the ganglion cell layer (GCL), inner plexiform layer (IPL), inner nuclear layer (INL), outer plexiform layer (OPL) and outer nuclear layer (ONL). The annotation records show that the reviewer viewed DAPI and at least one marker channel for every complete map in the analysis. The software checked that the DAPI projection matched the image used for annotation. Only sections with all five layers represented by at least 300 µm² each contributed to layer profiles. For Figure 2A we ranked animals by the distance of their thickness estimate from the group mean. We required complete reviewer maps for both panels and the most common combination of imaging session and transporter laser setting for each panel. Only one mouse in each group met these conditions.
+A reviewer traced the ganglion cell layer (GCL), inner plexiform layer (IPL), inner nuclear layer (INL), outer plexiform layer (OPL) and outer nuclear layer (ONL). DAPI and at least one marker channel were visible during annotation of every complete map. We checked that each DAPI projection matched the image used for annotation. A section contributed to the profiles if the reviewer had mapped all five layers and each covered at least 300 µm². For the example images, we required complete maps of both sections and the most common combination of imaging session and transporter laser power for each panel. One mouse per group met these criteria.
 
-### Thickness and fluorescence by depth
+### Retinal thickness and fluorescence profiles
 
-We measured the span from the vitreal edge of the GCL to the scleral edge of the ONL. This measure excludes the photoreceptor segments beyond the ONL. For each eligible pixel, the software summed its distances to the two boundaries and subtracted one pixel to account for the boundary convention. Pixels too close to the frame edge for both distances to be observed were excluded. We took the median thickness within each section and averaged available section estimates within each animal. Individual layer thicknesses were measured separately. Each layer’s relative thickness was its mean thickness divided by the sum of the five layer means for that animal.
+We measured the span from the vitreal edge of the GCL to the scleral edge of the ONL. This span excludes the photoreceptor segments. For each pixel, we added the distances to the two boundaries and subtracted one pixel to avoid counting the same pixel twice. We excluded positions where the image edge prevented measurement of either distance. We took the median across pixels in each section and averaged the available section estimates for each mouse. We measured the thickness of each layer separately and expressed it as a proportion of the sum of the five layer thicknesses in that mouse.
 
-The software processed 27 acquisitions, including fellow eyes and sections outside the final analysis. For each channel it subtracted a Gaussian-smoothed background (standard deviation 12 µm) and set negative residuals to zero. It calculated an Otsu threshold for each animal, antibody panel and channel from positive residuals in the available tissue masks, pooling both eyes when available. Fellow-eye data could therefore influence thresholded outcomes in the saline eye. The positive area fraction was the proportion of pixels in a mapped layer above the threshold.
+Image processing covered 27 acquisitions, including fellow eyes and sections excluded from the final comparisons. For each channel, we subtracted a Gaussian-smoothed background (standard deviation 12 µm) and set negative values to zero. We applied Otsu’s method to the remaining positive values within the tissue masks. We estimated one threshold per mouse, staining panel and channel, pooling both eyes when available. The positive area fraction was the proportion of pixels in a layer above that threshold.
 
-Within each layer, a pixel’s relative depth was its distance from the inner boundary divided by the sum of its distances from the inner and outer boundaries. We divided each layer into ten equal depth intervals. Within each interval containing at least 50 pixels we averaged the corrected signal, assigning zero to pixels below the threshold. We divided these interval means by their sum over the section. The resulting profile gives equal width to each layer, irrespective of its physical thickness. For markers present in both panels, we averaged profiles within mouse and rescaled each profile to sum to one. We summed the normalised values in the four layers outside the GCL to describe the distribution of each marker.
+We calculated relative depth within each layer by dividing the distance to its inner boundary by the sum of the distances to both boundaries. We divided each layer into ten equal intervals of relative depth. In each interval with at least 50 pixels, we averaged the corrected intensities, counting pixels below threshold as zero. We divided each interval mean by the sum of all interval means in the section. Each layer therefore occupies one fifth of the horizontal axis regardless of its thickness. For markers common to both panels we averaged the profiles within each mouse and rescaled the result to sum to one. We summed the values in the four layers external to the GCL to quantify the fraction of the profile outside the GCL.
 
 ### Statistical analysis
 
-The unit of analysis was the mouse for physiological and retinal measurements and the cage for intake. We calculated exact binomial 95% confidence intervals for threshold proportions and used two-sided Fisher exact tests for comparisons by exposure and sex. We report unadjusted Fisher probabilities alongside Holm-adjusted values for the two comparisons where specified. The intervals and tests treat mice as independent observations and do not account for possible clustering within litters or cages.
+We analysed intake by cage and all other outcomes by mouse. We calculated exact binomial 95% confidence intervals for the proportions exceeding 250 mg/dL. We used two-sided Fisher exact tests to compare the proportions by exposure and, among exposed mice, by sex. We report unadjusted probabilities and applied Holm adjustment across these two tests. The tests and intervals assume independent mice and do not account for clustering within litters or cages.
 
-For the three metabolic groups, Kruskal–Wallis tests used the chi-square approximation. For retinal thickness we enumerated all 90 allocations of six mice to three groups of two. Pairwise comparisons used exact two-sided Mann–Whitney tests, with midranks for ties. For the retinal marker comparisons we pooled DM1 and DM2 animals and compared them with controls. We report both group means and individual observations because the retinal sample was small.
+We used Kruskal–Wallis tests with the chi-square approximation for the three metabolic groups. For retinal thickness, we enumerated all 90 assignments of six mice to three groups of two. Pairwise tests used the exact two-sided Mann–Whitney distribution with midranks for ties. For marker comparisons we pooled the two exposed groups and compared them with controls. We report individual retinal measurements and the smallest attainable exact probabilities to show how much the sample size limits inference.
 
-Holm adjustment covered the three group contrasts for each endpoint or assessment round, food and water together, and the seven systemic endpoints together. For retinal outcomes, separate Holm families covered layers within a marker, whole-section outcomes and the five normalised profiles including DAPI. Benjamini–Hochberg adjustment was applied separately to the metabolic omnibus tests, the six absolute thickness tests and the five relative thickness tests. We used 0.05 as the nominal significance threshold and report the smallest attainable exact *p* values for the retinal comparisons. These tests cannot establish equivalence.
+We applied Holm adjustment separately to the three contrasts for each outcome or visit, the two intake measures and the seven terminal assays. For retinal measurements, separate adjustments covered layers within each marker, whole-section outcomes and the five profiles including DAPI. We applied the Benjamini–Hochberg procedure separately to the eight overall metabolic tests, six absolute thickness tests and five relative thickness tests. The nominal significance level was 0.05.
 
-The analysis used Python 3.10, NumPy 1.26.4, SciPy 1.15.3, pandas 2.3.3, scikit-image 0.25.2, Matplotlib 3.10.9 and readlif 0.6.5. Supplementary Tables 1–6 document the imaging registry, cohort and assay availability, intake records, experiment inventory, raw files and source discrepancies.
+### Software
+
+We used Python 3.10 with NumPy 1.26.4, SciPy 1.15.3, pandas 2.3.3, scikit-image 0.25.2, Matplotlib 3.10.9 and readlif 0.6.5. We used Codex (OpenAI) to revise the analysis and plotting scripts, check reported values against the source tables and edit the text. The layer boundaries and exclusion decisions came from the study records.
 
 ## Results
 
-### Fasting glucose and glucose tolerance
+### Fasting glucose exceeded 250 mg/dL on repeated visits in 15 of 22 exposed mice
 
-Fasting glucose exceeded 250 mg/dL on at least one visit in 20 of 22 exposed mice (90.9%, exact 95% confidence interval 70.8–98.9%) and 2 of 16 controls (12.5%, 1.6–38.3%). The two-sided Fisher test gave *p* = 1.26 × 10⁻⁶ (Holm-adjusted *p* = 2.52 × 10⁻⁶). Eleven exposed mice exceeded the threshold on two visits and four did so on three visits. No control exceeded it more than once. Twenty exposed mice and 15 controls had three visits, one mouse in each group had two visits, and one exposed mouse had only one visit. Among exposed mice, 15 of 15 males and 5 of 7 females exceeded the threshold at least once (Figure 1I, *p* = 0.091). Both controls with a reading above the threshold were females, with peaks of 253 and 254 mg/dL.
+Fasting glucose exceeded 250 mg/dL at least once in 20 of 22 exposed mice (90.9%, exact 95% confidence interval 70.8–98.9%) and 2 of 16 controls (12.5%, 1.6–38.3%). The two-sided Fisher exact *P* was 1.26 × 10⁻⁶ (Holm-adjusted *P* = 2.52 × 10⁻⁶). Eleven exposed mice exceeded the threshold on two visits and four on three visits. The two controls each exceeded it once, with peaks of 253 and 254 mg/dL. Twenty exposed mice and 15 controls had three assessments. One mouse in each group had two assessments and one exposed mouse had only one. Among exposed mice, all 15 males and five of seven females exceeded 250 mg/dL (Fig. 1I, two-sided Fisher exact *P* = 0.091).
 
-The individual metabolic comparisons used the 36 mice in the main analysis (Figure 1A–H). Median peak fasting glucose was 178.5 mg/dL in controls, 452 mg/dL in DM2 and 572.5 mg/dL in DM1. Each of the 20 retained exposed mice had a higher peak than any control. This separation depends on the exclusion of the two exposed mice whose peaks were 207 and 173 mg/dL.
+Across all 38 mice, median peak fasting glucose was 452 mg/dL after STZ exposure and 178.5 mg/dL in controls. The two exposed mice excluded from the group comparisons had peaks of 207 and 173 mg/dL. After their exclusion, every exposed mouse had a higher peak than any control (Fig. 1E, F).
 
-Median AUC over the last usable 0–60 min IPGTT was 10,699 mg·min/dL in controls, 30,495 in DM2 and 34,943 in DM1 (Figure 1G, H). Compared with controls, the median was 2.85 times as large in DM2 and 3.27 times as large in DM1 (Holm-adjusted *p* = 9.68 × 10⁻⁷ and 0.000826, respectively).
+### Glucose tolerance during standard feeding and at the last assessment
 
-### Growth, intake and the timing of the diet change
+The median 60 min AUC at the last usable test was 32 850 mg·min/dL in all 22 exposed mice and 10 699 mg·min/dL in controls. Twelve of the 38 curves included at least one reading at the meter limit. Among the 20 exposed mice retained for group comparisons, median AUCs were 30 495 mg·min/dL in DM2 and 34 943 mg·min/dL in DM1 (Fig. 1G, H). Both exceeded the control median (Holm-adjusted *P* = 9.68 × 10⁻⁷ and 0.000826, respectively).
 
-The first recorded weighing occurred between 32 and 73 days of age. Median age at the end of follow-up was 133 days in controls and DM2 and 93.5 days in DM1. Median weight gain was 3.40 g in controls, 6.55 g in DM2 and 0.90 g in DM1 (Figure 1B–D, Kruskal–Wallis *p* = 0.000579). The groups also differed in daily weight gain (*p* = 0.00193).
+When we restricted follow-up to the period on standard chow, 18 of 22 exposed mice and two of 16 controls exceeded 250 mg/dL. Two mice (2A2 and 3B2) first exceeded the threshold after the diet change. Median AUCs during standard feeding were 26 745 mg·min/dL in DM2 and 11 216 mg·min/dL in controls. The restriction left only three of the 16 DM2 mice with a third fasting measurement.
 
-When follow-up was restricted to observations before the diet change, median gain was 3.40 g in controls and 3.10 g in DM2. The Holm-adjusted *p* value for this contrast changed from 0.00864 to 1.00. The difference in AUC persisted, with medians of 11,216 and 26,745 mg·min/dL, respectively. In the restricted analysis, 18 of 22 exposed mice and two of 16 controls exceeded 250 mg/dL. Two mice (2A2 and 3B2) first exceeded the threshold after the switch. Restriction reduced the number of DM2 mice contributing to the third fasting assessment from 16 to three. For that round, the Holm-adjusted comparison with controls changed from *p* = 9.82 × 10⁻⁶ to 0.146.
+### Weight gain depended on the observation period
 
-During standard feeding, median cage-level food intake was 3.06 g per mouse per day in six control cages and 3.92 g in five DM2 cages. Water intake was 3.97 and 6.00 mL per mouse per day, respectively (Holm-adjusted *p* = 0.00866 for each comparison, Figure 1J–L).
+The first weighing took place between 32 and 73 days of age. Median age at the end of follow-up was 133 days in both controls and DM2 mice and 93.5 days in DM1 mice. Median weight gain was 3.40 g in controls, 6.55 g in DM2 and 0.90 g in DM1. Both total and daily weight gain differed across groups (Benjamini–Hochberg adjusted *P* = 0.00154 and 0.00387, respectively, Fig. 1B–D).
 
-### Terminal assays
+Over the full observation period, the difference in median gain between DM2 mice and controls was 3.15 g (Holm-adjusted *P* = 0.00864). During standard feeding alone, the median gains were 3.10 g in DM2 and 3.40 g in controls (adjusted *P* = 1.00).
 
-Median triglyceride concentrations were 34.55 mg/dL in controls and 116.2 mg/dL in DM2. Median urinary glucose concentrations were 23.5 and 536 mg/dL, respectively (Holm-adjusted *p* = 0.0070 for each endpoint, Supplementary Figure 1B, E). For the other five endpoints the Holm-adjusted *p* values exceeded 0.05. Median serum insulin was 4.20 ng/mL in controls and 9.59 ng/mL in DM2 (adjusted *p* = 0.270).
+During standard feeding, median food consumption was 3.92 g per mouse per day in five DM2 cages and 3.06 g in six control cages. Median water consumption was 6.00 and 3.97 mL per mouse per day, respectively (Holm-adjusted *P* = 0.00866 for each comparison, Fig. 1J–L).
 
-In four mice included in the systemic comparison, reported LDL cholesterol exceeded total cholesterol. In seven, the sum of LDL and HDL cholesterol exceeded total cholesterol. We retained the reported values in Supplementary Figure 1 and the source tables. Interpretation of the cholesterol fractions requires verification against the assay records.
+### Terminal triglycerides and urinary glucose were higher in DM2 mice
 
-### Retinal measurements in six mice
+Median serum triglycerides were 116.2 mg/dL in DM2 mice and 34.6 mg/dL in controls. Median urinary glucose was 536 and 23.5 mg/dL, respectively (Holm-adjusted *P* = 0.007 for each comparison, Additional file 1, Fig. S1B, E). The number of mice per assay ranged from 12 to 21. Median serum insulin was 9.59 ng/mL in DM2 and 4.20 ng/mL in controls (adjusted *P* = 0.270).
 
-The two controls were 129 and 133 days old at sampling, the two DM1 mice were 83 and 96 days old, and both DM2 mice were 131 days old. One control was female and the remaining five mice were male. Figure 2A shows sections from mice 3C2, 4A1 and 2A2.
+In four mice, the reported LDL cholesterol concentration exceeded total cholesterol. In seven, the sum of LDL and HDL cholesterol exceeded total cholesterol. Figure S1 and the source tables retain these values. We could not interpret the cholesterol fractions reliably.
 
-Ten of the twelve saline-eye sections had complete five-layer maps. The analysed GLUT1 tile from 4A3 contained only a mapped ONL. The reviewer excluded the GLUT8 section of 5B2 without recording a specific reason. The GLUT1 section of 4A1 had a complete layer map but no measurable distance across the full span after edge exclusion. Nine sections therefore contributed to the GCL–ONL thickness estimates for six mice.
+### Glucose histories and retinal thickness in the six mice examined
 
-Mean GCL–ONL thickness (± standard deviation) was 154.2 ± 25.8 µm in controls, 127.4 ± 53.3 µm in DM1 and 159.4 ± 1.6 µm in DM2 (Figure 2B). The two DM1 values were 89.7 and 165.1 µm. The exact three-group test gave *p* = 0.933. At two mice per group, the smallest attainable *p* value was 0.067 for this test and 0.333 for each pairwise test.
+Three of the four exposed mice examined by microscopy had repeated high fasting readings. Their first recorded values above 250 mg/dL preceded tissue collection by 51–64 days (Table 3). The fourth mouse, 2A2, first exceeded the threshold one day before collection. Neither control exceeded it. The mice were 83–133 days old at sampling. One control was female and the other five mice were male.
 
-The inner nuclear layer accounted for 23.4% of summed layer thickness in controls, 18.1% in DM1 and 21.6% in DM2 (exact *p* = 0.067, adjusted *q* = 0.333). The two nearest values in DM1 and DM2 differed by approximately 0.1 percentage points. In control 5B2, the software detected no nuclei in the mapped ONL. Its boundary needs review because it affects both the measured span and the denominator used to calculate layer proportions.
+Ten of the 12 saline-eye sections had complete maps of all five layers (Fig. 2A). Only the ONL was mapped in the GLUT1 image from 4A3. The reviewer excluded the GLUT8 section from 5B2 without recording a reason. The GLUT1 section from 4A1 had a complete map, but its edges prevented measurement of the full span. Nine sections therefore contributed to thickness estimates.
 
-### Distribution of fluorescence across layers
+Mean GCL–ONL thickness (± standard deviation) was 154.2 ± 25.8 µm in controls, 159.4 ± 1.6 µm in DM2 and 127.4 ± 53.3 µm in DM1 (Fig. 2B). The two DM1 mice differed by 75.4 µm. The exact three-group test gave *P* = 0.933. With two mice per group, the smallest attainable *P* was 0.067 for the overall test and 0.333 for a pairwise comparison.
 
-The mean fraction of the normalised GFAP profile outside the GCL was 47.4% in controls and 27.0% in the pooled exposed group (Figure 2C, *p* = 0.533). The corresponding fractions were 80.9% and 75.6% for Na⁺/K⁺-ATPase, 78.7% and 74.9% for GLUT1, and 71.9% and 73.4% for GLUT8 (Figure 2D–F). Only one control contributed to the GLUT8 profile.
+The INL accounted for 23.4% of the summed layer thickness in controls, 21.6% in DM2 and 18.1% in DM1 (exact *P* = 0.067, adjusted *P* = 0.333). In control 5B2, the software detected no nuclei in the mapped ONL. The position of this boundary affects both the measured span and the relative thickness of each layer.
 
-The mean fraction of GLUT1-positive area in the inner plexiform layer was 11.4% in the two controls and 18.3% in three exposed mice. Each exposed mouse had a higher value than either control (exact *p* = 0.20, Holm-adjusted *p* = 1.00). This exploratory comparison was one of several marker and layer combinations examined.
+### Distribution of fluorescence across retinal layers
+
+The mean fraction of the GFAP profile outside the GCL was 47.4% in two controls and 27.0% in four exposed mice (exact *P* = 0.533, Fig. 2C). For Na⁺/K⁺-ATPase, the corresponding fractions were 80.9% and 75.6% (Fig. 2D). For GLUT1, they were 78.7% in two controls and 74.9% in three exposed mice. For GLUT8, the only control value was 71.9%, compared with a mean of 73.4% in four exposed mice (Fig. 2E, F).
+
+In the IPL, the mean area positive for GLUT1 was 11.4% in controls and 18.3% in exposed mice. Each of the three exposed mice had a higher value than either control. With five mice, this ordering gave an exact two-sided *P* of 0.20 (Holm-adjusted *P* = 1.00).
 
 ## Discussion
 
-Most mice exposed to STZ on postnatal day 2 exceeded the fasting glucose threshold during follow-up. The distinction between a single high reading and repeated high readings matters for studies of retinal complications. Five of the 20 exposed mice that reached the threshold did so on only one recorded visit. One of these five was tested only once. The intervals between visits prevent a precise estimate of how long each retina was exposed to hyperglycaemia. The higher glucose tolerance AUCs in both exposed groups provide additional evidence of impaired glucose regulation in the selected cohort.
+Fifteen of 22 mice exposed to STZ on postnatal day 2 exceeded 250 mg/dL on more than one visit. Five others exceeded it once. The two controls with high readings crossed the threshold by only 3 or 4 mg/dL, each on a single occasion. Counting repeated high readings reduced the influence of these borderline values. It also depended on the number of visits, as one exposed mouse was tested only once.
 
-A previous study of neonatal STZ exposure in mice documented recovery of non-fasting glucose despite continuing impairment of glucose tolerance [6]. Differences in exposure and follow-up limit direct comparison with our cohort. Sex may also influence the metabolic response, as reported for a different dietary and STZ regimen [10]. Both exposed mice that remained below the threshold in our study were female. Sex distributions also differed across groups, which limits interpretation of the unadjusted growth and metabolic comparisons. With only seven exposed females, the size and even the direction of a sex difference remain uncertain.
+The timing of these observations matters when interpreting the retina. The two DM2 mice were both 131 days old at tissue collection and their GCL–ONL spans differed by only 2.3 µm. The first high fasting measurement preceded tissue collection by 54 days in one mouse and by one day in the other. The onset of hyperglycaemia could have occurred at any point between visits. Even in mice with repeated high readings, we cannot tell whether glucose remained high throughout that interval.
 
-Interpretation of growth is particularly sensitive to how the groups were formed. Welfare endpoints shortened follow-up for DM1 mice, whereas several DM2 mice received a high-fat diet after weight gain had already influenced their classification. Restricting follow-up to the period before the dietary change attenuated the difference in weight gain. The restriction also reduced the time available to gain weight. Neither the full comparison nor the restricted analysis isolates a causal dietary effect. The inclusion of mixed cages adds uncertainty to the food and water comparisons.
+Kataoka and colleagues found impaired glucose tolerance after non-fasting glucose had returned to control levels in mice treated on postnatal day 7 [6]. Our mice received a higher dose earlier in life, and we measured fasting glucose. These differences preclude a direct comparison of recovery times. In our cohort, the median response to a glucose challenge remained higher in the exposed group even when we included the two mice whose fasting peaks were below 250 mg/dL. The meter limit prevented us from measuring the full glucose excursion in 12 tests.
 
-The retinal data illustrate the sampling limitations of this study. In the DM1 group alone, the measured span differed by more than 75 µm between the two animals. Even complete separation of the three groups could not yield an exact *p* value below 0.05. A large *p* value in this setting cannot distinguish similar retinal structure from substantial differences between groups. Age, sex and differences in the sections available for each animal further complicate comparison.
+Sex, diet and age at sampling complicate the comparison of the two exposed groups. Both mice excluded for low fasting peaks were female, whereas all four mice that reached an early welfare endpoint were male. In a different regimen combining a high-fat diet with low-dose STZ, Racine and colleagues found impaired glucose tolerance in both sexes but fasting hyperglycaemia only in males [10]. Only seven exposed females contributed to our study. The present data cannot separate the effect of sex from differences in feeding history or follow-up.
 
-The type of measurement also affects interpretation. Feit-Leichman and colleagues detected early vascular lesions from six months after diabetes onset in a different mouse model [7]. Mancini and colleagues assessed vascular morphology and inflammatory markers in neonatal STZ-exposed rats after 37 weeks of diabetes [11]. Neither study establishes when changes in GCL–ONL thickness or marker distribution should emerge in these mice. We examined animals of different ages at one terminal time point, without a vascular endpoint or a known duration of hyperglycaemia.
+The DM2 mice gained more weight than controls over the full study. The difference largely disappeared when we stopped counting weight gain at the last standard-diet assessment. This restriction shortened follow-up selectively in the mice that changed diet. Weight gain also contributed to the clinical decisions that determined group membership. Neither comparison isolates the effect of dietary fat. Similarly, the higher food and water consumption in DM2 cages cannot be attributed to particular mice because the measurements included all cage occupants.
 
-Scaling each layer to the same width makes the location of signal peaks easier to compare. It also removes information about the physical width of each layer. The fraction of GFAP outside the GCL describes where fluorescence was detected. It cannot establish which cells produced it. Marker channels were visible during annotation, and the thresholds used information from the fellow eye. A contribution from the contralateral treatment, either through the threshold calculation or through a systemic effect, cannot be excluded. Differences in stack depth and laser power may also affect the profiles after normalisation.
+The retinal measurements varied most in the two mice that reached an early welfare endpoint. Their 75.4 µm difference exceeded the difference between any two group means. With six mice, even complete separation of the groups by thickness would yield a minimum exact *P* of 0.067. The data are therefore compatible with substantial differences in either direction. Uncertainty about the ONL boundary in one control and the lack of information on section location further limit the comparison.
 
-The apparent difference in GLUT1-positive area in the inner plexiform layer emerged from several exploratory comparisons in only five mice. It requires independent evaluation. A follow-up study could specify that outcome in advance, match sampling ages, record the duration of hyperglycaemia and compare independently reviewed boundaries. A sample size calculation should reflect the variability of the chosen measurement and account for shared litters and cages.
+The retinal changes described in other studies depend on what investigators measured and when they collected tissue. Feit-Leichman and colleagues first detected acellular capillaries and pericyte loss six months after the onset of diabetes in mice [7]. Mancini and colleagues examined pericytes and inflammatory markers in rats after 37 weeks of diabetes following neonatal STZ treatment [11]. We measured thickness and fluorescence at one terminal time point. We did not measure retinal vascular lesions or establish the duration of diabetes in individual mice.
+
+We found a smaller fraction of the GFAP profile outside the GCL in the four exposed mice than in the two controls. Giving each layer equal width allows comparison of the locations of peaks, but a thin layer contributes as many intervals as a thick one. The observed distribution could reflect more GFAP signal inside the GCL, less signal elsewhere or both. The profiles cannot identify the glial cells that contributed the signal. Similarly, the area positive for GLUT1 in the IPL does not measure glucose uptake. Holoman and colleagues linked reduced retinal GLUT1 to lower sorbitol accumulation and improved retinal electrical responses by manipulating transporter expression and measuring both outcomes [12]. Our sections provide no direct measure of transporter activity.
+
+Several features of image acquisition and analysis could influence the profiles. The reviewer could see marker channels while drawing the boundaries. The threshold for a saline-treated eye also depended on signal in the fellow eye, which received the test solution. Normalising the profiles cannot correct differences in laser power or stack depth. A comparison of eyes sampled at matched retinal locations and ages, with more frequent glucose measurements and independent, masked annotation, would help distinguish differences in tissue structure from variation in sampling.
 
 ## Conclusions
 
-Twenty of 22 STZ-exposed mice exceeded 250 mg/dL at least once, and 15 did so on more than one visit. The retinal analysis provides individual measurements and a reproducible way to describe five retinal layers. The six animals examined cannot establish the presence, absence or timing of retinal changes associated with hyperglycaemia.
+Fasting glucose exceeded 250 mg/dL on repeated visits in 15 of 22 STZ-exposed mice and in none of 16 controls. Among the four exposed mice examined by microscopy, the first high reading preceded retinal sampling by 1 to 64 days. With six mice sampled at different ages, we could not determine whether retinal thickness or the distribution of fluorescence changed after the rise in glucose.
 
-## Abbreviations
+## List of abbreviations
 
-AUC, area under the curve. DAPI, 4′,6-diamidino-2-phenylindole. GCL, ganglion cell layer. GFAP, glial fibrillary acidic protein. GLUT, glucose transporter. HDL, high-density lipoprotein. INL, inner nuclear layer. IPGTT, intraperitoneal glucose tolerance test. IPL, inner plexiform layer. LDL, low-density lipoprotein. ONL, outer nuclear layer. OPL, outer plexiform layer. STZ, streptozotocin.
-
-## Availability of data and materials
-
-The [companion repository](https://github.com/cfarkas/neonatal-stz-retina) includes the analysis scripts, source tables, figure files and reproduction instructions. The original microscopy and physiology archives are being prepared for release through Zenodo.
+AUC, area under the curve. DAPI, 4′,6-diamidino-2-phenylindole. GCL, ganglion cell layer. GFAP, glial fibrillary acidic protein. GLUT, glucose transporter. HDL, high-density lipoprotein. INL, inner nuclear layer. IPGTT, intraperitoneal glucose tolerance test. IPL, inner plexiform layer. LDL, low-density lipoprotein. ONL, outer nuclear layer. OPL, outer plexiform layer. SD, standard deviation. STZ, streptozotocin.
 
 ## Declarations
 
-The authorship, funding, acknowledgements, animal ethics documentation and competing interest statements are pending verification. This version is provided for scientific review.
+### Ethics approval and consent to participate
+
+The study records cite ORD. N° 16/2025 from the Comité de Bioseguridad (10 March 2025) and ORD. N° 16/2025 from the Comité Ético Científico (22 May 2025), Universidad Católica de la Santísima Concepción. Verification of the original certificates and their coverage of the neonatal procedures is pending.
+
+### Consent for publication
+
+Not applicable.
+
+### Availability of data and materials
+
+The physiology data, 27 original Leica acquisitions, retinal annotations, analysis scripts and figure source data are deposited in Zenodo [13], [https://doi.org/10.5281/zenodo.25198163](https://doi.org/10.5281/zenodo.25198163), under the Creative Commons Attribution 4.0 International licence (CC BY 4.0). The companion GitHub repository contains the manuscript source and instructions for rebuilding the figures from the raw data or the supplied measurements [14].
+
+### Competing interests
+
+The authors’ declarations are pending.
+
+### Funding
+
+Funding details and the role of any funders await confirmation.
+
+### Authors’ contributions
+
+Individual contributions await confirmation by all authors.
+
+### Acknowledgements
+
+Acknowledgements await confirmation.
 
 ## References
 
@@ -188,6 +225,9 @@ The authorship, funding, acknowledgements, animal ethics documentation and compe
 9. Prusky GT, Alam NM, Beekman S, Douglas RM. Rapid quantification of adult and developing mouse spatial vision using a virtual optomotor system. Invest Ophthalmol Vis Sci. 2004;45(12):4611–6. [10.1167/iovs.04-0541](https://doi.org/10.1167/iovs.04-0541).
 10. Racine KC, Iglesias-Carres L, Herring JA, Wieland KL, Ellsworth PN, Tessem JS, et al. The high-fat diet and low-dose streptozotocin type-2 diabetes model induces hyperinsulinemia and insulin resistance in male but not female C57BL/6J mice. Nutr Res. 2024;131:135–46. [10.1016/j.nutres.2024.09.008](https://doi.org/10.1016/j.nutres.2024.09.008).
 11. Mancini JE, Ortiz G, Croxatto JO, Gallo JE. Retinal upregulation of inflammatory and proangiogenic markers in a model of neonatal diabetic rats fed on a high-fat-diet. BMC Ophthalmol. 2013;13:14. [10.1186/1471-2415-13-14](https://doi.org/10.1186/1471-2415-13-14).
+12. Holoman NC, Aiello JJ, Trobenter TD, Tarchick MJ, Kozlowski MR, Makowski ER, et al. Reduction of Glut1 in the neural retina but not the RPE alleviates polyol accumulation and normalizes early characteristics of diabetic retinopathy. J Neurosci. 2021;41:3275–99. [10.1523/JNEUROSCI.2010-20.2021](https://doi.org/10.1523/JNEUROSCI.2010-20.2021).
+13. Carrillo-Muñoz MA, Farkas C, Mardones L. Glycaemia, growth and retinal layer measurements in C57BL/6 mice after neonatal streptozotocin exposure. Zenodo. 2026. [https://doi.org/10.5281/zenodo.25198163](https://doi.org/10.5281/zenodo.25198163).
+14. Neonatal streptozotocin retina study. GitHub. [https://github.com/cfarkas/neonatal-stz-retina](https://github.com/cfarkas/neonatal-stz-retina). Accessed 17 Dec 2026.
 
 ## Tables
 
@@ -210,15 +250,31 @@ Energy density was 3.85 kcal/g for Research Diets D12450H and 4.73 kcal/g for D1
 | Na⁺/K⁺-ATPase α subunit | Rabbit monoclonal | Novus Biologicals | 1:200 |
 | GFAP | Mouse monoclonal, Cy3 conjugate | Sigma-Aldrich | 1:1000 |
 
-Blocking solutions contained 0.1% Triton X-100 with 3% normal goat serum for GLUT1 and GLUT8 or 1% bovine serum albumin for GFAP and Na⁺/K⁺-ATPase. The study records list Alexa Fluor 594 donkey anti-goat, Alexa Fluor 488 and 594 donkey anti-rabbit (Jackson ImmunoResearch) and FITC rabbit anti-mouse (Invitrogen). The secondary antibody assignments, fluorophores and staining details require confirmation against the acquisition records.
+The blocking buffer contained 0.1% Triton X-100 and either 3% normal goat serum for GLUT1 and GLUT8 or 1% bovine serum albumin for GFAP and Na⁺/K⁺-ATPase. The protocol lists Alexa Fluor 594 donkey anti-goat, Alexa Fluor 488 and 594 donkey anti-rabbit (Jackson ImmunoResearch) and fluorescein isothiocyanate rabbit anti-mouse (Invitrogen). The records do not unambiguously identify the secondary antibody used for each acquired channel.
+
+**Table 3. Fasting glucose history and retinal thickness in individual mice**
+
+| Mouse | Group | Sex | Age (days) | Fasting glucose (mg/dL) | Interval (days) | GCL–ONL (µm) |
+|---|---|---|---:|---|---:|---:|
+| 3C2 | Control | M | 129 | 79, 172, 186 | — | 172.5 |
+| 5B2 | Control | F | 133 | 130, 180, 115 | — | 136.0 |
+| 2A1 | DM2 | M | 131 | 246, 336, 506 | 54 | 158.3 |
+| 2A2 | DM2 | M | 131 | 203, 194, 276 | 1 | 160.6 |
+| 4A1 | DM1 | M | 96 | 443, 563, 443 | 64 | 165.1 |
+| 4A3 | DM1 | M | 83 | 366, ≥600 | 51 | 89.7 |
+
+Glucose readings appear in chronological order. Age refers to tissue collection. The interval runs from the first recorded fasting glucose above 250 mg/dL to collection. A dash indicates that no reading exceeded the threshold. F, female. M, male. GCL–ONL, span from the vitreal edge of the ganglion cell layer to the scleral edge of the outer nuclear layer.
 
 ## Figure legends
 
-**Figure 1. Glucose, growth and intake after neonatal STZ exposure.**  
-(A) Schematic study schedule for the 36 mice in the group comparisons. The eye assignments illustrate the six mice in Figure 2. (B) Body mass by age. Thin lines represent mice and bands show one standard deviation (SD) in seven-day intervals. (C, D) Total and daily weight gain. (E) Peak fasting glucose. The dashed line marks 250 mg/dL. (F) Fasting glucose by assessment round within each mouse. (G) Mean IPGTT curves after averaging repeated tests within each mouse. (H) AUC for the last usable test over 0–60 min. Circles indicate females and triangles indicate males in C–E and H. (I) Threshold attainment by sex in 22 STZ-exposed mice, including the two unsuccessful inductions. (J, K) Daily food and water intake by cage. Six control and five DM2 cages contributed to the tests. The dashed line represents the single DM1 cage. (L) Mean intake for each cage relative to the control-cage mean. Error bars show SD. Group comparisons used Kruskal–Wallis tests with Benjamini–Hochberg adjustment across endpoints, and two-sided Mann–Whitney tests with Holm adjustment within each endpoint or round and across the two intake measures. Panel I uses Fisher’s exact test.
+**Fig. 1. Blood glucose, growth and intake after neonatal streptozotocin exposure**\
+(A) Planned assessments and feeding history. Two of 22 streptozotocin (STZ) recipients never exceeded 250 mg/dL and contribute only to the threshold calculation in A and I. Eye assignments refer to the six mice in Fig. 2. Diet dates mark the first high-fat food records in four DM2 cages. (B–E) Body mass, total and daily gain and peak fasting glucose. (F) Fasting glucose at successive visits, with the total number of mice per visit. Dashed lines in E and F mark 250 mg/dL. (G) Intraperitoneal glucose tolerance tests (IPGTT), averaged within mice and then across mice. (H) Area under the curve (AUC) over the first 60 min of the last valid test. (I) Exposed mice with any fasting value above 250 mg/dL. (J, K) Intake on standard chow. (L) Cage means divided by the control mean. We compared six control cages, including mixed cages 2B and 3C, with five DM2 cages. Thin lines in B, J and K track individual mice or cages. Heavy lines show weekly means for at least two units. Points in C–F and H represent mice. Shapes indicate sex in C–E and H. Black lines show the mean ± SD for at least three observations. *P* values are from Kruskal–Wallis tests with Benjamini–Hochberg (BH) adjustment, Fisher’s exact test (I) and Mann–Whitney tests with Holm adjustment for the two intake measures (J, K).
 
-**Figure 2. Thickness and fluorescence profiles across five retinal layers.**  
-(A) Representative saline-eye sections from mice 3C2, 4A1 and 2A2, selected from animals with complete maps in both panels and the usual transporter laser setting for each session. The vitreous is at the top. The DAPI image with layer boundaries, GFAP, Na⁺/K⁺-ATPase and GLUT1 come from one section, and GLUT8 from a second section of the same eye. Each column uses a common intensity scale. Scale bars represent 50 µm. (B) GCL–ONL thickness for each mouse, with group means ± SD. The three-group test used exact permutations. (C–F) Normalised profiles of GFAP, Na⁺/K⁺-ATPase, GLUT1 and GLUT8. Thin lines show individual animals and thick lines show group means. Each layer spans ten intervals. Percentages give the relative difference in the fraction outside the GCL between pooled DM1 and DM2 mice and controls. The two-sided Mann–Whitney comparisons include two controls and four exposed mice in C and D, two and three in E, and one and four in F. The minimum *p* is the smallest value attainable at these sample sizes.
+**Fig. 2. Thickness and fluorescence profiles across five retinal layers**\
+(A) Sections from saline-treated left eyes. The vitreous is at the top. DAPI with layer boundaries, GFAP, Na⁺/K⁺-ATPase and GLUT1 come from one section per eye and GLUT8 from a second section. Each column uses a common display range. Scale bars represent 50 µm. (B) Thickness from the ganglion cell layer (GCL) to the outer edge of the outer nuclear layer (ONL). Each point represents one mouse. Black lines show group means ± SD. We used an exact Kruskal–Wallis test. (C–F) Each layer spans ten intervals. The vertical axis gives the percentage of the normalised profile in each interval. Sample sizes follow the order of the colour key. We averaged sections within each mouse. The GLUT8 section from 2A1 contributed to F but was omitted from A because of its different laser setting. The GLUT1 map of 4A3 was incomplete and the reviewer excluded the GLUT8 section of 5B2.
 
-**Supplementary Figure 1. Terminal measurements in control and DM2 mice.**  
-(A–E) Total cholesterol, triglycerides, LDL cholesterol, HDL cholesterol and urinary glucose. (F) Number of mice contributing to each measurement by group and sex. (G, H) Gonadal fat mass and serum insulin. Points represent mice, with circles for females and triangles for males. Bars show means ± SD. Two-sided exact Mann–Whitney tests were adjusted by the Holm method across the seven outcomes. The cholesterol fractions include values flagged for assay verification.
+## Additional files
+
+**Additional file 1 (.pdf)**\
+**Fig. S1. Terminal measurements in control and DM2 mice**\
+(A–E) Total cholesterol, triglycerides, low-density lipoprotein (LDL) cholesterol, high-density lipoprotein (HDL) cholesterol and urinary glucose. (F) Numbers of mice with measurements by group and sex. (G, H) Gonadal fat mass and serum insulin. Each point represents one mouse. Black lines indicate means ± standard deviation (SD). We used two-sided exact Mann–Whitney tests with Holm adjustment for seven outcomes. The cholesterol fractions include the inconsistent measurements described in the Results.

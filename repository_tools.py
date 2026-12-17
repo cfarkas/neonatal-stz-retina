@@ -4,7 +4,6 @@ from __future__ import annotations
 
 import hashlib
 import json
-import os
 from pathlib import Path, PurePosixPath
 import shutil
 import stat
@@ -38,13 +37,13 @@ def verify(path, item):
 
 
 class NoRedirect(HTTPRedirectHandler):
-    """Credentials for private drafts must remain on the Zenodo API endpoint."""
+    """Use only the public record API and reject unexpected redirects."""
 
     def redirect_request(self, *args, **kwargs):
         return None
 
 
-def request(url, private, offset=0):
+def request(url, offset=0):
     target = urlsplit(url)
     if (
         target.scheme != "https"
@@ -55,45 +54,34 @@ def request(url, private, offset=0):
     headers = {"User-Agent": "neonatal-stz-retina/1", "Accept-Encoding": "identity"}
     if offset:
         headers["Range"] = f"bytes={offset}-"
-    if private:
-        auth = os.environ.get("ZENODO_TOKEN_FILE")
-        if not auth:
-            raise ValueError("Draft access requires ZENODO_TOKEN_FILE outside the repository.")
-        token = Path(auth).expanduser().read_text().strip()
-        if not token or any(c.isspace() for c in token):
-            raise ValueError("Invalid token file")
-        headers["Authorization"] = "Bearer " + token
     return build_opener(NoRedirect()).open(Request(url, headers=headers), timeout=180)
 
 
-def file_links(private):
-    api = "https://zenodo.org/api/deposit/depositions/" + RECORD if private else PUBLIC
-    try:
-        with request(api, private) as stream:
-            meta = json.load(stream)
-    except HTTPError as exc:
-        if exc.code in (401, 403, 404):
-            raise ValueError(
-                f"Zenodo {RECORD} is unavailable (HTTP {exc.code}). Before release use "
-                "--from-tables or --offline --archive-dir PATH with the complete archive set."
-            ) from None
-        raise
-    if str(meta["id"]) != RECORD:
+def file_links():
+    """Fetch the public record and check its contents before downloading."""
+    for attempt in range(4):
+        try:
+            with request(PUBLIC) as stream:
+                meta = json.load(stream)
+            break
+        except (OSError, URLError) as exc:
+            if isinstance(exc, HTTPError) and exc.code in (401, 403, 404):
+                raise ValueError(
+                    f"Zenodo {RECORD} is unavailable (HTTP {exc.code}). Use "
+                    "--from-tables or --offline --archive-dir PATH with a complete release."
+                ) from None
+            if attempt == 3 or isinstance(exc, HTTPError) and exc.code < 500 and exc.code != 429:
+                raise
+            time.sleep(2**attempt)
+    if str(meta["id"]) != RECORD or meta["doi"] != "10.5281/zenodo." + RECORD:
         raise ValueError("Zenodo returned a different record")
-    if private:
-        bucket = meta["links"]["bucket"].rstrip("/")
-        found = {f["filename"]: bucket + "/" + quote(f["filename"]) for f in meta["files"]}
-    else:
-        found = {f["key"]: PUBLIC + "/files/" + quote(f["key"]) + "/content" for f in meta["files"]}
-    missing = set(FILES) - found.keys()
-    if missing:
-        raise ValueError(
-            f"Zenodo {RECORD} still lacks {len(missing)} required files. Use --from-tables."
-        )
-    return found
+    files = {f["key"]: f["size"] for f in meta["files"]}
+    if files != {k: v["bytes"] for k, v in FILES.items()}:
+        raise ValueError("The public Zenodo inventory differs from the local manifest")
+    return {name: PUBLIC + "/files/" + quote(name) + "/content" for name in files}
 
 
-def download(dest, item, url, private):
+def download(dest, item, url):
     part = dest.with_name(dest.name + ".partial")
     if dest.exists() or dest.is_symlink() or part.is_symlink():
         raise ValueError(f"Refusing to replace {dest} or follow links")
@@ -104,7 +92,7 @@ def download(dest, item, url, private):
         if offset > item["bytes"]:
             raise ValueError(f"Invalid partial download: {part}")
         try:
-            with request(url, private, offset) as r:
+            with request(url, offset) as r:
                 partial = r.status == 206
                 if partial and not r.headers.get("Content-Range", "").startswith(
                     f"bytes {offset}-"
@@ -217,21 +205,21 @@ def check_space(archives, work):
     return required
 
 
-def prepare_raw(archives, work, offline=False, private=False):
+def prepare_raw(archives, work, offline=False):
     missing = [n for n in FILES if not (archives / n).is_file()]
     if offline and missing:
         raise ValueError(
             f"Missing {len(missing)} archive files in {archives}, including {missing[0]}"
         )
     check_space(archives, work)
-    links = file_links(private) if missing else {}
+    links = file_links() if missing else {}
     owned_directory(work)
     archives.mkdir(parents=True, exist_ok=True)
     for i, (name, info) in enumerate(FILES.items(), 1):
         path = archives / name
         print(f"[{i}/{len(FILES)}] {name}", flush=True)
         if not path.exists():
-            download(path, info, links[name], private)
+            download(path, info, links[name])
         else:
             verify(path, info)
         if name.endswith(".zip"):

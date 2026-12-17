@@ -6,14 +6,15 @@ distribution of four fluorescent markers.
 
 [Read the research draft](manuscript/Manuscript_BiolRes.pdf) · [Browse all 26 panels](FIGURE_GUIDE.md) · [See the data inventory](DATA.md)
 
-**The measurement-based build is available now.** It recalculates the
-statistics, redraws every figure and generates the source workbooks using
-the tables and six example projections in this repository. The raw-data
-build additionally reads 27 original Leica acquisitions and the physiology
-tables. All 31 files were uploaded and verified in Zenodo draft 25198163
-on 14 December 2026. The record is unpublished for author review.
-For now the raw build requires a local copy of the release or
-[authorised access to the draft](DETAILED_GUIDE.md#download-and-verify).
+**[Download the raw dataset on Zenodo](https://zenodo.org/records/25198163)**
+([DOI 10.5281/zenodo.25198163](https://doi.org/10.5281/zenodo.25198163)).
+The 31 files are public under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+They include the physiology records, 27 original Leica acquisitions,
+reviewed layer maps, analysis code and checksums. No sign-in is required.
+
+Use the included measurements to regenerate the statistics and plots
+without downloading the images. To repeat the image measurements as well,
+use the [raw-data workflow](#rebuild-from-raw-data).
 
 ## Rebuild all figures from the included measurements
 
@@ -43,7 +44,9 @@ This mode does not remeasure pixels or repeat manual annotation.
 Each folder contains English and Spanish PDF and PNG figures, separate
 English panels, bilingual legends and source CSVs. Workbooks are in
 `TableRun/supplementary_tables/`. Add `--with-manuscript` to export the
-editable Word manuscript and PDF into `TableRun/manuscript/`.
+editable Word manuscript and PDF into `TableRun/manuscript/`. The build
+also produces `Biological_Research.zip` with the Word file, two main
+figures and [Additional file 1](manuscript/Additional%20file%201.pdf).
 
 ## Rebuild from raw data
 
@@ -51,13 +54,12 @@ The [transport manifest](transport_manifest.json) pins all 31 files by size
 and SHA-256. Allow about 80 GB free for a 22.34 GB download, 52.37 GB of
 extracted inputs, the software environment and outputs. No GPU is required.
 
-Once the data record is publicly accessible, run the following commands from
-the repository root. Completed downloads are checked and reused.
+Run these commands from the repository root. Completed downloads are checked and reused.
 
 ```bash
 python3 reproduce.py --check-only
 python3 reproduce.py --prepare-only
-python3 reproduce.py --workers 2
+python3 reproduce.py --workers 2 --with-manuscript
 ```
 
 With the complete release files already available locally, use
@@ -71,8 +73,8 @@ tables. Run logs and the file comparison report are in `logs/build-*/`.
 
 ## Verification
 
-A clean build from the release archives matched all 41 reference tables.
-An anonymous clone reran the statistics and reproduced all 110 public
+A clean build from the release archives matched all 41 reference tables and every figure, panel and legend.
+The build from the supplied measurements reproduced all 110 public
 figure, panel, legend and source files byte for byte. The public repository
 uses a generic reviewer label in one CSV. The numerical data are unchanged.
 [GitHub Actions](https://github.com/cfarkas/neonatal-stz-retina/actions/workflows/reproduce.yml)
@@ -91,5 +93,14 @@ control has a complete GLUT8 profile. The [interpretation notes](DATA.md)
 describe differences in imaging settings, the use of both eyes for
 threshold estimation and unresolved serum assay checks.
 
-The manuscript is a working draft. Authorship, declarations and repository
-reuse terms have yet to be finalised.
+The [editable manuscript](manuscript/Manuscript_BiolRes.docx) is a research
+draft. The authors still need to verify the ethics documentation and
+complete the declarations before submission. Run
+`python3 manuscript/check_results.py` to recalculate the full-cohort glucose
+comparisons, normalised profiles and all six rows of manuscript Table 3.
+
+## Cite the dataset
+
+Carrillo-Muñoz MA, Farkas C, Mardones L. Glycaemia, growth and retinal layer
+measurements in C57BL/6 mice after neonatal streptozotocin exposure.
+Zenodo. 2026. [https://doi.org/10.5281/zenodo.25198163](https://doi.org/10.5281/zenodo.25198163).

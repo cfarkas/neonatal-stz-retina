@@ -2,8 +2,11 @@
 
 ## Record and inputs
 
-Zenodo record **25198163** is reserved for the raw data and analysis.
-A reserved identifier does not imply that files are publicly accessible.
+[Zenodo record 25198163](https://zenodo.org/records/25198163) contains
+the original measurements and frozen analysis. The dataset was published
+on 17 December 2026 under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+Please credit Matías A. Carrillo-Muñoz, Carlos Farkas and Lorena Mardones,
+cite the [DOI](https://doi.org/10.5281/zenodo.25198163) and indicate any changes.
 The [transport manifest](transport_manifest.json) lists exact sizes and
 SHA-256 checksums. The [analysis input list](analysis/scripts/setup/figure_inputs.csv)
 identifies the 108 uncompressed inputs.
@@ -17,7 +20,7 @@ identifies the 108 uncompressed inputs.
 
 A full build uses the frozen registry and the saved annotation decisions.
 The other microscopy experiments, superseded exports and thesis files
-are outside the scope of this paper. Software and data licences are pending.
+are outside the scope of this paper.
 
 ## Cohort and endpoints
 

@@ -1,6 +1,6 @@
 Figura S1. Mediciones sistémicas en controles y DM2.
 
-Cada punto representa un animal. Las barras indican la media ± DE. Los círculos representan hembras y los triángulos machos. (F) Número de animales con datos por grupo y sexo. Los tres controles con datos exclusivos de laboratorio contribuyen según la prueba disponible. Se excluyó la insulina de 11A2. Los resultados de DM1 se conservan en las tablas. En algunas muestras el colesterol LDL superó el colesterol total. Los valores originales se conservan para verificación. Pruebas bilaterales exactas de Mann–Whitney con ajustes de Holm y Benjamini–Hochberg (BH) para 7 variables. Se presentan primero los controles.
+Cada punto representa un animal. Las líneas negras indican la media ± DE. Los círculos representan hembras y los triángulos machos. (F) Número de animales con datos por grupo y sexo. Los tres controles con datos exclusivos de laboratorio contribuyen según la prueba disponible. Se excluyó la insulina de 11A2. Los resultados de DM1 se conservan en las tablas. En algunas muestras el colesterol LDL superó el colesterol total. Los valores originales se conservan para verificación. Pruebas bilaterales exactas de Mann–Whitney con ajustes de Holm y Benjamini–Hochberg (BH) para 7 variables. Se presentan primero los controles.
 
 (A) Colesterol total (mg/dL), n=9 vs 11, mediana=98.65 vs 92.38, p=0.7249, Holm=1, BH q=0.7424.
 (B) Triglicéridos (mg/dL), n=6 vs 10, mediana=34.55 vs 116.2, p=0.000999, Holm=0.006993, BH q=0.003989.

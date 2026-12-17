@@ -8,7 +8,7 @@
     },
     "SHA256SUMS": {
       "bytes": 2750,
-      "sha256": "8619c48b0a4f57d807c6223f8fa6007c764d46e6450cd65b003a3cf82d611eb8"
+      "sha256": "406971efa7409427df55913918e706d23239cc0d90289e9c37f55060ba110a6f"
     },
     "microscopy_2A1_G1_OD.zip": {
       "bytes": 1476453771,
@@ -173,9 +173,9 @@
       "entries": 1
     },
     "retina_analysis.zip": {
-      "bytes": 333536,
-      "sha256": "bf242228c265eeaf58b9c6fd33fe2a3ec4f4958e654e25662414b1fe77a9690f",
-      "unpacked_bytes": 1288540,
+      "bytes": 323878,
+      "sha256": "8f81493efdacd3ae620fea5a807debe92e64f937eeac9b1d4f7082d40317745e",
+      "unpacked_bytes": 1251054,
       "entries": 76
     },
     "retina_inputs.zip": {

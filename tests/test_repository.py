@@ -41,7 +41,7 @@ class ReleaseTests(unittest.TestCase):
         for key, size in expected.items():
             self.assertEqual(rt.FILES[key]["entries"], 1)
             self.assertEqual(rt.FILES[key]["unpacked_bytes"], size)
-        self.assertEqual(sum(x["bytes"] for x in rt.FILES.values()), 22_335_337_012)
+        self.assertEqual(sum(x["bytes"] for x in rt.FILES.values()), 22_335_327_354)
         for item in rt.FILES.values():
             self.assertRegex(item["sha256"], r"^[0-9a-f]{64}$")
 
@@ -73,8 +73,8 @@ class ReleaseTests(unittest.TestCase):
                 with patch.object(
                     rt, "request", return_value=Stream(target[offset:], status, offset)
                 ) as mock:
-                    rt.download(dest, metadata, "url", False)
-                mock.assert_called_once_with("url", False, 3)
+                    rt.download(dest, metadata, "url")
+                mock.assert_called_once_with("url", 3)
                 self.assertEqual(dest.read_bytes(), target)
 
     def test_wrong_hash(self):
@@ -83,20 +83,38 @@ class ReleaseTests(unittest.TestCase):
             with patch.object(rt, "request", return_value=Stream(b"x", 200, 0)), self.assertRaises(
                 ValueError
             ):
-                rt.download(dest, {"bytes": 1, "sha256": "0" * 64}, "url", False)
+                rt.download(dest, {"bytes": 1, "sha256": "0" * 64}, "url")
             self.assertFalse(dest.exists())
 
     def test_record_links(self):
-        response = {"id": rt.RECORD, "files": [{"key": k} for k in rt.FILES]}
+        response = {
+            "id": rt.RECORD,
+            "doi": "10.5281/zenodo." + rt.RECORD,
+            "files": [{"key": k, "size": v["bytes"]} for k, v in rt.FILES.items()],
+        }
         with patch.object(rt, "request", return_value=io.BytesIO(json.dumps(response).encode())):
-            self.assertTrue(
-                rt.file_links(False)["README.txt"].endswith("/files/README.txt/content")
-            )
+            self.assertTrue(rt.file_links()["README.txt"].endswith("/files/README.txt/content"))
         response["files"].pop()
         with patch.object(
             rt, "request", return_value=io.BytesIO(json.dumps(response).encode())
         ), self.assertRaises(ValueError):
-            rt.file_links(False)
+            rt.file_links()
+
+    def test_temporary_api_failure(self):
+        response = {
+            "id": rt.RECORD,
+            "doi": "10.5281/zenodo." + rt.RECORD,
+            "files": [{"key": k, "size": v["bytes"]} for k, v in rt.FILES.items()],
+        }
+        with patch.object(
+            rt,
+            "request",
+            side_effect=[
+                rt.HTTPError(rt.PUBLIC, 500, "", {}, None),
+                io.BytesIO(json.dumps(response).encode()),
+            ],
+        ), patch.object(rt.time, "sleep"):
+            self.assertEqual(set(rt.file_links()), set(rt.FILES))
 
     def test_unrelated_folder(self):
         with tempfile.TemporaryDirectory() as d:
@@ -108,7 +126,7 @@ class ReleaseTests(unittest.TestCase):
 
     def test_other_hosts_rejected(self):
         with self.assertRaises(ValueError):
-            rt.request("https://elsewhere.invalid/api/file", True)
+            rt.request("https://elsewhere.invalid/api/file")
 
 
 if __name__ == "__main__":

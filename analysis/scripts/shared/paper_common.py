@@ -1,30 +1,8 @@
 #!/usr/bin/env python3
-"""Shared conventions for the STZ retinopathy paper.
+"""Study definitions, statistical methods, rendering and provenance.
 
-Every figure script imports this module. It fixes three things that must not
-drift between figures: the plotting style, the statistical vocabulary, and the
-way a result is written to disk.
-
-Plot style
-----------
-Panels are small. The page is 180 mm wide, panels are sized in millimetres, and
-the type scale is set once here so that a panel reduced to its final column
-width still reads. Nothing in a panel is larger than 9 pt.
-
-Statistics
-----------
-The biological unit is the animal, except in the intake panels of Figure 1
-where the raw datum is a cage and that is stated on the panel itself. Sections,
-eyes, imaging series, mosaics and nuclei are feature-extraction units and are
-never n.
-
-The metabolic omnibus uses the chi-square approximation. The retinal
-thickness omnibus enumerates group assignments. Pairwise contrasts use
-two-sided Mann-Whitney tests. Adjustment families are named in the tables.
-
-Booleans read back from a CSV go through `as_bool` before they are negated. A
-boolean column holding one missing value round-trips as object dtype, and `~`
-on that does integer bitwise-not, which silently inverts the filter.
+The unit for intake is the cage. All other comparisons use the animal.
+Read CSV boolean columns with as_bool before applying a filter.
 """
 
 from __future__ import annotations
@@ -211,14 +189,11 @@ STAGE_LABELS = {
     "NO": "Not in the diabetes arm",
 }
 
-#: Blue for the non-diabetic stage, then two hues of the paper's diabetic red.
-#: DM keeps the exact red that "Diabetic" carries in the imaging figures so the
-#: two halves of the paper agree; DM1 is a deeper, darker red rather than a
-#: tint, because at panel size a tint of red reads as grey.
+# Group colours follow the laboratory's Figure 7. DM is displayed as DM2.
 STAGE_COLORS = {
-    "CONTROL": "#164E7E",
-    "DM": "#A81D25",
-    "DM1": "#6B1E3C",
+    "CONTROL": "#4d9c65",
+    "DM": "#49629d",
+    "DM1": "#bd4a37",
     "STZ2m": "#7F8C8D",
 }
 
@@ -281,51 +256,6 @@ def off_model_animals() -> pd.DataFrame:
     ].reset_index(drop=True)
 
 
-#: Paper-wide colours. Control is always deep blue, STZ/diabetic always deep
-#: red, MDA always deep violet; sex is encoded by marker, never by colour.
-#: These are fully saturated rather than pastel: at panel size a tint reads as
-#: grey, so the group must be carried by hue at full strength and the outline
-#: must be dark enough to delimit a small bar against the page.
-COLORS = {
-    "Control": "#164E7E",
-    "STZ": "#A81D25",
-    "Diabetic": "#A81D25",
-    "MDA": "#5B2C87",
-    "CONTROL": "#164E7E",
-    "Female": "#164E7E",
-    "Male": "#A81D25",
-    "threshold": "#A81D25",
-    "grid": "#B8C2C7",
-    "annot": "#17202A",
-    "ink": "#17202A",
-    "outlier": "#B9770E",
-}
-
-#: Statistics are the point of a panel, so they are set in the page ink rather
-#: than in a lighter annotation grey. A p value printed in pale slate reads as a
-#: caption and gets skipped; printed in near-black it reads as a result.
-STAT_COLOR = "#17202A"
-STAT_SIZE = 5.9
-
-#: The four induction-by-sex cells, paper-wide. Sex shifts the hue within a
-#: group rather than lightening it, so no cell is a pastel of another.
-CELL_COLORS = {
-    "Control Female": "#164E7E",
-    "Control Male": "#1B8A9E",
-    "STZ Female": "#A81D25",
-    "STZ Male": "#D2691E",
-}
-
-#: Two-line axis labels: the full cell name does not fit under a 52 mm panel.
-CELL_TICKS = {
-    "Control Female": "Control\nFemale",
-    "Control Male": "Control\nMale",
-    "STZ Female": "STZ\nFemale",
-    "STZ Male": "STZ\nMale",
-}
-
-CELL_ORDER = ["Control Female", "STZ Female", "Control Male", "STZ Male"]
-
 MARKERS = {"Female": "o", "Male": "^", "FEMALE": "o", "MALE": "^"}
 
 #: Channel colours for the wholemount microscopy, fixed paper-wide.
@@ -337,57 +267,178 @@ CHANNEL_COLORS = {"SMA": "#E8743B", "GFAP": "#19A979", "DAPI": "#3B6FE8"}
 # --------------------------------------------------------------------------
 
 MM = 1.0 / 25.4  # millimetres to inches
-PAGE_WIDTH_MM = 180.0  # full-width figure
+PAGE_WIDTH_MM = 170.0
 DPI = 600
-
-_RC = {
-    "figure.dpi": 150,
-    "savefig.dpi": DPI,
-    "savefig.bbox": "tight",
-    "savefig.pad_inches": 0.055,
-    "pdf.fonttype": 42,
-    "ps.fonttype": 42,
-    "font.family": "DejaVu Sans",
-    "font.size": 6.8,
-    "axes.titlesize": 7.8,
-    "axes.labelsize": 7.0,
-    "axes.linewidth": 0.9,
-    "axes.edgecolor": "#17202A",
-    "axes.labelcolor": "#17202A",
-    "axes.titlepad": 2.4,
-    "axes.labelpad": 1.6,
-    "axes.spines.top": False,
-    "axes.spines.right": False,
-    "xtick.labelsize": 6.1,
-    "ytick.labelsize": 6.1,
-    "xtick.major.size": 2.4,
-    "ytick.major.size": 2.4,
-    "xtick.major.width": 0.9,
-    "ytick.major.width": 0.9,
-    "xtick.major.pad": 1.2,
-    "ytick.major.pad": 1.2,
-    "xtick.color": "#17202A",
-    "ytick.color": "#17202A",
-    "legend.fontsize": 5.8,
-    "legend.frameon": False,
-    "legend.handlelength": 1.1,
-    "legend.handletextpad": 0.4,
-    "legend.borderaxespad": 0.2,
-    "legend.labelspacing": 0.25,
-    "legend.columnspacing": 0.8,
-    "lines.linewidth": 1.3,
-    "lines.markersize": 2.8,
-    "lines.markeredgewidth": 0.7,
-    "grid.color": COLORS["grid"],
-    "grid.linewidth": 0.5,
-    "errorbar.capsize": 1.5,
-    "patch.linewidth": 0.9,
-}
 
 
 def use_paper_style() -> None:
-    """Apply the paper-wide Matplotlib settings. Idempotent."""
-    matplotlib.rcParams.update(_RC)
+    """Set physical text and stroke widths for a full-width journal plate."""
+    matplotlib.rcParams.update(
+        {
+            "figure.dpi": 150,
+            "savefig.dpi": DPI,
+            "savefig.bbox": "tight",
+            "savefig.pad_inches": 0.04,
+            "pdf.fonttype": 42,
+            "ps.fonttype": 42,
+            "font.family": ["Liberation Sans", "DejaVu Sans"],
+            "font.size": 6.2,
+            "axes.titlesize": 7,
+            "axes.labelsize": 6.1,
+            "axes.linewidth": 0.48,
+            "axes.titlepad": 3,
+            "axes.labelpad": 1.6,
+            "axes.spines.top": False,
+            "axes.spines.right": False,
+            "axes.grid": False,
+            "axes.axisbelow": True,
+            "legend.fontsize": 6,
+            "legend.frameon": False,
+            "legend.handlelength": 1.4,
+            "legend.handletextpad": 0.45,
+            "legend.borderaxespad": 0.2,
+            "legend.columnspacing": 1.35,
+            "legend.labelspacing": 0.4,
+            "lines.linewidth": 0.8,
+            "lines.markersize": 3.2,
+            "lines.markeredgewidth": 0.3,
+            "errorbar.capsize": 1.5,
+            "patch.linewidth": 0.5,
+            **{
+                f"{axis}tick.{key}": value
+                for axis in "xy"
+                for key, value in (
+                    ("labelsize", 5.9),
+                    ("major.width", 0.45),
+                    ("major.size", 2.1),
+                    ("major.pad", 1.7),
+                )
+            },
+        }
+    )
+
+
+def sheet(height):
+    """Create a full-width page. Coordinates in add_axes_mm start at top left."""
+    return plt.figure(figsize=(PAGE_WIDTH_MM * MM, height * MM))
+
+
+def add_axes_mm(fig, left, top, width, height):
+    w, h = fig.get_size_inches() / MM
+    return fig.add_axes([left / w, 1 - (top + height) / h, width / w, height / h])
+
+
+def heading(ax, title, note=None):
+    """A centred heading with an optional line for sample size or adjusted P."""
+    ax.set_title(title, pad=10 if note else 3)
+    if note:
+        ax.text(0.5, 1.026, note, transform=ax.transAxes, ha="center", va="bottom", fontsize=5.9)
+
+
+def p_label(p, symbol="P"):
+    return f"{symbol} < 0.001" if p < 0.001 else f"{symbol} = {p:.3f}"
+
+
+def dot_summary(ax, centre, values, stage, *, sex=None, width=0.67, size=13, minimum=3):
+    """Spread nearby observations horizontally. Vertical positions are exact.
+
+    Place neighbours apart without imposing a horizontal trend.
+    The thin whisker is one sample SD either side of the black mean line.
+    """
+    y = np.asarray(values, dtype=float)
+    if not len(y):
+        return
+    if not np.isfinite(y).all():
+        raise ValueError("Missing or nonfinite point")
+    markers = np.asarray([MARKERS[s] for s in sex] if sex is not None else ["o"] * len(y))
+    offsets = np.linspace(-0.43, 0.43, len(y)) if len(y) > 1 else np.array([0.0])
+    # Prefer the unoccupied offset furthest from nearby ranks. Alternate the
+    # tie-breaker without drawing a new random sequence on each render.
+    order = np.argsort(y, kind="stable")
+    x = np.zeros(len(y))
+    free = list(np.random.default_rng(17).permutation(offsets))
+    for j, idx in enumerate(order):
+        previous = order[max(0, j - 4) : j]
+        pos = max(
+            free,
+            key=lambda v: min(
+                (abs(v - x[k]) * (j - i) for i, k in enumerate(previous, start=j - len(previous))),
+                default=-v,
+            ),
+        )
+        x[idx] = pos
+        free.remove(pos)
+    if len(y) >= minimum:
+        mean = y.mean()
+        ax.errorbar(
+            centre,
+            mean,
+            yerr=y.std(ddof=1),
+            fmt="none",
+            ecolor="black",
+            elinewidth=0.52,
+            capsize=2,
+            capthick=0.52,
+            zorder=2,
+        )
+        ax.plot(
+            centre + width * np.array([-0.5, 0.5]),
+            [mean, mean],
+            lw=1.05,
+            color="black",
+            solid_capstyle="butt",
+            zorder=2.7,
+        )
+    for marker in np.unique(markers):
+        mask = markers == marker
+        ax.scatter(
+            centre + width * x[mask],
+            y[mask],
+            s=size * (1.2 if marker == "^" else 1),
+            marker=marker,
+            lw=0.30,
+            ec="black",
+            fc=STAGE_COLORS[stage],
+            clip_on=False,
+            zorder=3,
+        )
+
+
+def grouped_points(ax, frame, value, stages):
+    ticks = []
+    for i, stage in enumerate(stages):
+        sub = frame[frame.stage == stage].dropna(subset=[value])
+        dot_summary(ax, i, sub[value], stage, sex=sub.sex)
+        ticks.append(f"{STAGE_TICKS[stage]}\n(n = {len(sub)})")
+    ax.set_xticks(range(len(stages)), ticks)
+    ax.set_xlim(-0.56, len(stages) - 0.44)
+    ax.margins(y=0.11)
+    ax.yaxis.set_major_locator(matplotlib.ticker.MaxNLocator(5))
+
+
+def plot_key(ax, stages=STAGE_ORDER, *, sexes=True, profiles=False, columns=None):
+    from matplotlib.lines import Line2D
+
+    ax.set_axis_off()
+    handles = [
+        Line2D([], [], ls="", marker="s", ms=4.4, mew=0, mfc=STAGE_COLORS[s], label=STAGE_TICKS[s])
+        for s in stages
+    ]
+    if sexes:
+        handles.extend(
+            Line2D(
+                [], [], ls="", marker=MARKERS[s], ms=3.8, mec="k", mew=0.45, mfc="white", label=s
+            )
+            for s in ("Female", "Male")
+        )
+    if profiles:
+        for title, weight in (("One mouse", 0.38), ("Group mean", 1.1)):
+            handles.append(Line2D([], [], color="black", lw=weight, label=title))
+    else:
+        handles.append(
+            Line2D([], [], marker="|", mew=0.5, ms=6, lw=1, color="black", label="Mean ± SD")
+        )
+    ax.legend(handles=handles, loc="center", ncol=columns or len(handles), borderpad=0)
 
 
 def panel_label(ax, letter: str, dx: float = -0.085, dy: float = 1.045) -> None:
@@ -397,11 +448,11 @@ def panel_label(ax, letter: str, dx: float = -0.085, dy: float = 1.045) -> None:
         dy,
         letter,
         transform=ax.transAxes,
-        fontsize=8.5,
+        fontsize=9,
         fontweight="bold",
         va="bottom",
         ha="left",
-        color="#17202A",
+        color="black",
     )
     text.set_gid("panel_letter")
 
@@ -483,48 +534,6 @@ def clear_panel_labels(fig, gap_pt: float = 1.5) -> int:
     return moved
 
 
-def tidy(ax, *, grid_axis: str | None = "y") -> None:
-    """Shrink an axes to the paper convention: visible grid, no clutter."""
-    if grid_axis:
-        ax.grid(True, axis=grid_axis, linestyle="-", alpha=0.7, zorder=0)
-        ax.set_axisbelow(True)
-    for spine in ("top", "right"):
-        ax.spines[spine].set_visible(False)
-
-
-def stat_text(
-    ax,
-    x: float,
-    y: float,
-    text: str,
-    *,
-    ha: str = "center",
-    va: str = "top",
-    size: float | None = None,
-    weight: str = "semibold",
-    **kwargs,
-) -> None:
-    """Print a statistic on a panel, in full page ink and at the statistics size.
-
-    Every p value, q value and effect size in the paper goes through this, so
-    that none of them can drift into the lighter grey used for reading keys and
-    methodological asides.
-    """
-    kwargs.setdefault("linespacing", 1.3)
-    ax.text(
-        x,
-        y,
-        text,
-        transform=ax.transAxes,
-        ha=ha,
-        va=va,
-        fontsize=size or STAT_SIZE,
-        color=STAT_COLOR,
-        fontweight=weight,
-        **kwargs,
-    )
-
-
 def as_bool(values) -> np.ndarray:
     """A plain boolean array from a column that may have come back from CSV.
 
@@ -549,32 +558,6 @@ def as_bool(values) -> np.ndarray:
             )
         )
     return series.astype("boolean").fillna(False).to_numpy(dtype=bool)
-
-
-def p_text(
-    raw: float,
-    adjusted: float | None = None,
-    *,
-    adjusted_label: str = "Holm",
-    n: int | None = None,
-    prefix: str = "",
-) -> str:
-    """The two numbers a panel reports for a contrast: raw p and adjusted p.
-
-    Nothing else goes next to a p value. Earlier versions printed the smallest
-    p the exact test could return at that sample size beside it, which is a
-    property of the design rather than of the result and belongs in the power
-    audit, Supplementary Tables 2 and 4, where it still is.
-    """
-    parts = []
-    if prefix:
-        parts.append(prefix)
-    parts.append(fmt_p(raw))
-    if adjusted is not None and np.isfinite(adjusted):
-        parts.append(f"{adjusted_label} {adjusted:.3g}")
-    if n is not None:
-        parts.append(f"n = {int(n)}")
-    return " · ".join(parts)
 
 
 def with_p_columns(
@@ -604,55 +587,6 @@ def with_p_columns(
     out["adjusted_p"] = out[adjusted] if adjusted and adjusted in out.columns else np.nan
     out["adjustment"] = adjusted or ""
     return out
-
-
-def titled(
-    ax,
-    title: str,
-    note: str = "",
-    *,
-    size: float | None = None,
-    base_pad: float = 9.0,
-    line_pad: float = 6.2,
-) -> None:
-    """Set a panel title with the statistics line beneath it, without collision.
-
-    The statistics sit directly under the title by convention, and a two-line
-    statistic needs the title pushed up by exactly one line. Doing that by eye
-    per panel is how a title ends up overprinting a p value, so the pad is
-    computed from the number of lines.
-    """
-    lines = note.count("\n") + 1 if note else 0
-    ax.set_title(title, pad=base_pad + line_pad * max(lines - 1, 0))
-    if note:
-        stat_text(ax, 0.5, 1.015, note, va="bottom", size=size)
-
-
-def stars(p: float) -> str:
-    """Significance glyph for a nominal p value. Never used without the number."""
-    if p is None or (isinstance(p, float) and math.isnan(p)):
-        return "n.a."
-    if p < 0.001:
-        return "***"
-    if p < 0.01:
-        return "**"
-    if p < 0.05:
-        return "*"
-    return "n.s."
-
-
-def fmt_p(p: float) -> str:
-    """Format a p value for a panel: three significant digits, no trailing zeros."""
-    if p is None or (isinstance(p, float) and math.isnan(p)):
-        return "NA"
-    if p < 1e-4:
-        return "p < 1e-4"
-    return f"p = {p:.3g}"
-
-
-# --------------------------------------------------------------------------
-# Statistics
-# --------------------------------------------------------------------------
 
 
 def holm(pvals: Sequence[float]) -> np.ndarray:
@@ -1406,7 +1340,7 @@ def save_table(df: pd.DataFrame, path: Path, *, float_fmt: str = "%.6g") -> Path
     return path
 
 
-def save_figure(fig, stem: Path) -> list[Path]:
+def save_figure(fig, stem: Path, *, master=False) -> list[Path]:
     """Write the 600-dpi PDF and PNG pair a figure or panel is cited under.
 
     The tight box is given the axis labels on top of everything Matplotlib
@@ -1430,7 +1364,9 @@ def save_figure(fig, stem: Path) -> list[Path]:
     for ext in ("pdf", "png"):
         out = stem.with_suffix(f".{ext}")
         metadata = {"CreationDate": None, "ModDate": None} if ext == "pdf" else None
-        fig.savefig(out, dpi=DPI, bbox_extra_artists=extra, metadata=metadata)
+        # Keep the exact journal dimensions on masters, crop individual panels.
+        with matplotlib.rc_context({"savefig.bbox": None if master else "tight"}):
+            fig.savefig(out, dpi=DPI, bbox_extra_artists=extra, metadata=metadata)
         written.append(out)
     return written
 
@@ -1438,240 +1374,6 @@ def save_figure(fig, stem: Path) -> list[Path]:
 # --------------------------------------------------------------------------
 # Drawing primitives
 # --------------------------------------------------------------------------
-
-
-def bar_with_points(
-    ax,
-    df: pd.DataFrame,
-    value: str,
-    group: str,
-    order: Sequence[str],
-    *,
-    colors: Mapping | None = None,
-    marker_by: str | None = None,
-    jitter: float = 0.14,
-    seed: int = 0,
-    bar_alpha: float = 0.30,
-    show_n: bool = True,
-) -> dict:
-    """Mean +/- SD bar with every animal drawn on top of it.
-
-    The bar is a summary; the dots are the data. Marker shape encodes a second
-    factor (usually sex) so that colour stays free for the experimental group,
-    and the exact n sits under each bar because the groups are small enough
-    that the reader must see it.
-    """
-    colors = colors or COLORS
-    rng = np.random.default_rng(seed)
-    summary = {}
-    for i, level in enumerate(order):
-        vals = df.loc[df[group] == level, value].dropna().to_numpy(dtype=float)
-        color = colors.get(level, "#7F8C8D")
-        if vals.size:
-            m, s = float(np.mean(vals)), float(np.std(vals, ddof=1)) if vals.size > 1 else 0.0
-            ax.bar(
-                i,
-                m,
-                width=0.62,
-                color=color,
-                alpha=bar_alpha,
-                edgecolor=color,
-                linewidth=1.1,
-                zorder=2,
-            )
-            ax.errorbar(
-                i, m, yerr=s, color=color, linewidth=1.1, capsize=1.8, capthick=1.1, zorder=4
-            )
-            summary.setdefault(level, {}).update({"n": int(vals.size), "mean": m, "sd": s})
-        # Every animal is drawn, and every animal is drawn the SAME. Values
-        # outside the Tukey fences used to be marked with a cross; they are
-        # not, because a glyph that singles out a point invites the reader to
-        # discount it, and nothing here is ever discounted. The screen still
-        # runs and its output is in the figure's source data.
-        if marker_by and marker_by in df.columns:
-            sub = df[df[group] == level]
-            for shape_level, chunk in sub.groupby(marker_by, observed=True):
-                v = chunk[value].dropna().to_numpy(dtype=float)
-                if not v.size:
-                    continue
-                x = i + rng.uniform(-jitter, jitter, v.size)
-                ax.scatter(
-                    x,
-                    v,
-                    s=7.0,
-                    marker=MARKERS.get(shape_level, "o"),
-                    facecolor="white",
-                    edgecolor=color,
-                    linewidth=0.8,
-                    zorder=5,
-                    clip_on=False,
-                )
-        else:
-            x = i + rng.uniform(-jitter, jitter, vals.size)
-            ax.scatter(
-                x,
-                vals,
-                s=7.0,
-                marker="o",
-                facecolor="white",
-                edgecolor=color,
-                linewidth=0.8,
-                zorder=5,
-                clip_on=False,
-            )
-    ax.set_xticks(range(len(order)))
-    labels = (
-        [f"{lv}\nn = {summary.get(lv, {}).get('n', 0)}" for lv in order] if show_n else list(order)
-    )
-    ax.set_xticklabels(labels)
-    ax.set_xlim(-0.6, len(order) - 0.4)
-    tidy(ax)
-    return summary
-
-
-def paired_slopes(
-    ax,
-    pairs: pd.DataFrame,
-    *,
-    left: str,
-    right: str,
-    color_by: str | None = None,
-    colors: Mapping | None = None,
-    marker_by: str | None = None,
-    outlier_col: str = "is_outlier",
-    labels: tuple[str, str] = ("Vehicle", "Treated"),
-    show_median: bool = True,
-    default_color: str = "#A81D25",
-) -> None:
-    """One line per animal between its two eyes, with the medians as bars.
-
-    The line is the datum. A bar chart of the two columns would hide which
-    animal went which way, and at five or six pairs that is the whole result.
-    Every pair is drawn the same: no pair is singled out as an outlier,
-    because none is treated as one.
-    """
-    colors = colors or {}
-    for _, row in pairs.iterrows():
-        colour = colors.get(row[color_by], default_color) if color_by else default_color
-        ax.plot([0, 1], [row[left], row[right]], color=colour, linewidth=1.0, alpha=0.95, zorder=3)
-        marker = MARKERS.get(row[marker_by], "o") if marker_by else "o"
-        ax.scatter(
-            [0, 1],
-            [row[left], row[right]],
-            s=11,
-            marker=marker,
-            facecolor="white",
-            edgecolor=colour,
-            linewidth=0.9,
-            zorder=5,
-            clip_on=False,
-        )
-    for x, column in ((0, left), (1, right)):
-        values = pairs[column].dropna().to_numpy(dtype=float)
-        if values.size and show_median:
-            ax.plot(
-                [x - 0.17, x + 0.17],
-                [np.median(values)] * 2,
-                color=COLORS["ink"],
-                linewidth=1.8,
-                solid_capstyle="butt",
-                zorder=6,
-            )
-    ax.set_xticks([0, 1])
-    ax.set_xticklabels(list(labels))
-    ax.set_xlim(-0.35, 1.35)
-    tidy(ax)
-
-
-def bracket(
-    ax,
-    i: int,
-    j: int,
-    y: float,
-    text: str,
-    *,
-    height: float = 0.03,
-    color: str = "#17202A",
-    fontsize: float = 5.1,
-) -> None:
-    """A significance bracket that states the number, never only a glyph."""
-    lo, hi = ax.get_ylim()
-    span = hi - lo
-    h = height * span
-    ax.plot([i, i, j, j], [y, y + h, y + h, y], color=color, linewidth=0.8, clip_on=False, zorder=6)
-    ax.text(
-        (i + j) / 2,
-        y + h * 1.05,
-        text,
-        ha="center",
-        va="bottom",
-        fontsize=fontsize,
-        color=color,
-        fontweight="semibold",
-        clip_on=False,
-        zorder=6,
-    )
-
-
-def trajectory(
-    ax,
-    long: pd.DataFrame,
-    x: str,
-    y: str,
-    group: str,
-    order: Sequence[str],
-    *,
-    colors: Mapping | None = None,
-    unit: str = "animal_id",
-    band: str = "sd",
-    thin_alpha: float = 0.38,
-    bin_width: float | None = None,
-) -> None:
-    """Individual traces under a group mean with an SD or SEM band.
-
-    The thin lines are the individual animals. Drawing them is not decoration:
-    with n of 4 to 16 per cell the reader has to be able to see how much of the
-    band is one animal.
-
-    `bin_width` groups the x axis before averaging. Animals in this study were
-    weighed on their own schedule, so at any single exact age only a handful
-    contribute; averaging on the raw axis makes the group line jump between
-    subsets of animals rather than tracking growth. Binning averages within
-    each animal first, then across animals, so the band is always between
-    animals.
-    """
-    colors = colors or COLORS
-    for level in order:
-        sub = long[long[group] == level]
-        if sub.empty:
-            continue
-        color = colors.get(level, "#7F8C8D")
-        for _, trace in sub.groupby(unit, observed=True):
-            trace = trace.sort_values(x)
-            ax.plot(trace[x], trace[y], color=color, linewidth=0.5, alpha=thin_alpha, zorder=2)
-        if bin_width:
-            sub = sub.assign(_bin=(sub[x] // bin_width) * bin_width + bin_width / 2)
-            sub = (
-                sub.groupby([unit, "_bin"], observed=True)[y]
-                .mean()
-                .reset_index()
-                .rename(columns={"_bin": x})
-            )
-        agg = sub.groupby(x)[y].agg(["mean", "std", "count"]).reset_index()
-        agg = agg[agg["count"] >= 2]
-        agg["sem"] = agg["std"] / np.sqrt(agg["count"].clip(lower=1))
-        spread = agg["std"] if band == "sd" else agg["sem"]
-        ax.plot(agg[x], agg["mean"], color=color, linewidth=1.7, zorder=4, label=level)
-        ax.fill_between(
-            agg[x],
-            agg["mean"] - spread,
-            agg["mean"] + spread,
-            color=color,
-            alpha=0.20,
-            linewidth=0,
-            zorder=3,
-        )
-    tidy(ax)
 
 
 def scale_bar(ax, um_per_px: float, length_um: float = 100.0, **_ignored) -> None:

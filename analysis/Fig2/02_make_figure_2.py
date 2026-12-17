@@ -29,7 +29,6 @@ import numpy as np
 import pandas as pd
 from scipy import ndimage
 from matplotlib.colors import LinearSegmentedColormap
-from matplotlib.lines import Line2D
 from matplotlib.ticker import MaxNLocator
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "scripts" / "shared"))
@@ -41,18 +40,8 @@ DIR = pc.figure_dir(FIG)
 SRC = DIR / "source_data"
 RAW = DIR / "representatives"
 STEM = "Figure_2"
-WIDTH_MM = 240.0
-HEIGHT_MM = 225.0
-INK = "#17202A"  # every label is black; colour is kept for the data
-#: Larger type than the paper default: this figure is printed wide.
-STYLE = {
-    "font.size": 8.6,
-    "axes.titlesize": 9.8,
-    "axes.labelsize": 8.8,
-    "xtick.labelsize": 7.8,
-    "ytick.labelsize": 7.8,
-}
-STAGES = ["CONTROL", "DM1", "DM"]
+INK = "black"
+STAGES = pc.STAGE_ORDER
 TILE_UM = (180.0, 215.0)  # width, height of a micrograph tile
 # (channel in the section file, column title, colour, antibody panel)
 CHANNELS = [
@@ -81,7 +70,9 @@ SPANISH = {
     "share of signal": "fracción de la señal",
     "share of signal, %": "fracción de la señal, %",
     "depth, vitreous → sclera": "profundidad, vítreo → esclera",
-    "one animal": "un animal",
+    "One mouse": "Un ratón",
+    "Group mean": "Media del grupo",
+    "Signal (%)": "Señal (%)",
     "group mean": "media del grupo",
     "GCL–ONL thickness": "Grosor GCL–ONL",
     "thickness, µm": "grosor, µm",
@@ -90,7 +81,6 @@ SPANISH = {
 
 def style() -> None:
     pc.use_paper_style()
-    pc.plt.rcParams.update(STYLE)
 
 
 def es(text: str, spanish: bool) -> str:
@@ -273,7 +263,7 @@ def micrographs(fig, spec, D: dict, spanish: bool) -> list:
                             y,
                             layer,
                             color=INK,
-                            fontsize=7.0,
+                            fontsize=5.6,
                             ha="left",
                             va="center",
                             clip_on=False,
@@ -286,16 +276,14 @@ def micrographs(fig, spec, D: dict, spanish: bool) -> list:
                     rotation=90,
                     ha="right",
                     va="center",
-                    fontsize=8.6,
+                    fontsize=6.6,
                     fontweight="bold",
                     color=INK,
                 )
             if i == 0:
-                ax.set_title(
-                    es(label, spanish), fontsize=8.8, color=INK, pad=3.0, fontweight="bold"
-                )
+                ax.set_title(es(label, spanish), fontsize=7.1, color=INK, pad=3.0)
             pc.scale_bar(ax, t["um"], 50.0)
-            ax.texts[-1].set_fontsize(6.8)
+            ax.texts[-1].set_fontsize(5.2)
             ax.set_axis_off()
             axes.append(ax)
     return axes
@@ -313,81 +301,24 @@ def thickness_row(
 
 
 def thickness_panel(ax, D: dict, spanish: bool) -> None:
-    """Total retinal thickness of every animal, Control against DM1 against DM2.
-
-    The bar is the group mean with its SD; the dots are the animals and every
-    dot is named. At two animals a group mean is a statement about two numbers,
-    and the reader has to be able to see which two: the DM1 mean here sits
-    between two animals 75 µm apart, which a bar alone would hide. The two dots
-    of a stage label outwards, left dot to the left, so that stages whose
-    animals nearly coincide (DM2) do not stack their names on one another.
-    """
-    vals = D["section_values"]
-    vals = vals[vals["endpoint"] == "retinal_thickness_um"]
-    top = float(vals["value"].max())
+    vals = D["section_values"].query("endpoint=='retinal_thickness_um'")
     for i, stage in enumerate(STAGES):
-        sub = vals[vals["stage"] == stage].sort_values("animal_id")
-        v = sub["value"].to_numpy(float)
-        colour = pc.STAGE_COLORS[stage]
-        mean = float(v.mean())
-        sd = float(v.std(ddof=1)) if v.size > 1 else 0.0
-        ax.bar(
-            i, mean, width=0.62, color=colour, alpha=0.30, edgecolor=colour, linewidth=1.1, zorder=2
-        )
-        ax.errorbar(
-            i, mean, yerr=sd, color=colour, linewidth=1.1, capsize=2.0, capthick=1.1, zorder=4
-        )
-        xs = (i + np.linspace(-0.19, 0.19, v.size)) if v.size > 1 else np.array([float(i)])
-        ax.scatter(
-            xs,
-            v,
-            s=12,
-            marker="o",
-            facecolor="white",
-            edgecolor=colour,
-            linewidth=0.9,
-            zorder=5,
-            clip_on=False,
-        )
-        # Names read outwards, the left dot's to its left: a name written
-        # inwards would be struck through by the SD bar standing at the centre
-        # of its own group, and two names written the same way would collide
-        # wherever a stage's animals nearly coincide, as DM2's do.
-        for j, (x, y, name) in enumerate(zip(xs, v, sub["animal_id"])):
-            right = j >= v.size / 2
+        sub = vals[vals.stage == stage].sort_values("animal_id")
+        pc.dot_summary(ax, i, sub.value, stage, minimum=2, size=14, width=0.47)
+        for j, row in enumerate(sub.sort_values("value").itertuples()):
             ax.annotate(
-                name,
-                (x, y),
+                row.animal_id,
+                (i + (-0.19 if j == 0 else 0.19), row.value),
+                xytext=((-4 if j == 0 else 4) if stage != "DM" else 0, -4 if j == 0 else 4),
                 textcoords="offset points",
-                xytext=(4.5 if right else -4.5, 0),
-                fontsize=5.6,
-                color=INK,
-                ha="left" if right else "right",
-                va="center",
-                zorder=6,
-                annotation_clip=False,
+                ha="center",
+                va="top" if j == 0 else "bottom",
+                fontsize=5.3,
             )
-    ax.set_xticks(range(len(STAGES)))
-    ax.set_xticklabels([pc.STAGE_TICKS[s] for s in STAGES], fontsize=7.4, color=INK)
-    ax.tick_params(axis="x", length=0, pad=1.5)
-    # A little extra room on the left for the first stage's outward name.
-    ax.set_xlim(-0.74, len(STAGES) - 0.40)
-    ax.set_ylim(0, top * 1.16)
-    ax.yaxis.set_major_locator(MaxNLocator(5, steps=[1, 2, 5, 10]))
-    ax.set_ylabel(es("thickness, µm", spanish))
-    r = thickness_row(D)
-    lead = "Kruskal–Wallis p = "
-    note = stage_note_counts(vals) + "\n" + f"{lead}{r.p:.2f} (min {r.min_attainable_p:.2f})"
-    pc.titled(ax, es(THICKNESS[1], spanish), note, size=6.3, base_pad=11.0, line_pad=8.6)
-    pc.tidy(ax)
-
-
-def stage_note_counts(frame: pd.DataFrame) -> str:
-    n = frame.groupby("stage")["animal_id"].nunique()
-    return "n = " + " · ".join(f"{pc.STAGE_TICKS[s]} {int(n.get(s, 0))}" for s in STAGES)
-
-
-# --- profiles ----------------------------------------------------------------
+    ax.set_xticks(range(len(STAGES)), [pc.STAGE_TICKS[s] for s in STAGES], fontsize=5.6)
+    ax.set(xlim=(-0.79, 2.82), ylim=(60, 203), yticks=[60, 100, 140, 180], ylabel="µm")
+    pc.heading(ax, es("GCL–ONL thickness", spanish), pc.p_label(thickness_row(D).p))
+    ax.title.set_fontsize(6.45)
 
 
 def stat_row(D: dict, endpoint: str, layer: str = "") -> pd.Series:
@@ -402,132 +333,51 @@ def signed(v: float) -> str:
 def profile_panel(ax, D: dict, marker: str, title: str, ylabel: str, spanish: bool) -> None:
     p = D["profiles"][D["profiles"]["marker"] == marker].copy()
     p["x"] = p["layer"].map(LAYER_SPAN) + p["laminar_position"] % 1.0
-    for i, layer in enumerate(pc.RETINAL_LAYERS):
-        if i % 2 == 0:
-            ax.axvspan(i, i + 1, color="#F2F3F4", zorder=0, lw=0)
+    for i in range(1, len(pc.RETINAL_LAYERS)):
+        ax.axvline(i, color="#adb6c1", lw=0.37, ls=":", zorder=0)
     for stage in STAGES:
         colour = pc.STAGE_COLORS[stage]
         sub = p[p["stage"] == stage]
         for _, a in sub.groupby("animal_id"):
             a = a.sort_values("x")
-            ax.plot(a["x"], 100 * a["share"], color=colour, lw=0.4, alpha=0.45)
+            ax.plot(a["x"], 100 * a["share"], color=colour, lw=0.4, alpha=0.58)
         m = 100 * sub.groupby("x")["share"].mean()
-        ax.plot(m.index, m.values, color=colour, lw=1.2)
+        ax.plot(m.index, m.values, color=colour, lw=1.05)
     ax.set_xlim(0, len(pc.RETINAL_LAYERS))
     ax.set_ylim(0, 100 * p["share"].max() * 1.08)
     # Percent ticks are short enough to sit in the gap between image columns.
     ax.yaxis.set_major_locator(MaxNLocator(5, steps=[1, 2, 5, 10]))
     ax.set_xticks([i + 0.5 for i in range(len(pc.RETINAL_LAYERS))])
-    ax.set_xticklabels(pc.RETINAL_LAYERS, fontsize=7.4, color=INK)
+    ax.set_xticklabels(pc.RETINAL_LAYERS, fontsize=5.1, color=INK)
     ax.tick_params(axis="x", length=0, pad=1.5)
-    ax.set_xlabel(es("depth, vitreous → sclera", spanish))
-    ax.set_ylabel(es(ylabel, spanish))
-    lead = "fuera de la GCL: " if spanish else "beyond GCL: "
-    r = stat_row(D, f"{marker}_share_beyond_gcl")
-    note = f"{lead}{signed(r.percent_diabetic_vs_control)}\np = {r.p:.2f} (min {r.min_attainable_p:.2f})"
-    pc.titled(
-        ax,
-        es(title, spanish),
-        stage_note_counts(p) + "\n" + note,
-        size=6.3,
-        base_pad=11.0,
-        line_pad=8.6,
-    )
-    pc.tidy(ax)
-
-
-def key(fig, spanish: bool, at: tuple) -> None:
-    """One horizontal key along the foot of the figure.
-
-    It used to stand in the empty slot under the DAPI column; the thickness
-    panel now occupies that slot, so the key runs across the bottom, where it
-    needs no column of its own and serves every panel below the micrographs.
-    """
-    grey = "#5D6D7E"
-    handles = [
-        Line2D([], [], color=pc.STAGE_COLORS[s], lw=1.6, label=pc.STAGE_TICKS[s]) for s in STAGES
-    ]
-    handles += [
-        Line2D([], [], color=grey, lw=0.4, alpha=0.6, label=es("one animal", spanish)),
-        Line2D([], [], color=grey, lw=1.6, label=es("group mean", spanish)),
-    ]
-    fig.legend(
-        handles=handles,
-        loc="lower center",
-        ncol=len(handles),
-        fontsize=7.8,
-        frameon=False,
-        bbox_to_anchor=at,
-        borderaxespad=0.0,
-        handletextpad=0.5,
-        columnspacing=1.8,
-        handlelength=1.6,
+    if ylabel:
+        ax.set_ylabel(es(ylabel, spanish))
+    sizes = p.groupby("stage").animal_id.nunique()
+    pc.heading(
+        ax, es(title, spanish), "n = " + ", ".join(str(sizes.get(stage, 0)) for stage in STAGES)
     )
 
 
 def builders(D: dict, spanish: bool = False) -> dict:
     out = {
-        letter: (
-            lambda ax, m=marker, t=title: profile_panel(ax, D, m, t, "share of signal, %", spanish)
-        )
+        letter: (lambda ax, m=marker, t=title: profile_panel(ax, D, m, t, "Signal (%)", spanish))
         for letter, marker, title in PROFILES
     }
     out[THICKNESS[0]] = lambda ax: thickness_panel(ax, D, spanish)
     return dict(sorted(out.items()))
 
 
-def align_profiles(fig, image_axes: list, axes: dict, spanish: bool) -> None:
-    """Put each bottom panel under the image column it is measured from:
-    thickness under DAPI, which carries the layer map, and each profile under
-    its own marker."""
-    fig.canvas.draw()
-    bottom_row = image_axes[-len(CHANNELS) :]
-    letters = list(axes)
-    for i, letter in enumerate(letters):
-        ax = axes[letter]
-        img = bottom_row[i].get_position()
-        box = ax.get_position()
-        ax.set_position([img.x0, box.y0, img.width, box.height])
-        ax.set_xlabel("")
-        # Thickness keeps its own y label; the four profiles share one.
-        if i > 1:
-            ax.set_ylabel("")
-    # One depth label for the profiles: four copies would run into each other,
-    # and it does not describe the thickness panel's x axis.
-    fig.canvas.draw()
-    row = [axes[letter] for letter, *_ in PROFILES]
-    low = min(a.xaxis.get_tightbbox().y0 for a in axes.values()) / fig.bbox.height
-    fig.text(
-        (row[0].get_position().x0 + row[-1].get_position().x1) / 2,
-        low - 0.004,
-        es("depth, vitreous → sclera", spanish),
-        ha="center",
-        va="top",
-        fontsize=STYLE["axes.labelsize"],
-        color=INK,
-    )
-    key(fig, spanish, at=(0.5, 0.002))
-
-
 def build(D: dict, spanish: bool = False):
     style()
-    fig = pc.plt.figure(figsize=(WIDTH_MM * pc.MM, HEIGHT_MM * pc.MM))
-    outer = fig.add_gridspec(2, 1, height_ratios=[2.75, 1.0], hspace=0.24)
-    image_axes = micrographs(fig, outer[0], D, spanish)
-    order = [THICKNESS[0]] + [letter for letter, *_ in PROFILES]
-    bottom = outer[1].subgridspec(1, len(order), wspace=0.32)
-    b = builders(D, spanish)
-    axes = {}
-    for i, letter in enumerate(order):
-        axes[letter] = fig.add_subplot(bottom[i])
-        b[letter](axes[letter])
-    fig.subplots_adjust(left=0.06, right=0.972, top=0.965, bottom=0.075)
-    align_profiles(fig, image_axes, axes, spanish)
-    pc.panel_label(image_axes[0], "A", dx=-0.3, dy=1.08)
-    for letter, ax in axes.items():
-        pc.panel_label(ax, letter, dx=-0.24, dy=1.32)
-    for t in fig.findobj(lambda a: getattr(a, "get_gid", lambda: None)() == "panel_letter"):
-        t.set_fontsize(11.5)
+    fig = pc.sheet(163)
+    spec = fig.add_gridspec(1, 1, left=0.058, right=0.986, top=1 - 7 / 163, bottom=1 - 115 / 163)
+    images = micrographs(fig, spec[0], D, spanish)
+    pc.panel_label(images[0], "A", dx=-0.28, dy=1.014)
+    pc.plot_key(pc.add_axes_mm(fig, 8, 116, 157, 6), sexes=False, profiles=True)
+    for i, (letter, draw) in enumerate(builders(D, spanish).items()):
+        ax = pc.add_axes_mm(fig, 10.8 + 33.4 * i, 132, 23.6, 24)
+        draw(ax)
+        pc.panel_label(ax, letter, dx=-0.35, dy=1.112)
     return fig
 
 
@@ -552,7 +402,7 @@ def legend_text(D: dict, spanish: bool = False) -> str:
             "GLUT8 procede de otro corte del mismo ojo. El vítreo está arriba. Se aplica una escala de intensidad por columna. Barras de 50 µm.\n"
             f"(B) Espesor desde la capa de células ganglionares (GCL) hasta el borde externo de la capa nuclear externa (ONL). "
             f"Cada punto representa un animal. Media ± DE en µm ({values}). Kruskal–Wallis exacta, p = {thick.p:.3f}, mínimo {thick.min_attainable_p:.3f}.\n"
-            "(C–F) Cada capa tiene diez intervalos. Se normalizó el perfil de cada corte antes de promediar por animal. Las líneas finas representan animales y las gruesas, medias de grupo. "
+            "(C–F) Cada capa tiene diez intervalos. Se normalizó el perfil de cada corte antes de promediar por animal. Las líneas finas representan animales y las gruesas, medias de grupo. Los tamaños siguen el orden de la clave (control, DM2, DM1). "
             "Las diferencias relativas comparan la fracción fuera de la GCL en DM1 y DM2 agrupados frente a control. La localización de GFAP no identifica el tipo celular. "
             "El corte GLUT8 de 2A1 se obtuvo con otra potencia de láser. Se omitió de A y se conservó en los perfiles. "
             "El mapa GLUT1 de 4A3 estaba incompleto y se excluyó el corte GLUT8 de 5B2.\n"
@@ -565,9 +415,9 @@ def legend_text(D: dict, spanish: bool = False) -> str:
         f"(A) Saline-treated left eyes ({rep}). DAPI with layer boundaries, GFAP, Na⁺/K⁺-ATPase and GLUT1 come from one section per eye. "
         "GLUT8 comes from a second section. The vitreous is at the top. Each column uses one display range. Scale bars represent 50 µm.\n"
         f"(B) Thickness from the ganglion cell layer (GCL) to the outer edge of the outer nuclear layer (ONL). "
-        f"Each point represents one mouse. Mean ± SD in µm ({values}). Exact Kruskal–Wallis p = {thick.p:.3f}, minimum {thick.min_attainable_p:.3f}.\n"
-        "(C–F) Each layer spans ten bins. We normalised each section’s profile before averaging within animal. Thin lines show mice and thick lines show group means. "
-        "Percentages compare the fraction outside the GCL in pooled DM1 and DM2 mice with controls. GFAP location alone cannot identify the cell type. "
+        f"Each point represents one mouse. Black lines show the mean ± SD in µm ({values}). Exact Kruskal–Wallis p = {thick.p:.3f}, minimum {thick.min_attainable_p:.3f}.\n"
+        "(C–F) Each layer spans ten bins. We normalised each section’s profile before averaging within animal. Thin lines show mice and thick lines show group means. Counts follow the colour key (control, DM2, DM1). "
+        "Relative differences below compare the fraction outside the GCL in pooled DM1 and DM2 mice with controls. GFAP location alone cannot identify the cell type. "
         "The GLUT8 section from 2A1 had a different laser setting and contributed to profiles but was omitted from A. "
         "The 4A3 GLUT1 map was incomplete and the reviewer excluded the 5B2 GLUT8 section.\n"
         "Exact two-sided Mann–Whitney tests. Counts give controls followed by pooled DM1 and DM2 mice. Holm adjustment includes DAPI. These comparisons are descriptive.\n"
@@ -597,11 +447,11 @@ def main() -> int:
         if spanish:
             sp.translate_figure(fig, extra=SPANISH, decimals=True)
         pc.clear_panel_labels(fig)
-        written += pc.save_figure(fig, DIR / (f"{STEM}_spanish" if spanish else STEM))
+        written += pc.save_figure(fig, DIR / (f"{STEM}_spanish" if spanish else STEM), master=True)
         pc.plt.close(fig)
     style()
     written += pc.render_panels(
-        panel_builders(D), DIR / "panels", STEM, size_mm=(70.0, 58.0), sizes={"A": (225.0, 150.0)}
+        panel_builders(D), DIR / "panels", STEM, size_mm=(56.0, 44.0), sizes={"A": (170.0, 126.0)}
     )
     pc.ensure(DIR / "legends")
     for spanish in (False, True):
