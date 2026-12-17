@@ -62,6 +62,38 @@ class ReleaseTests(unittest.TestCase):
                 with self.assertRaises(ValueError):
                     rt.check_members(z, {"entries": 1, "unpacked_bytes": 1})
 
+    def test_current_renderers_on_raw_and_repeat_builds(self):
+        with tempfile.TemporaryDirectory() as d:
+            work = Path(d) / "work"
+            archive = Path(d) / "retina_analysis.zip"
+            original = b"archived"
+            metadata = {
+                "entries": len(rt.RENDERERS) + 1,
+                "unpacked_bytes": (len(rt.RENDERERS) + 1) * len(original),
+            }
+            with ZipFile(archive, "w") as z:
+                for name in rt.RENDERERS:
+                    z.writestr(name, original)
+                z.writestr("Paper/Fig1/01_analyze_model.py", original)
+            for _ in range(2):
+                rt.unpack(archive, metadata, work)
+                for name in rt.RENDERERS:
+                    rel = Path(name).relative_to("Paper")
+                    self.assertEqual(
+                        (work / rel).read_bytes(), (reproduce.ANALYSIS / rel).read_bytes()
+                    )
+                self.assertEqual((work / "Fig1/01_analyze_model.py").read_bytes(), original)
+            script = work / "Fig1/02_make_figure_1.py"
+            script.write_bytes(original)
+            rt.unpack(archive, metadata, work)
+            self.assertEqual(
+                script.read_bytes(), (reproduce.ANALYSIS / "Fig1" / script.name).read_bytes()
+            )
+            script.write_bytes(b"unrelated local work")
+            with self.assertRaises(ValueError):
+                rt.unpack(archive, metadata, work)
+            self.assertEqual(script.read_bytes(), b"unrelated local work")
+
     def test_download_restarts_or_resumes(self):
         target = b"abcdefghijk"
         metadata = {"bytes": len(target), "sha256": hashlib.sha256(target).hexdigest()}

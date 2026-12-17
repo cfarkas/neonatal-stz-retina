@@ -373,9 +373,9 @@ def build(D: dict, spanish: bool = False):
     spec = fig.add_gridspec(1, 1, left=0.058, right=0.986, top=1 - 7 / 163, bottom=1 - 115 / 163)
     images = micrographs(fig, spec[0], D, spanish)
     pc.panel_label(images[0], "A", dx=-0.28, dy=1.014)
-    pc.plot_key(pc.add_axes_mm(fig, 8, 116, 157, 6), sexes=False, profiles=True)
+    pc.plot_key(pc.add_axes_mm(fig, 3, 156, 164, 6), sexes=False, profiles=True)
     for i, (letter, draw) in enumerate(builders(D, spanish).items()):
-        ax = pc.add_axes_mm(fig, 10.8 + 33.4 * i, 132, 23.6, 24)
+        ax = pc.add_axes_mm(fig, 10.8 + 33.4 * i, 125, 23.6, 24)
         draw(ax)
         pc.panel_label(ax, letter, dx=-0.35, dy=1.112)
     return fig

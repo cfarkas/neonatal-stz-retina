@@ -12,10 +12,13 @@ Add `--prepare-only` to install the environment and check the inputs before
 running the analyses. Add `--check-only` for a local check without installing
 or downloading. The two options are mutually exclusive.
 
-The measurement workflow uses the Git copy of the scripts. The full run
-uses the frozen scripts in the release, checking them against the Git copy.
-Both use the saved human decisions. The original layer drawing task is
-outside the automated build.
+Both workflows use this repository’s three stage 02 plotting scripts.
+The [Zenodo archive](https://doi.org/10.5281/zenodo.25198163) preserves the
+first layout. After validating the download, the raw workflow installs
+the current plotting scripts for the illustrated Figure 1A and the shared
+legends below the plots. It verifies the deposited measurement and statistical
+scripts against the Git copy and stops if they differ. Both builds reuse the
+saved human annotations.
 
 ## Download and verify
 

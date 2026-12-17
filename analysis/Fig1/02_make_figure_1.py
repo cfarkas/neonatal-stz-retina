@@ -39,7 +39,7 @@ STZ_DAY = 2
 EYELID_OPENING_DAY = 13
 WEANING_DAY = 21
 END_DAY = 120
-#: The slide also draws a high-fat diet for every animal from day 90. The
+#: The slide depicts a uniform diet switch at day 90. The
 #: intake record puts it in some cages only, from day 102, and on 2026-10-27
 #: the investigator confirmed that only those cages received it, so the diet
 #: is drawn from the record (high_fat_cages) rather than from the slide.
@@ -51,7 +51,7 @@ PROTOCOL_ROWS = [
     ("IPGTT", (30, 80, 120)),
     ("Fundus", (33, 45, 83, 120)),
     ("Visual acuity", (120,)),
-    ("Eyes and blood", (END_DAY,)),
+    ("Eyes and\nblood", (END_DAY,)),
 ]
 
 
@@ -75,7 +75,7 @@ def load():
     }
     D["induction"] = D["induction"][D["induction"]["cohort"] == INDUCTION_COHORT]
     drawn = set(D["cohort"].loc[pc.as_bool(D["cohort"]["in_figure_1"]), "animal_id"])
-    # Panel I alone also counts the two STZ animals excluded as failed inductions.
+    # Panels A and I count the two exposed mice below the threshold.
     D["induction_animals"] = D["animals"][
         D["animals"]["animal_id"].isin(drawn | pc.INDUCTION_FAILURES)
     ]
@@ -102,25 +102,21 @@ def high_fat_cages(D) -> pd.DataFrame:
 
 
 TRANSLATIONS = {
-    "Study groups": "Grupos del estudio",
-    "Planned assessments": "Evaluaciones previstas",
+    "Daily eye drops from eye opening (days 12–14)": "Gotas diarias desde la apertura ocular (días 12–14)",
+    "STZ i.p.": "STZ i.p.",
+    "Day ": "Día ",
+    "Eyes and\nblood": "Ojos y\nsangre",
+    "Lactation": "Lactancia",
     "Postnatal day": "Día posnatal",
-    "Day 2": "Día 2",
-    "Days 12–14": "Días 12–14",
-    "Day 21": "Día 21",
-    "STZ exposure": "Exposición a STZ",
+    "Weaning (day 21)": "Destete (día 21)",
     "No injection": "Sin inyección",
-    "Eye drops from eye opening": "Gotas desde la apertura ocular",
     "Left eye, saline": "Ojo izquierdo, solución salina",
     "Right eye, test solution": "Ojo derecho, solución en estudio",
-    "Diet and eye drops": "Dieta y gotas oftálmicas",
-    "Weaning": "Destete",
     "High-fat diet": "Dieta alta en grasa",
     "Days": "Días",
     "Body mass": "Peso corporal",
     "Fundus": "Fondo de ojo",
     "Visual acuity": "Agudeza visual",
-    "Eyes and blood": "Ojos y sangre",
     "Age (days)": "Edad (días)",
     "Mass (g)": "Peso (g)",
     "Total weight gain": "Ganancia de peso",
@@ -150,6 +146,309 @@ TRANSLATIONS = {
 }
 
 
+def draw_protocol(ax, data):
+    """Study design in millimetres. Event positions share one linear age scale."""
+    from matplotlib.patches import Ellipse, PathPatch, Rectangle
+    from matplotlib.path import Path as Curve
+    from matplotlib.transforms import Affine2D
+
+    ax.set(xlim=(0, 161), ylim=(37, 0))
+    ax.set_aspect("equal", adjustable="box")
+    ax.set_axis_off()
+    ink, teal = "#19252e", "#167987"
+    line_color = "#475461"
+
+    def text(x, y, label, *, size=6.05, align="center", bold=False, color="black"):
+        ax.text(
+            x,
+            y,
+            label,
+            fontsize=size,
+            va="center",
+            ha=align,
+            color=color,
+            weight="bold" if bold else "normal",
+            linespacing=1.12,
+        )
+
+    def line(x, y, color=ink, lw=0.55, transform=None):
+        ax.plot(
+            x,
+            y,
+            color=color,
+            lw=lw,
+            solid_capstyle="round",
+            solid_joinstyle="round",
+            transform=transform or ax.transData,
+            zorder=1,
+        )
+
+    def oval(x, y, w, h, fill, edge="none", lw=0.32, angle=0):
+        ax.add_patch(Ellipse((x, y), w, h, angle=angle, fc=fill, ec=edge, lw=lw))
+
+    def rect(x, y, w, h, fill, edge="none", lw=0.32, transform=None):
+        ax.add_patch(
+            Rectangle((x, y), w, h, fc=fill, ec=edge, lw=lw, transform=transform or ax.transData)
+        )
+
+    def path(start, *segments, fill="none", edge="none", lw=0.4):
+        # A pair is a straight segment. Six coordinates are a cubic Bezier.
+        points, codes = [start], [Curve.MOVETO]
+        for seg in segments:
+            points.extend(zip(seg[::2], seg[1::2]))
+            codes.extend([Curve.LINETO] if len(seg) == 2 else [Curve.CURVE4] * 3)
+        ax.add_patch(
+            PathPatch(
+                Curve(points, codes),
+                facecolor=fill,
+                edgecolor=edge,
+                lw=lw,
+                capstyle="round",
+                joinstyle="round",
+            )
+        )
+
+    def mouse():
+        """Black coat, pale ear pinna, tapering tail and whiskers."""
+        skin = "#cb8879"
+        path(
+            (9, 11.3),
+            (5, 10.4, 1, 11.4, 1.05, 13.8),
+            (0.98, 16.1, 5, 16.9, 6.8, 16.1),
+            (4.2, 16.5, 1.5, 15.6, 1.55, 13.8),
+            (1.7, 11.9, 5.7, 11.2, 8.8, 12.1),
+            fill=skin,
+        )
+        oval(12.6, 14.2, 3, 0.62, "#ac7469", angle=9)
+        oval(18.3, 14.1, 2.1, 0.58, "#ad776e", angle=12)
+        oval(17.85, 7.1, 2.52, 3.28, "#45464d", ink, angle=32)
+        oval(17.98, 7.2, 1.58, 2.24, "#ae7f7a", angle=30)
+        path(
+            (7.15, 12.65),
+            (5.62, 10.4, 7.2, 6.55, 10.9, 6.1),
+            (13.9, 5.7, 15.3, 7, 17.3, 7.58),
+            (18.97, 7.22, 19.6, 8.15, 20.4, 9.2),
+            (21.1, 9.94, 22.04, 10.36, 22.29, 11.0),
+            (22, 12.42, 19.32, 12.85, 17.75, 12.55),
+            (17.41, 12.7, 17.6, 13.78, 17.3, 14.18),
+            (16.3, 14.5, 15.88, 14.1, 15.52, 13.44),
+            (13.2, 13.9, 9.21, 14.95, 7.15, 12.65),
+            fill="#35383e",
+            edge="#1d2225",
+            lw=0.45,
+        )
+        path(
+            (7.1, 10.45),
+            (7.7, 6.6, 11.6, 5.52, 15.1, 7.2),
+            (11.25, 6.7, 9.9, 7.4, 7.1, 10.45),
+            fill="#5a6065",
+        )
+        path(
+            (8.75, 9.78),
+            (10.2, 7.78, 14.34, 9.91, 12.2, 13.85),
+            (10.94, 14.44, 8.05, 14.24, 8.03, 11.65),
+            fill="#41464c",
+            edge="#212527",
+            lw=0.34,
+        )
+        path(
+            (12.1, 13.25),
+            (13.4, 13.54, 15.41, 13.09, 16.82, 12.64),
+            (16.39, 13.27, 16.88, 13.68, 17.1, 14.1),
+            (16.16, 14.46, 15.8, 14.06, 15.44, 13.56),
+            (14.42, 13.96, 12.43, 14.14, 11.74, 14.06),
+            fill="#25292d",
+        )
+        for x, y, scale in [(11.3, 14.14, 1.1), (17.0, 14.32, 0.78)]:
+            oval(x, y, 2.5 * scale, 0.62, skin, angle=10)
+            for j in range(3):
+                line(
+                    [x + 0.77 * scale, x + (1.4 + 0.18 * j) * scale],
+                    [y + 0.05, y - 0.03 + 0.25 * j],
+                    skin,
+                    0.44,
+                )
+        oval(15.61, 7.5, 3.45, 4.06, "#44484e", "#171e21", angle=-29)
+        oval(15.58, 7.44, 2.41, 2.91, "#ca9488", angle=-29)
+        path(
+            (15.4, 8.42),
+            (14.05, 7.19, 15.03, 6.02, 16.2, 7.4),
+            (15.4, 7.16, 15.19, 7.81, 15.4, 8.42),
+            fill="#9b655e",
+        )
+        oval(19, 9.48, 1.18, 1.25, "#0b0c0e", "#83858b", lw=0.2)
+        oval(19.18, 9.26, 0.36, 0.36, "white")
+        oval(22.1, 10.98, 0.78, 0.67, skin, "#683d34", lw=0.18)
+        for y in (10.25, 11.5, 12.8):
+            path((20.5, 11.37), (21.15, 11.2, 22.95, y, 23.67, y), edge="#5c5756", lw=0.23)
+
+    def syringe(x, y):
+        # Local coordinates start at the needle tip.
+        t = Affine2D().rotate_deg(33).translate(x, y) + ax.transData
+        line([0, 0], [0, -3.15], "#4c5960", 0.45, t)
+        rect(-0.45, -3.9, 0.9, 1, "#c9874c", ink, transform=t)
+        rect(-1.05, -9.1, 2.1, 5.3, "#f3f9fb", ink, transform=t)
+        rect(-0.83, -6.9, 1.66, 2.86, "#dc7363", transform=t)
+        rect(-0.38, -11.14, 0.76, 2.04, "#c4d4da", ink, transform=t)
+        rect(-1.02, -11.62, 2.04, 0.55, "#8eabba", ink, transform=t)
+        for ytick in np.arange(-8.4, -4.2, 0.75):
+            line([-0.98, -0.39], [ytick, ytick], ink, 0.27, t)
+        line([-1.54, 1.54], [-9.2, -9.2], ink, 0.7, t)
+
+    def drop(x, y):
+        path(
+            (x, y - 1.67),
+            (x + 0.27, y - 0.78, x + 0.99, y - 0.45, x + 0.99, y + 0.23),
+            (x + 0.99, y + 1.51, x - 0.99, y + 1.51, x - 0.99, y + 0.23),
+            (x - 0.99, y - 0.45, x - 0.27, y - 0.78, x, y - 1.67),
+            fill="#50acbf",
+            edge=teal,
+        )
+        line([x - 0.52, x - 0.37], [y + 0.05, y + 0.48], "white", 0.4)
+
+    def specimens(x, y):
+        # Eye and nerve above a capped blood collection tube.
+        path(
+            (x + 2.0, y - 0.7),
+            (x + 4.5, y - 0.9, x + 4.7, y - 2.8, x + 6.5, y - 3.2),
+            (x + 6.5, y - 2.0),
+            (x + 5.03, y - 1.4, x + 4.5, y + 0.78, x + 2.4, y + 0.6),
+            fill="#d9957a",
+            edge="#9a5744",
+            lw=0.3,
+        )
+        oval(x, y, 8.75, 8.75, "#d7e6ee", line_color)
+        oval(x + 0.15, y - 0.45, 7.9, 7.7, "#f3f7fa")
+        for dy in (-1, 1):
+            path(
+                (x + 3.78, y - 0.05),
+                (x + 2.8, y + dy * 0.51, x + 3.1, y + dy * 2.1, x + 1.17, y + dy * 3.07),
+                edge="#b75554",
+                lw=0.3,
+            )
+        oval(x - 1.73, y, 5.34, 6.9, "#a9d8e6", "#728d9c")
+        oval(x - 1.89, y, 3.93, 5.56, "#367ba3")
+        oval(x - 2.01, y, 2.29, 3.76, "#172535")
+        oval(x - 2.73, y - 1.26, 0.78, 0.98, "white")
+        x += 1
+        y += 6.2
+        path(
+            (x - 1.63, y),
+            (x - 1.63, y + 7.05),
+            (x - 1.63, y + 9.38, x + 1.63, y + 9.38, x + 1.63, y + 7.05),
+            (x + 1.63, y),
+            fill="#eaf4f8",
+            edge=line_color,
+        )
+        path(
+            (x - 1.36, y + 4.18),
+            (x - 0.69, y + 4.49, x + 0.72, y + 4.49, x + 1.36, y + 4.18),
+            (x + 1.36, y + 7.18),
+            (x + 1.36, y + 9.0, x - 1.36, y + 9.0, x - 1.36, y + 7.18),
+            fill="#ba463e",
+        )
+        line([x - 0.81, x - 0.81], [y + 1.3, y + 7.2], "#fff", 0.47)
+        rect(x - 1.98, y, 3.96, 1.66, "#436a92", ink)
+        for dx in np.arange(-1.5, 1.65, 0.62):
+            line([x + dx, x + dx], [y + 0.24, y + 1.33], "#abc8dc", 0.3)
+
+    # Group membership and the two exposed mice outside the comparisons.
+    counts = data["animals"].stage.value_counts()
+    treated = data["induction_animals"].query("group == 'STZ'")
+    high = int(pc.as_bool(treated.confirmed_hyperglycaemic).sum())
+    if high != counts["DM"] + counts["DM1"]:
+        raise ValueError("Exposed group counts no longer support the split in panel A")
+    text(11.4, 2.0, f"C57BL/6 (n = {len(data['induction_animals'])})", size=6.65, bold=True)
+    mouse()
+    text(11.4, 19.2, f"No injection (n = {counts.CONTROL})", color="#26673d", bold=True)
+    text(11.4, 23.1, f"STZ (n = {len(treated)})", bold=True)
+    text(11.4, 26.6, f"{high}/{len(treated)} >250 mg/dL", size=5.95)
+    line([11.4, 11.4], [28.3, 29.45], line_color, 0.42)
+    line([5.1, 5.1, 18.1, 18.1], [30.8, 29.45, 29.45, 30.8], line_color, 0.42)
+    for x, stage in [(5.1, "DM"), (18.1, "DM1")]:
+        text(
+            x,
+            33.25,
+            f"{STAGE_TICKS[stage]} ({counts[stage]})",
+            color=STAGE_COLORS[stage],
+            bold=True,
+        )
+    ax.vlines(24.25, 1.2, 35, colors="#b5bec5", lw=0.38)
+
+    start, finish = 28, 144
+
+    def day(d):
+        return start + (finish - start) * np.asarray(d) / END_DAY
+
+    syringe(day(STZ_DAY), 16.6)
+    text(33.2, 2, "STZ i.p.", bold=True)
+    text(33.2, 5.0, f"Day {STZ_DAY}")
+    # The cap covers the reported range for eye opening.
+    opening = day(EYELID_OPENING_DAY)
+    line([opening, opening, finish, finish], [10.1, 8.5, 8.5, 10.1], teal, 0.72)
+    rect(day(12), 8.1, day(14) - day(12), 0.8, teal)
+    text(
+        93.0,
+        1.9,
+        "Daily eye drops from eye opening (days 12–14)",
+        bold=True,
+        size=6.65,
+        color="#145e6a",
+    )
+    for x, label in [(61.5, "Left eye, saline"), (96, "Right eye, test solution")]:
+        drop(x, 5.65)
+        text(x + 2.2, 5.55, label, align="left")
+    # A continuous standard-chow lane and four staggered starts in the DM2 cages.
+    wean = day(WEANING_DAY)
+    rect(start, 17.3, wean - start, 5.75, "#f4e6ce", ink, 0.48)
+    rect(wean, 17.3, finish - wean, 5.75, "#d5e6f0", ink, 0.48)
+    text((start + wean) / 2, 20.2, "Lactation", bold=True)
+    text(85.5, 20.2, "Standard chow", bold=True)
+    line([wean, wean], [14.75, 17.25], ink, 0.52)
+    text(wean - 1.9, 13.2, f"Weaning (day {WEANING_DAY})", size=5.8, bold=True)
+    hfd = high_fat_cages(data).query("drawn and cage_stage == 'DM'").sort_values("from_day")
+    if len(hfd) != 4 or hfd.from_day.max() >= END_DAY:
+        raise ValueError("Check the diet lanes against the current food records")
+    for i, d in enumerate(hfd.from_day):
+        rect(day(d), 17.5 + 1.05 * i, finish - day(d) - 0.1, 0.88, "#b66621")
+    dates = ", ".join(str(int(d)) for d in hfd.from_day)
+    # Marks at the age of each planned assessment, including coincident visits.
+    symbols = [
+        ("v", "#ce8a13", 15.75),
+        ("D", "#338768", 13.35),
+        ("o", "#825aa1", 10.95),
+        ("^", "#2679aa", 16.0),
+    ]
+    for (name, days), (marker, color, y) in zip(PROTOCOL_ROWS[:-1], symbols, strict=True):
+        if name == "Visual acuity":
+            # Offset by a fine leader so all four day-120 symbols can be read.
+            line([finish, finish + 2.55], [15.75, 15.75], line_color, 0.35)
+            xs = [day(days[0]) + 2.55]
+        else:
+            xs = day(days)
+        ax.scatter(
+            xs, np.full(len(days), y), s=13, marker=marker, fc=color, ec=ink, lw=0.27, zorder=3
+        )
+    for t in range(0, END_DAY + 1, 10):
+        x = day(t)
+        line([x, x], [23.1, 24], ink, 0.41)
+        text(x, 25.65, str(t), size=5.7)
+    text(85.7, 28.78, "Postnatal day", size=6.05)
+    for x, (name, _), (marker, color, _) in zip(
+        [28.4, 51.7, 68.9, 90.6], PROTOCOL_ROWS[:-1], symbols, strict=True
+    ):
+        ax.scatter([x], [33.1], marker=marker, s=14, fc=color, ec=ink, lw=0.25)
+        text(x + 2, 33.1, name, align="left")
+    rect(111.8, 31.07, 2.4, 1.2, "#b66621")
+    text(115.4, 31.64, f"High-fat diet ({len(hfd)} DM2 cages)", align="left", size=5.95, bold=True)
+    text(115.4, 35.0, f"Days {dates}", align="left", size=5.85)
+
+    sample_label, (sample_day,) = PROTOCOL_ROWS[-1]
+    text(154.4, 2.0, f"Day {sample_day}", bold=True, size=6.25)
+    specimens(153.3, 10)
+    text(154.5, 29.3, sample_label, bold=True, size=5.85)
+
+
 def build(D):
     animals = D["animals"]
     cages = D["intake_cages"]
@@ -157,66 +456,6 @@ def build(D):
     treated = D["induction_animals"].query("group=='STZ'")
     omnibus = D["stage_omnibus"].query("cohort==@COHORT").set_index("endpoint")
     intake_stats = D["intake_stats"].set_index("endpoint")
-
-    def protocol(ax):
-        """Separate the intended visit schedule from observed diet change dates."""
-        ax.set(xlim=(0, 160), ylim=(0, 32))
-        ax.axis("off")
-
-        def text(x, y, label, **kw):
-            ax.text(
-                x, y, label, va="center", ha=kw.pop("ha", "center"), fontsize=kw.pop("fs", 6), **kw
-            )
-
-        for a, b, title in [
-            (0, 35, "Study groups"),
-            (39, 109, "Planned assessments"),
-            (113, 160, "Diet and eye drops"),
-        ]:
-            text((a + b) / 2, 30, title, weight="bold", fs=6.7)
-            ax.hlines([27.5, 0.5], a, b, color=["#26313b", "#909ba8"], lw=0.42)
-        ax.vlines([37, 111], 2, 26, colors="#909ba8", lw=0.4)
-        text(17.5, 24, "Day 2", weight="bold")
-        counts = animals.stage.value_counts()
-        text(17.5, 19, f"No injection (n = {counts.CONTROL})")
-        text(17.5, 14, f"STZ exposure (n = {len(treated)})")
-        text(
-            17.5,
-            9.7,
-            f"{pc.as_bool(treated.confirmed_hyperglycaemic).sum()}/{len(treated)} >250 mg/dL",
-        )
-        for x, stage in [(8.6, "DM"), (26.3, "DM1")]:
-            text(
-                x,
-                4.7,
-                f"{STAGE_TICKS[stage]} (n = {counts[stage]})",
-                color=STAGE_COLORS[stage],
-                weight="bold",
-            )
-        for i, (name, days) in enumerate(PROTOCOL_ROWS):
-            y = 24.5 - 3.6 * i
-            text(39.5, y, name, ha="left", fs=5.8)
-            ax.hlines(y, 57, 108, color="#a7b0ba", lw=0.35)
-            ax.scatter(
-                57 + (np.array(days) - 30) * 51 / 90,
-                np.full(len(days), y),
-                marker="s",
-                s=5.5,
-                color="#1c2934",
-                lw=0,
-            )
-        for day in (30, 45, 60, 75, 90, 105, 120):
-            text(57 + (day - 30) * 51 / 90, 6.4, str(day), fs=5.7)
-        text(82.5, 2.7, "Postnatal day")
-        hfd = high_fat_cages(D).query("drawn")
-        dates = ", ".join(str(int(i)) for i in hfd.from_day)
-        text(136, 24, "Days 12–14", weight="bold")
-        text(136, 20.2, "Left eye, saline")
-        text(136, 16.8, "Right eye, test solution")
-        ax.hlines(14, 116, 157, color="#a7b0ba", lw=0.35)
-        text(136, 11, "Day 21   Weaning", weight="bold")
-        text(136, 7.1, f"High-fat diet ({len(hfd)} cages)")
-        text(136, 3.6, f"Days {dates}")
 
     def time_series(ax, kind):
         mass = kind == "mass"
@@ -367,7 +606,7 @@ def build(D):
         pc.heading(ax, "Cage means", f"{tested.cage_id.nunique()} cages")
 
     return {
-        "A": protocol,
+        "A": lambda ax: draw_protocol(ax, D),
         "B": lambda ax: time_series(ax, "mass"),
         "C": lambda ax: outcome(ax, "weight_gain_g", "Total weight gain", "Gain (g)"),
         "D": lambda ax: outcome(ax, "weight_gain_per_day_g", "Daily weight gain", "Gain (g/day)"),
@@ -388,7 +627,7 @@ def legend_text(D, spanish=False):
     if spanish:
         return """Figura 1. Glucemia, crecimiento y consumo tras la exposición neonatal a estreptozotocina (STZ).
 
-(A) Calendario previsto. Dos de los 22 ratones expuestos no superaron 250 mg/dL y sólo contribuyen a I. La asignación ocular se refiere a los seis ratones de la figura 2. Las fechas de inicio de la dieta rica en grasa corresponden al primer registro por jaula.
+(A) Los símbolos indican las evaluaciones previstas. La STZ se administró por vía intraperitoneal (i.p.). Dos de los 22 ratones expuestos no superaron 250 mg/dL y sólo se incluyen en A e I. La asignación ocular corresponde a los seis ratones de la figura 2. Cada franja ocre comienza en el primer registro de dieta alta en grasa de una jaula DM2.
 (B–E) Peso, ganancia total y diaria y glucemia máxima en ayunas. (F) Glucemia en cada ronda, con el número total de ratones. La línea discontinua en E y F indica 250 mg/dL. El glucómetro registró hasta 600 mg/dL.
 (G) Prueba de tolerancia a la glucosa intraperitoneal (IPGTT). Se promediaron las visitas por ratón. (H) Área bajo la curva (AUC) en los primeros 60 min de la última prueba válida. (I) Ratones expuestos con al menos una medición superior a 250 mg/dL, por sexo.
 (J, K) Consumo por jaula con dieta estándar. (L) Medias de seis jaulas control y cinco DM2 divididas por la media control. Las jaulas 2B y 3C se clasificaron como controles.
@@ -396,7 +635,7 @@ En B, J y K las líneas finas corresponden a ratones o jaulas y las gruesas a me
 """
     return """Figure 1. Blood glucose, growth and intake after neonatal streptozotocin exposure.
 
-(A) Planned assessments. Two of 22 streptozotocin (STZ) recipients never exceeded 250 mg/dL and contribute only to I. Eye assignments refer to the six mice in Fig. 2. Diet dates mark the first record of high-fat food in each of four cages.
+(A) Symbols mark planned visits. Mice received streptozotocin (STZ) by intraperitoneal (i.p.) injection. Two of 22 recipients never exceeded 250 mg/dL and appear only in A and I. Eye assignments refer to the six mice in Fig. 2. Each ochre strip starts at the first high-fat food record for one DM2 cage.
 (B–E) Body mass, total and daily weight gain and peak fasting glucose. (F) Fasting glucose at successive visits, with the total number of mice per visit. Dashed lines in E and F mark 250 mg/dL. The meter recorded up to 600 mg/dL.
 (G) Intraperitoneal glucose tolerance tests (IPGTT). We averaged visits within each mouse before calculating group means and standard deviations (SD). (H) Area under the curve (AUC) over the first 60 min of the last valid test. (I) STZ recipients with at least one fasting value above 250 mg/dL, by sex.
 (J, K) Food and water intake on standard chow. (L) Means for six control and five DM2 cages divided by the control mean. We counted mixed cages 2B and 3C as controls. The single DM1 cage appears only in J and K.
@@ -408,11 +647,11 @@ def main():
     pc.use_paper_style()
     D = load()
     builders = build(D)
-    fig = pc.sheet(168)
-    top = pc.add_axes_mm(fig, 7, 1, 161, 32)
+    fig = pc.sheet(174)
+    top = pc.add_axes_mm(fig, 7, 1, 161, 37)
     builders["A"](top)
-    pc.panel_label(top, "A", dx=-0.032, dy=0.88)
-    pc.plot_key(pc.add_axes_mm(fig, 4, 33.5, 162, 6))
+    pc.panel_label(top, "A", dx=-0.032, dy=0.893)
+    pc.plot_key(pc.add_axes_mm(fig, 3, 165.75, 164, 7))
     for letters, y in [("BCDE", 49), ("FGHI", 91), ("JKL", 133)]:
         stride = 168 / len(letters)
         for i, letter in enumerate(letters):
@@ -424,7 +663,7 @@ def main():
     written += pc.save_figure(fig, DIR / "Figure_1_spanish", master=True)
     pc.plt.close(fig)
     written += pc.render_panels(
-        builders, DIR / "panels", "Figure_1", size_mm=(50, 39), sizes={"A": (204, 42)}
+        builders, DIR / "panels", "Figure_1", size_mm=(50, 39), sizes={"A": (208, 48)}
     )
 
     pc.ensure(DIR / "legends")

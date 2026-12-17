@@ -1,6 +1,6 @@
 Figure 1. Blood glucose, growth and intake after neonatal streptozotocin exposure.
 
-(A) Planned assessments. Two of 22 streptozotocin (STZ) recipients never exceeded 250 mg/dL and contribute only to I. Eye assignments refer to the six mice in Fig. 2. Diet dates mark the first record of high-fat food in each of four cages.
+(A) Symbols mark planned visits. Mice received streptozotocin (STZ) by intraperitoneal (i.p.) injection. Two of 22 recipients never exceeded 250 mg/dL and appear only in A and I. Eye assignments refer to the six mice in Fig. 2. Each ochre strip starts at the first high-fat food record for one DM2 cage.
 (B–E) Body mass, total and daily weight gain and peak fasting glucose. (F) Fasting glucose at successive visits, with the total number of mice per visit. Dashed lines in E and F mark 250 mg/dL. The meter recorded up to 600 mg/dL.
 (G) Intraperitoneal glucose tolerance tests (IPGTT). We averaged visits within each mouse before calculating group means and standard deviations (SD). (H) Area under the curve (AUC) over the first 60 min of the last valid test. (I) STZ recipients with at least one fasting value above 250 mg/dL, by sex.
 (J, K) Food and water intake on standard chow. (L) Means for six control and five DM2 cages divided by the control mean. We counted mixed cages 2B and 3C as controls. The single DM1 cage appears only in J and K.

@@ -8,6 +8,7 @@ from pathlib import Path, PurePosixPath
 import shutil
 import stat
 import time
+import tempfile
 from urllib.error import HTTPError, URLError
 from urllib.parse import quote, urlsplit
 from urllib.request import build_opener, HTTPRedirectHandler, Request
@@ -19,6 +20,13 @@ FILES = MANIFEST["files"]
 RECORD = str(MANIFEST["record"])
 PUBLIC = "https://zenodo.org/api/records/" + RECORD
 BLOCK = 4 << 20
+# The public deposit predates the illustrated protocol and bottom legends.
+# These are the only files whose presentation has changed since the deposit.
+RENDERERS = {
+    "Paper/Fig1/02_make_figure_1.py",
+    "Paper/Fig2/02_make_figure_2.py",
+    "Paper/FigS1/02_make_figure_s1.py",
+}
 
 
 def digest(path: Path):
@@ -152,6 +160,23 @@ def unpack(path, info, work):
             dest = work.joinpath(*PurePosixPath(m.filename).parts[1:])
             if dest.is_symlink() or not dest.resolve().is_relative_to(work.resolve()):
                 raise ValueError("Unexpected output location")
+            if path.name == "retina_analysis.zip" and m.filename in RENDERERS:
+                # The entire ZIP is verified before unpacking. Use the same
+                # renderer as --from-tables, also on repeat runs. A previous
+                # plain extraction is safe to update, but preserve local edits.
+                current = (BASE / "analysis" / dest.relative_to(work)).read_bytes()
+                if dest.exists():
+                    if not dest.is_file() or dest.read_bytes() not in (current, z.read(m)):
+                        raise ValueError(f"Locally edited figure script: {dest}")
+                    if dest.read_bytes() == current:
+                        continue
+                dest.parent.mkdir(parents=True, exist_ok=True)
+                with tempfile.NamedTemporaryFile(dir=dest.parent, delete=False) as tmp:
+                    tmp.write(current)
+                replacement = Path(tmp.name)
+                replacement.chmod(0o644)
+                replacement.replace(dest)
+                continue
             if dest.exists():
                 if not dest.is_file() or dest.stat().st_size != m.file_size:
                     raise ValueError(

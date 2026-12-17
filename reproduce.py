@@ -226,7 +226,7 @@ def main():
         prepare_tables(work)
     else:
         prepare_raw(archives, work, args.offline)
-        # The raw build runs the frozen code. Refuse silent drift between Git and the archive.
+        # Check all installed scripts, including the three current plot renderers.
         for file in sorted(ANALYSIS.rglob("*")):
             if (
                 not file.is_file()

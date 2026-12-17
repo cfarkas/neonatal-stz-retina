@@ -4,7 +4,7 @@ Use the links below to open a master, individual panels, legends and numerical i
 
 ## Figure 1 · Glucose, growth and cage intake
 
-A shows the protocol. B–D cover growth, E–I cover glucose and J–L cover food and water.
+A shows the injection, eye drops, weaning, planned assessments and tissue collection by age. Each ochre strip starts at the first high-fat food record in one DM2 cage. B–D cover growth, E–I cover glucose and J–L cover food and water.
 
 [English PDF](figures/Fig1/Figure_1.pdf) · [PNG](figures/Fig1/Figure_1.png) · [Spanish PDF](figures/Fig1/Figure_1_spanish.pdf) · [PNG](figures/Fig1/Figure_1_spanish.png)
 

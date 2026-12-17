@@ -166,16 +166,20 @@ def main() -> int:
     builders = build(df, stats, availability)
     order = list("ABCDEFGH")
 
-    fig = pc.sheet(142)
+    # A complete 4 x 2 grid keeps the lipid measurements on one row.
+    # Allow extra space for the seven assay names to the left of F.
+    fig = pc.sheet(110)
     for j, letter in enumerate(order):
-        row, col = divmod(j, 3)
-        inset = 6 if letter == "F" else 0
-        ax = pc.add_axes_mm(fig, 14 + col * 56 + inset, 10 + row * 47, 39 - inset, 29)
+        row, col = divmod(j, 4)
+        left, width = [(12, 28), (54, 28), (96, 28), (138, 28)][col]
+        if letter == "E":
+            width = 25.5
+        if letter == "F":
+            left, width = 55, 29
+        ax = pc.add_axes_mm(fig, left, 10 + row * 50, width, 32)
         builders[letter](ax)
-        pc.panel_label(ax, letter, dx=-(12 + inset) / (39 - inset), dy=1.10)
-    key = pc.add_axes_mm(fig, 123, 102, 40, 31)
-    pc.plot_key(key, stages=(), columns=1)
-    key.hlines([0.05, 0.95], 0.15, 0.85, lw=0.44, colors="#909ba8", transform=key.transAxes)
+        pc.panel_label(ax, letter, dx=(2 + col * 42 - left) / width, dy=1.088)
+    pc.plot_key(pc.add_axes_mm(fig, 3, 101.5, 164, 7), stages=())
     written = pc.save_figure(fig, DIR / "Figure_S1", master=True)
     changed = sp.translate_figure(
         fig,

@@ -16,6 +16,10 @@ Use the included measurements to regenerate the statistics and plots
 without downloading the images. To repeat the image measurements as well,
 use the [raw-data workflow](#rebuild-from-raw-data).
 
+Both workflows in this guide use the revised Figure 1A timeline and place
+shared legends below the panels. Running the standalone scripts from
+Zenodo reproduces the original layout with the same measurements.
+
 ## Rebuild all figures from the included measurements
 
 Use 64-bit Linux with Git, Python 3.10 or newer, and either Python 3.10 with
