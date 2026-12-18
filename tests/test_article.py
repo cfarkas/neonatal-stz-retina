@@ -27,6 +27,13 @@ class ResearchArticle(unittest.TestCase):
             indices = [byline.index(name) for name in authors]
             self.assertEqual(indices, sorted(indices))
             self.assertEqual(byline.count("*"), 2)
+            self.assertIn("Antonia Recabal²", byline)
+            self.assertIn("Rocío Belén Casas1,2", byline.replace("^", ""))
+        self.assertTrue(pars[2].startswith("¹ Laboratorio de Investigación en Ciencias Biomédicas"))
+        self.assertTrue(pars[3].startswith(
+            "² Departamento de Biología Celular, Facultad de Ciencias Biológicas, Universidad de Concepción"
+        ))
+        self.assertTrue(pars[4].startswith("* Correspondence"))
         for text in (SOURCE, " ".join(pars)):
             for term in ("cfarkas@ucsc.cl", "lmardones@ucsc.cl", "Leica TCS SP8",
                          "6% trehalose", "15 of 22", "4A1 and 4A2"):

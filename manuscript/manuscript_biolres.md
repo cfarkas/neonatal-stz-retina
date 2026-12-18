@@ -1,12 +1,10 @@
 # Fasting hyperglycaemia and retinal layer measurements after neonatal streptozotocin exposure in C57BL/6 mice
 
-Matías A. Carrillo-Muñoz¹, Roberto Elizondo-Vega², Antonia Recabal², Marcelo Villagrán¹, Francisca Espinoza Romero¹, Rocío Belén Casas^1,3^, Marisol Armijo¹, Nancy Segura¹, Carlos Farkas¹\* and Lorena Mardones¹\*
+Matías A. Carrillo-Muñoz¹, Roberto Elizondo-Vega², Antonia Recabal², Marcelo Villagrán¹, Francisca Espinoza Romero¹, Rocío Belén Casas^1,2^, Marisol Armijo¹, Nancy Segura¹, Carlos Farkas¹\* and Lorena Mardones¹\*
 
 ¹ Laboratorio de Investigación en Ciencias Biomédicas, Departamento de Ciencias Básicas y Morfología, Facultad de Medicina, Universidad Católica de la Santísima Concepción, Concepción 4030000, Chile
 
 ² Departamento de Biología Celular, Facultad de Ciencias Biológicas, Universidad de Concepción, Concepción 4030000, Chile
-
-³ Facultad de Medicina, Universidad de Concepción, Concepción 4030000, Chile (provisional)
 
 \* Correspondence to Carlos Farkas (<cfarkas@ucsc.cl>) and Lorena Mardones (<lmardones@ucsc.cl>).
 
